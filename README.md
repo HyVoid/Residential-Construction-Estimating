@@ -1,389 +1,213 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Residential Construction Estimating & BOQ Excel Template (Free Web Calculator) — 16 CSI Division Cost Estimator, Material Takeoff & Job Costing
+# Free Residential Construction Estimating Excel Template: Home Building Cost Calculator, Material Takeoff (BOQ) & Job Costing Spreadsheet
 
-<img width="1047" height="790" alt="Residential Construction Estimating & BOQ Excel Dashboard Preview" src="https://github.com/user-attachments/assets/bbbf18ff-9749-4d98-a021-5d347d8280c1" />
+<img width="1047" height="790" alt="Residential Construction Estimating Excel Template Preview" src="https://github.com/user-attachments/assets/bbbf18ff-9749-4d98-a021-5d347d8280c1" />
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Excel Workbook: One-Time Purchase](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-0F766E.svg)
-![Interactive Demo: Free Web Calculator](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Standard: 16 CSI Divisions](https://img.shields.io/badge/Structure-16%20CSI%20Divisions-orange.svg)
-![Guarantee: 30-Day Money-Back](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Editions](https://img.shields.io/badge/Editions-Free%20Core%20(%240)%20%2B%20Pro%20Contractor-brightgreen.svg)](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
+[![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%2B%20Excel%20365%20%2F%202021%2B-informational.svg)](#)
+[![Standard](https://img.shields.io/badge/Structure-16%20CSI%20Divisions-orange.svg)](#)
+[![Skill Level](https://img.shields.io/badge/Skill%20Level-Beginner%20Friendly%20%2F%20Zero%20Formulas-success.svg)](#)
 
-**Stop losing 13%+ of your build budget to forgotten material waste, hidden sales tax, and blind subcontractor quotes.** This plug-and-play **Residential Construction Estimating, Material Takeoff (BOQ) & Job Costing Excel Workbook** is engineered for **small general contractors, remodelers, house flippers, owner-builders, and junior estimators** who want lender-ready **16 CSI MasterFormat** budgets and accurate **cost per square foot ($/sq ft)** estimates in minutes—without writing or dragging a single Excel formula.
+A **free residential construction estimating Excel template** and **interactive browser-based home building cost calculator** designed for **small general contractors, first-time owner-builders, home remodelers, and house flippers** who want bank-ready numbers without paying `$500+/month` for bloated construction ERP software.
 
-> ### Three Ways to Get Started Today
->
-> - 📥 **Download the Full Unlocked Excel Workbook (One-Time Purchase · 30-Day No-Questions-Asked Money-Back Guarantee):** [**Get the Residential Construction Estimating & BOQ Excel Master File (.xlsx) on Theseus Workshop**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating) — pre-built 7-tab `.xlsx` workbook with automatic waste, sales tax, bid leveling, and budget-vs-actual alerts. Reusable across unlimited builds, 100% offline, zero SaaS subscriptions.
-> - 🌐 **Test the Live Cost Calculator First (100% Free in Browser · No Signup):** [**Launch the Free Web-Based Home Building Cost Calculator & Interactive BOQ Preview**](https://hyvoid.github.io/residential-boq-template/) to run live takeoffs, adjust waste factors, and inspect the dashboard before downloading.
-> - 🎁 **Want to Test an Offline Theseus Workshop Excel File for Free First?** Start with our [**Free Monthly Construction CVR & Accruals Excel Template ($0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_boq_readme_crosslink) to inspect our zero-macro, plug-and-play Excel quality offline before upgrading to this estimating workbook.
+Structured around the industry-standard **16 CSI MasterFormat divisions**, this ready-to-use **material takeoff (BOQ) and job costing spreadsheet** automatically turns your blueprint measurements, unit rates, cutting waste factors, and local sales tax into an accurate **cost per square foot (`$/sq ft`) budget**, **subcontractor bid comparison**, and **budget vs. actual cost tracker**—with zero formula writing and zero VBA macros required.
 
----
+> **Two Clear Versions on One Page (Free Forever Core + Optional Pro Upgrade):**
+> - **Free Core Edition (`$0`):** A 100% unlocked, continuously updated 7-sheet Excel workbook that handles your entire internal construction budget—material takeoffs, waste, sales tax, 16-division roll-ups, subcontractor quote leveling, and live budget-vs.-actual tracking. No trial limits, no watermarks.
+> - **Pro Contractor Edition (One-Time Upgrade):** Built on the exact same 7-sheet engine, adding **5 commercial profit-protection modules** (Overhead & Margin Pricing Engine, 1-Click Client PDF Proposal, Change Order Log & Sign-Off Form, Lender Draw Schedule & Cash-Flow Alerts, Good/Better/Best Value Engineering Simulator, and 8-Trade Takeoff Converters + Reusable Pricebook).
 
-## Where This Fits in Your Construction Toolkit (Pairs With Our Free CVR Template)
+### Quick Access: Try Online, Preview, or Download
 
-Already using our **Free Monthly Construction CVR & Accruals Template** to audit month-end profit? **This Residential BOQ & Estimating Workbook is its essential upstream foundation**—giving you an airtight cost baseline *before* construction starts, so your bids, subcontractor quotes, and trade budgets start accurate on Day 1.
-
-| Project Stage | Recommended Theseus Workshop Toolkit | What It Solves For You |
-|---|---|---|
-| **1. Before You Build & Everyday Trade Costing** | **This Workbook: Residential BOQ, Estimating & Job Costing** *(Foundational One-Time Purchase)* | Material takeoff (QTO), waste & sales tax math, 16 CSI division `$/sq ft` budgets, **Subcontractor Bid Leveling (`Sub A/B/C`)**, and live `⚠️ OVER BUDGET` division tracking. |
-| **2. Month-End Profit Reality Check** | [**Free Monthly Construction CVR & Accruals Template**](https://github.com/HyVoid/construction-cvr-accruals-excel-template) *(Free · $0+ PWYW)* | Reconciles book profit vs. unbilled site accruals, disputed variation risk, and Estimate at Completion (EAC) at month-end. |
-| **3. Full Commercial Billing & Cash Flow** | [**Single-Project Management & Cash Flow Control**](https://github.com/HyVoid/construction-project-management-excel) *(Full-Lifecycle System)* | Manages approved change orders, SOV/AIA progress billing, retainage holdbacks, AP/AR, and rolling cash flow runway. |
+- 🌐 [**Launch the Free Web-Based Home Building Cost Calculator (Instant Browser Tool — No Signup)**](https://hyvoid.github.io/residential-boq-template/)
+  *Test live material takeoffs, tweak waste and tax rules, and preview the executive construction KPI dashboard directly in your browser.*
+- 📥 [**Get the Free Core Edition (`$0`) or Upgrade to Pro on Theseus Workshop (`.xlsx`)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
+  *Select **Free Core Edition (`$0`)** for immediate internal cost estimating, or choose **Pro Contractor Edition** for client-ready proposals, change orders, and draw schedules.*
+- 👀 [**Preview the Core Spreadsheet Layout in Google Sheets**](https://docs.google.com/spreadsheets/d/1tdW6S108rLNGHM1scdiwruNoZ08HrQ2U/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+  *(Compatibility note: Google Sheets may show occasional `#NAME?` preview warnings due to Microsoft Excel 365 dynamic-array formula differences. Open the downloaded `.xlsx` file in Microsoft Excel 365 or Excel 2021+ for full automated behavior.)*
 
 ---
 
-## What This Estimating & BOQ Workbook Tracks Automatically
+## Construction Estimating 101: The 4 Industry Blind Spots That Destroy Beginner Budgets (And How This Sheet Solves Them)
 
-Instead of scattering build numbers across lumberyard PDFs, text messages, and broken spreadsheets, this **construction cost estimating and job costing template** converts raw blueprint inputs into clear commercial decisions:
+Most owner-builders, new remodelers, and small contractors do not lose money because they are bad at basic addition. They lose money because residential construction follows **four structural financial laws** that nobody teaches you until you pay for them out of pocket.
 
-| Common Construction Budgeting Pain Point | What This Plug-and-Play BOQ Workbook Tracks | Automated Cost Control & Profit Protection Win |
+You don't need a quantity surveying degree to master these rules—this template hardwires all four directly into its architecture so you gain professional-grade cost control from day one:
+
+### 1. The "Blueprint vs. Checkout Register" Blind Spot (The Hidden 13.4% Material Leak)
+- **The Beginner Mistake:** Measuring `1,000 sq ft` of flooring on a floor plan, multiplying by `$4.00/sq ft`, and budgeting `$4,000`.
+- **The Industry Law:** In physical construction, materials get sawed, trimmed, and broken (`5%–15%` cutting waste), and the supply house charges local sales tax (`6%–10%`) on the *entire purchased material quantity*—not the net blueprint area. Meanwhile, crew labor is usually taxed differently (or tax-exempt) depending on jurisdiction.
+- **The Real Impact:** With a standard `5%` waste factor and `8%` sales tax, your actual supply house bill is `$4,536` (`1,000 * 1.05 * $4.00 * 1.08`), not `$4,000`. **That is an invisible 13.4% leak before a single hammer swings.** Across `$100,000` of materials, forgetting compound waste-and-tax math silently erases `$13,400` of profit or personal savings.
+- **How This Sheet Protects You:** Enter only your raw blueprint quantity (`Base Qty`) and shelf unit prices. `02_BOQ_Takeoff` automatically applies global or line-item waste factors, taxes **materials only**, and keeps labor and equipment rates cleanly separated.
+
+### 2. The "Blind Lump-Sum Quote" Trap (Overpaying in Peak Season vs. Lowball Change-Order Bait)
+- **The Beginner Mistake:** Collecting three lump-sum subcontractor quotes (`$38,000`, `$48,500`, `$52,000`) and blindly picking the cheapest one—or picking the middle one and hoping for the best.
+- **The Industry Law:** Without your own bottom-up internal baseline, you cannot tell whether the cheapest bidder is a bargain or a trap (leaving out rough-in valves, fixtures, or haul-away fees to hit you with `$12,000` in mandatory change orders mid-build)—nor whether all three quotes are padded by `20%` during busy building season.
+- **How This Sheet Protects You:** Because your takeoff builds an independent, fully taxed baseline per trade (say, `$42,000`), pasting `Sub A`, `Sub B`, and `Sub C` into `04_Subcontractor_Comparison` immediately exposes the truth: `$38,000` is `-9.5%` under baseline (*red flag: audit for missing scope!*), while `$48,500` carries a `+$6,500 (+15.5%)` premium. You negotiate with hard numbers instead of guesses.
+
+### 3. The "80/20 Trade Concentration" Law (Negotiating the Wrong Line Items)
+- **The Beginner Mistake:** Treating all line items equally—spending days hunting for a `$300` discount on bathroom faucets or paint while glazing over structural unit rates.
+- **The Industry Law:** Across almost every residential build, **just 3 of the 16 CSI building divisions (typically Framing, Concrete/Foundation, and MEP—Mechanical, Electrical, Plumbing) consume 50% to 65% of your total hard cost.** A tiny `5%` estimating miss in framing wipes out more cash than cutting your lighting budget in half.
+- **How This Sheet Protects You:** `06_Dashboard` automatically ranks your **Top 3 Cost-Driving Divisions** by dollar share and **`$/sq ft`**. In under 60 seconds, you see exactly which three trades determine whether your project stays profitable—so you focus your negotiation energy where the real money sits.
+
+### 4. The "Shoebox Receipt Post-Mortem" Blind Spot (Discovering Overruns Too Late)
+- **The Beginner Mistake:** Building an estimate in one spreadsheet, then tossing supplier receipts and contractor invoices into a folder or bank feed to tally up after the job finishes.
+- **The Industry Law:** Construction spending is sequential. If excavation and foundation run `$8,000` over budget in Month 1 and you don't notice until Month 6, that money is gone forever. If you catch it in Month 1, you still have five months to adjust downstream finishes (cabinets, tile, landscaping) and finish on budget.
+- **How This Sheet Protects You:** `05_Budget_Cost_Control` keeps your **Estimated Baseline, Approved Budget, and Actual Invoices** side by side per trade in the exact same workbook. The second any trade goes `$1` over its approved allowance, an automatic `⚠️ OVER BUDGET` alert flags it immediately.
+
+---
+
+### See the Industry Logic in Action: 1-Minute Worked Example
+
+Suppose you are estimating a **`2,000 sq ft`** residential build with **`5%` default waste**, **`10%` contingency**, and **`8%` sales tax** set once in `00_Parameters`.
+
+You enter a single flooring line item into `02_BOQ_Takeoff`:
+- **Base Qty:** `1,000 sq ft` | **Item Waste:** *(left blank -> inherits 5%)* | **Material Rate:** `$4.00` | **Labour Rate:** `$2.50` | **Equip/Sub Rate:** `$0.50`
+
+The workbook automatically executes the full commercial build-up:
+
+```text
+1. Adjusted Purchase Qty : 1,000 * (1 + 5%)             = 1,050 sq ft
+2. Taxed Material Cost   : 1,050 * $4.00 * (1 + 8%)     = $4,536
+3. Labour Cost (no tax)  : 1,050 * $2.50                = $2,625
+4. Equip / Sub Cost      : 1,050 * $0.50                = $525
+---------------------------------------------------------------------
+   Total Line-Item Cost  : $4,536 + $2,625 + $525       = $7,686
+```
+
+Across all 16 divisions, suppose your base hard costs roll up to **`$300,000`**:
+- **Contingency Reserve (`10%`):** `$30,000`
+- **Grand Total Build Estimate:** `$330,000`
+- **Project Benchmark (`$/sq ft`):** `$330,000 / 2,000 sq ft = $165 / sq ft`
+
+Instead of staring at one mysterious lump sum, you immediately see **which trades drive the `$165/sq ft`**, the exact **Material vs. Labor vs. Equipment split**, how **subcontractor bids compare to your baseline**, and whether **live field spending is still safe**.
+
+---
+
+## Choose Your Edition: Free Core (`$0`) vs. Pro Contractor Edition
+
+We never cripple our free tools. **The Free Core Edition solves internal cost control completely.** When you are ready to turn that internal budget into winning client proposals, signed change orders, and lender-ready draw schedules, the **Pro Contractor Edition** extends the exact same workbook with 5 high-ROI commercial modules:
+
+| Commercial Workflow Stage | Free Core Edition (`$0` Forever — 7 Sheets) | Pro Contractor Edition (One-Time Upgrade — 14 Sheets) |
 | :--- | :--- | :--- |
-| **"How much extra material should I buy for waste and sales tax?"** *(Under-ordering materials & eating hidden tax)* | **Quantity Takeoff (QTO), Material Waste Factors & Sales Tax Build-Up** | Automatically applies global or line-item **material waste (`5%–15%+`)** and compounds **local sales tax on materials only**, turning raw blueprint dimensions into exact **supply-house purchase quantities**. |
-| **"How do I price labor, materials, and equipment per square foot?"** *(Underpricing bids & losing margin)* | **Line-Item Unit Rate Cost Build-Up (`$/sq ft`, `$/lf`, `$/cu yd`, `$/ea`)** | Separates **taxed material costs, crew labor burdens, and equipment/subcontractor rates** for every BOQ row with zero manual calculator math. |
-| **"Where is all my construction budget actually going?"** *(Trade-level budget blindness)* | **16 CSI MasterFormat Division Roll-Up & Cost Per Square Foot** | Automatically groups hundreds of takeoff rows into **16 standard residential building trades** (Foundation, Framing, Plumbing, Electrical, HVAC, Finishes), showing exact **trade share `%` and `$/sq ft`**. |
-| **"Is this subcontractor quote too high—or dangerously low?"** *(Overpaying vendors or getting hit by change orders)* | **Side-by-Side Subcontractor Bid Leveling (`Sub A vs. Sub B vs. Sub C`)** | Benchmarks up to three competing quotes against your **internal BOQ baseline**, instantly flagging the **lowest bidder, dollar variance, and `%` markup/underbid**. |
-| **"How do I catch overruns before my cash runs dry?"** *(Finding out after the build is over)* | **Real-Time Budget vs. Actual Expense & Variance Tracker** | Compares live invoices against approved division budgets and flashes an instant `⚠️ OVER BUDGET` alert the second any trade exceeds its allowance. |
-| **"How do I hand a bank or client a clean, credible budget?"** *(Messy quotes that stall loans or lose bids)* | **Executive KPI Dashboard, Contingency Reserve & Top 3 Cost Drivers** | Produces a clean, one-screen summary of **Base Hard Costs, Contingency Buffer (`%`), Grand Total Estimate, Overall `$/Sq Ft`, and Top 3 Cost-Driving Trades**. |
+| **Internal Cost Estimating & BOQ** (`00`–`03`)<br>*16 CSI divisions, auto waste & sales tax, `$/sq ft` breakdown* | ✅ **Included (Full & Unlocked)** | ✅ **Included** |
+| **Subcontractor Bid Leveling** (`04`)<br>*Benchmark `Sub A / B / C` against your internal baseline* | ✅ **Included (Full & Unlocked)** | ✅ **Included** |
+| **Budget vs. Actual Cost Control & KPI Dashboard** (`05`–`06`)<br>*Live `⚠️ OVER BUDGET` flags & Top 3 Cost Drivers* | ✅ **Included (Full & Unlocked)** | ✅ **Included** |
+| **Module 1: Profit Engine & Client PDF Proposal** (`07`–`08`)<br>*Overhead allocation, Markup-to-Margin converter & 1-click client quote hiding internal costs* | — | ✅ **Pro Exclusive** |
+| **Module 2: Change Order Log & Sign-Off Form** (`09`)<br>*Track mid-build upgrades, print 1-page signable CO slips & auto-sync revised budgets* | — | ✅ **Pro Exclusive** |
+| **Module 3: Milestone Draw Schedule & Cash Flow** (`10`)<br>*Map 16 trades to bank loan draws & trigger `⚠️ CASH FLOW NEGATIVE` alerts before funds run dry* | — | ✅ **Pro Exclusive** |
+| **Module 4: Good / Better / Best & VE Simulator** (`11`)<br>*Side-by-side 3-tier options, checkbox budget-cutting sandbox & material inflation stress test* | — | ✅ **Pro Exclusive** |
+| **Module 5: 8-Trade Takeoff Converters & Smart Pricebook** (`12`–`13`)<br>*Turn room dimensions into concrete/drywall/stud/paint orders + reusable `XLOOKUP` unit-price library* | — | ✅ **Pro Exclusive** |
+
+> 👉 [**Download the Free Core Edition (`$0`) or Grab the Pro Contractor Edition on Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating) — *Both versions live on the same product page. Start free to test the workflow, or unlock all 14 sheets today for less than the cost of one lunch.*
 
 ---
 
-## Spreadsheet Preview
+## Why Blank Spreadsheets Break vs. What This Template Automates
 
-Want to inspect the tabs, layout, and calculation structure before buying? Explore the read-only preview in Google Sheets:
+Many beginners start with a blank Excel sheet or a basic 3-column table—only to lose thousands when a static `=SUM()` range misses newly inserted rows or sales tax gets applied unevenly:
 
-**[View Live Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1tdW6S108rLNGHM1scdiwruNoZ08HrQ2U/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` warnings due to dynamic-array differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not occur in the downloaded `.xlsx` workbook when opened in Microsoft Excel.
-
----
-
-## Real-World Scenarios: When This Plug-and-Play Estimating Sheet Pays for Itself on Day 1
-
-- **Small General Contractors (GCs) Bidding Custom Homes (1,500–3,500+ sq ft):** Build a complete **16-division residential Bill of Quantities (BOQ)**—from excavation and concrete to framing, MEP, and finishes—to send accurate, profitable client bids in under an hour during peak season.
-- **First-Time Owner-Builders Applying for a Construction Loan:** Present lenders with a bank-ready **16-division home building budget** complete with `$/sq ft` benchmarks and a clear hard-cost contingency buffer.
-- **Home Remodelers Pricing Kitchen, Bath & Basement Renovations:** Price gut remodels and additions accurately where high demolition/cutting waste (`10%–15%`) and finish allowances require tight contingency control.
-- **House Flippers & Real Estate Investors Underwriting Rehabs (BRRRR / Fix-and-Flip):** Run a fast **rehab Scope of Work (SOW) cost estimate** before submitting an offer, protecting your Maximum Allowable Offer (MAO) from surprise tax and labor overruns.
-- **Auditing Subcontractor Quotes Before Signing:** Stop guessing why three plumbers or framers quoted wildly different numbers—level all three quotes against your internal baseline in 2 minutes.
-- **Simple Job Costing During Construction:** Keep using the same file once work starts to compare real supplier receipts against approved trade budgets, catching foundation or framing overruns early enough to adjust downstream finish allowances.
-
----
-
-## Who This Estimating & Job Costing Workbook Is Built For
-
-You do not need `$500/month` enterprise construction software or an estimating degree to protect your build budget. This workbook is built specifically for:
-
-- **Small General Contractors & Residential Builders** wanting a fast, repeatable **residential construction estimating Excel template** to standardize client bids without paying monthly SaaS fees.
-- **DIY Owner-Builders & Self-Build Homeowners** needing a **beginner-friendly home building cost calculator** to verify material orders, check trade bids, and manage their own build budget.
-- **Remodeling Contractors & Trade Bosses (Framing, Drywall, Roofing, Concrete, MEP)** looking for a lightweight **offline Excel estimating & material takeoff sheet** to calculate exact supply orders and crew labor costs fast.
-- **Real Estate Investors & House Flippers** needing a repeatable **rehab cost estimator & draw tracker** to prevent budget creep from wiping out flip margins.
-- **Junior Construction Estimators & Assistant Quantity Surveyors** wanting a pre-formatted **16 CSI division BOQ takeoff template** with uniform tax rules, waste multipliers, and automatic roll-ups.
-
-*(Scope Note: This is a foundational pre-construction estimating, material takeoff, bid leveling, and division-level budget tracking workbook. For full commercial progress billing, retainage, and rolling cash flow forecasting, see our [Single-Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management-excel).)*
-
----
-
-## Quick Start Workflow: From Blueprint Numbers to Executive Budget in 5 Simple Steps
-
-Every calculation rule, CSI division roll-up, tax multiplier, and over-budget alert is already built into the workbook. **You never write a formula or drag a cell down**—just paste your numbers into the designated input columns and read the dashboard.
-
-**Want to test these 5 steps free right now?** [Open the Free Interactive Web Calculator](https://hyvoid.github.io/residential-boq-template/) in a new tab.
-
-1. **Set Global Cost Rules Once (`00_Parameters` — 10 Seconds):**
-   Enter your **Default Material Waste Rate** (e.g., `5%`), **Contingency Buffer** (e.g., `10%`), and **Local Sales Tax Rate** (e.g., `8%`). Every item below inherits these rules automatically.
-2. **Enter Your Floor Area (`01_Project_Setup`):**
-   Enter your project name and **Gross Floor Area (sq ft)** (e.g., `2,400 sq ft`) to power live **Cost Per Square Foot (`$/sq ft`)** benchmarks across every trade and KPI card.
-3. **Copy & Paste Takeoff Measurements & Unit Rates (`02_BOQ_Takeoff`):**
-   Pick a trade from the **16 CSI Division dropdown**, enter your net blueprint quantity (`Base Qty`), and input **Material, Labor, and Equipment/Sub Unit Rates**. The sheet automatically calculates waste-adjusted quantities, adds sales tax to materials only, and totals every line.
-4. **Level Subcontractor Bids & Log Actual Spend (`03_Division_Summary` → `05_Budget_Cost_Control`):**
-   - Check `03_Division_Summary` for automatic **16-division trade totals** and `$/sq ft` breakdown.
-   - Paste up to three contractor quotes (`Sub A`, `Sub B`, `Sub C`) into `04_Subcontractor_Comparison` to spot the lowest bidder and exact `$` / `%` variance against your internal estimate.
-   - As invoices arrive, log real spending in `05_Budget_Cost_Control`—any trade over budget immediately flashes `⚠️ OVER BUDGET`.
-5. **Present Your 1-Screen Budget (`06_Dashboard`):**
-   Open `06_Dashboard` to view **Base Estimate, Contingency Reserve, Grand Total Build Cost, Overall `$/Sq Ft`, and Top 3 Cost-Driving Divisions**—ready to share with clients, partners, or loan officers.
-
----
-
-## Free Web Calculator vs. Full Local Excel Workbook
-
-| Feature | Free Online Web Calculator | **Full Local Excel Workbook (One-Time Purchase)** |
-|---|---|---|
-| **Best For** | Quick 2-minute browser test of takeoff math & dashboard | Real client bids, lender budgets, rehab underwriting & active job costing |
-| **Unlimited Line Items & 16 CSI Divisions** | Sandbox demo capacity | **Full 7-tab `.xlsx` master file** supporting up to 10,000 BOQ rows |
-| **Subcontractor Bid Leveling (`Sub A/B/C`)** | Preview mode | Full automated vendor comparison & variance benchmarking saved per job |
-| **Reusable Across Unlimited Projects** | Resets in browser | **Save locally & reuse forever** for every build, remodel, and flip |
-| **100% Offline Privacy** | Browser session | **Zero cloud storage**—unit rates, supplier prices & margins stay strictly on your device |
-| **Cost & Guarantee** | Free preview | **Affordable one-time purchase** · **30-day no-questions-asked money-back guarantee** |
-
-> **Ready to build accurate, bank-ready estimates in minutes—and reuse one clean master file on every future project?**
-> 👉 [**Download the Unlocked Residential Construction Estimating & BOQ Excel Workbook (One-Time Purchase · 30-Day Guarantee)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
-
----
-
-## The Business Logic: 4 Hidden Cost Blind Spots This Workbook Fixes Automatically
-
-Most beginners, owner-builders, and small contractors don't lose money because of complex accounting—they lose money because of **four predictable estimating traps** baked into every residential build:
-
-### 1. The "Blueprint vs. Cash Register" Blind Spot (The 13.4% Hidden Material Loss)
-- **The Reality:** If a floor plan measures `1,000 sq ft` of hardwood at `$4.00/sq ft`, a beginner budgets `$4,000`. On a real job site, cutting waste adds `5%–10%` extra material, and the supply house charges `6%–10%` local sales tax at checkout.
-- **The Financial Hit:** At `5%` waste and `8%` sales tax, the checkout bill is **`$4,536`** (`1,000 × 1.05 × $4.00 × 1.08`), not `$4,000`—a **13.4% instant margin loss**. On `$100,000` of materials, that wipes out **`$13,400`** before Day 1.
-- **How This Workbook Fixes It:** Enter only the net blueprint quantity (`1,000`) and shelf unit price (`$4.00`). The sheet automatically inflates quantity for waste and applies sales tax to materials only (keeping crew labor tax-exempt).
-
-### 2. The "Blind Subcontractor Quote" Trap (Overpaying vs. Lowball Change-Order Bait)
-- **The Reality:** Subcontractors usually hand you one lump-sum quote (`$38,000`, `$48,500`, `$52,000`) with zero itemization. Without your own bottom-up baseline, you are negotiating blind.
-- **The Financial Hit:** Picking the `$38,000` lowball blindly often leads to `$12,000` in mid-build change orders for "excluded" valves or haul-away. Conversely, accepting `$48,500` during peak season means overpaying by thousands.
-- **How This Workbook Fixes It:** `04_Subcontractor_Comparison` benchmarks all three bids directly against your fully taxed, waste-adjusted BOQ baseline (say, `$42,000`), immediately exposing whether a bid is suspiciously low (`-9.5%`) or padded (`+15.5%`).
-
-### 3. The "80/20 Cost Concentration" Blind Spot
-- **The Reality:** Beginners waste days hunting for `$200` faucet discounts while ignoring structural unit rates. In residential construction, **just 3 of the 16 divisions (typically Framing, Concrete/Foundation, and MEP) swallow 50%–65% of the entire budget.**
-- **How This Workbook Fixes It:** `06_Dashboard` automatically ranks your **Top 3 Cost-Driving Divisions** by total cost and `$/sq ft`—so you spend 100% of your negotiation energy where the real money sits.
-
-### 4. The "Shoebox Receipt Post-Mortem" Blind Spot
-- **The Reality:** Budgeting in one sheet and stuffing receipts into a folder until Month 6 means you only discover an `$8,000` foundation overrun when the money is already gone.
-- **How This Workbook Fixes It:** `05_Budget_Cost_Control` lives inside the exact same workbook. Log real invoices per division and trigger an instant `⚠️ OVER BUDGET` flag in Month 1—leaving you months to trim `$8,000` from downstream cabinets, tile, or landscaping.
-
----
-
-## Manual DIY Spreadsheets vs. This Automated 16-Division BOQ Workbook
-
-| Construction Estimating & Cost Control Task | Blank / DIY Manual Excel Sheet (High Error Risk) | **This Automated 16-Division BOQ Workbook (Plug-and-Play)** |
+| Construction Budgeting Challenge | Typical DIY / Blank Spreadsheet Risk | This Automated 16-Division Excel Template |
 | :--- | :--- | :--- |
-| **Material Takeoff & Waste Math** | Hardcoded multipliers inside cells (`=1000*1.05`) that are impossible to audit or update | Enter net `Base Qty` once; blank waste cells inherit global default from `00_Parameters`, with optional item-level overrides |
-| **Sales Tax vs. Labor Separation** | Easy to forget sales tax completely (losing `6%–10%`) or mistakenly tax labor | Compounds `Adjusted Qty × Material Rate × Sales Tax` automatically while keeping Labor and Equipment/Sub costs cleanly separate |
-| **16 CSI Division Roll-Ups** | Inserting new rows breaks static `=SUM()` ranges, silently dropping thousands from bids | Dynamic `SUMIFS` database rolls up unlimited rows into **16 standard CSI divisions** and calculates `$/sq ft` automatically |
-| **Subcontractor Bid Leveling** | Vendor PDF quotes sit scattered in email with no baseline check | `04_Subcontractor_Comparison` benchmarks `Sub A / B / C` against your internal BOQ, auto-flagging lowest bidder & `$` / `%` variance |
-| **Budget vs. Actual Cost Control** | Actual receipts tracked separately from original estimate allowances | `05_Budget_Cost_Control` pairs Estimate, Approved Budget & Actual Spend side by side with instant `⚠️ OVER BUDGET` / `✅ OK` flags |
-| **Bank, Investor & Client Proposals** | Messy 500-row tables confuse clients and delay construction loan approvals | `06_Dashboard` generates a clean 1-screen executive summary of Base Cost, Contingency, Grand Total, `$/Sq Ft` & Top 3 Drivers |
+| **Material Takeoff (QTO) & Waste Math** | Hardcoding `=1000*1.05` inside cells makes lumberyard orders impossible to audit or update globally. | Enter only net blueprint quantities (`Base Qty`). Blank waste cells automatically inherit your global default from `00_Parameters`, while letting you override specific trades (`10%–15%`) cleanly. |
+| **Sales Tax vs. Labor Cost Separation** | Forgetting local sales tax (`6%–10%` loss) or accidentally taxing labor and equipment rentals. | Separates **Taxed Material Cost**, **Labor Cost**, and **Equipment/Sub Cost** automatically across every row of the BOQ. |
+| **16 CSI MasterFormat Division Roll-Ups** | Inserting new rows breaks static `=SUM(D2:D50)` ranges, silently dropping items from your bid total. | Dynamic `SUMIFS` spill architecture automatically rolls unlimited line items into **16 standard residential trades** and calculates **trade `$/sq ft`**—never drag or repair a formula. |
+| **Subcontractor Bid Leveling** | Vendor PDFs sit in email threads with no apples-to-apples comparison against your baseline. | `04_Subcontractor_Comparison` benchmarks `Sub A`, `Sub B`, and `Sub C` against your internal division estimate, auto-flagging the **lowest bidder, winning price, and `$` / `%` variance**. |
+| **Budget vs. Actual Job Costing** | Receipts live in a separate notebook or bank app, disconnected from original trade budgets. | `05_Budget_Cost_Control` aligns **Estimated Baseline, Approved Budget, and Actual Spend** by trade, triggering instant `⚠️ OVER BUDGET` or `✅ OK` status signals. |
+| **Lender, Investor & Client Presentations** | Handing a bank loan officer or homeowner a messy 400-row table slows approvals and kills confidence. | `06_Dashboard` rolls everything into one crisp executive view—and **Pro** adds a clean, client-ready PDF proposal sheet that hides your internal costs completely. |
 
 ---
 
-## About Theseus Workshop — Lightweight Offline Excel Decision Toolkits
+## Who This Is Built For (And Real-World Scenarios)
 
-**Theseus Workshop** builds affordable, zero-bloat local Excel decision toolkits for builders, contractors, estimators, and small business operators who want **1-minute analytical clarity without `$500/month` enterprise software subscriptions**.
+You don't need enterprise construction software (like Procore or Buildertrend) or an accounting background to run tight numbers and look like a seasoned pro in front of banks, clients, and subcontractors:
 
-- 📥 [**Get This Residential Construction Estimating & BOQ Workbook (One-Time Purchase · 30-Day Guarantee)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
-- 🎁 [**Start Free: Monthly Construction CVR & Accruals Template ($0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_boq_readme_crosslink)
-- 🧰 [**Browse All Construction & Business Excel Toolkits at Theseus Workshop**](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
+- **First-Time Owner-Builders & Self-Build Homeowners:** Build a lender-ready **16-division home construction budget** with realistic `$/sq ft` benchmarks and contingency reserves before buying land or sitting down with a construction loan officer.
+- **Small General Contractors (GCs) & Custom Home Builders:** Standardize bids for `1,500–3,500+ sq ft` homes, protect overhead and gross margins during peak bidding season, and send credible proposals in under an hour.
+- **Home Remodelers & Handyman Businesses:** Estimate kitchen, bath, basement, and addition projects where higher demolition waste (`10%–15%`), client upgrades (Change Orders), and finish allowances demand strict control—without monthly SaaS subscriptions.
+- **House Flippers & Real Estate Investors (BRRRR / Fix-and-Flip):** Underwrite rehab scopes of work (SOW) accurately before making an offer, ensuring your Maximum Allowable Offer (MAO) accounts for real taxed material costs, labor rates, and draw milestones.
+- **Specialty Subcontractors & Junior Estimators (Framing, Concrete, Roofing, Drywall, MEP):** Calculate exact supply house order quantities, crew labor costs, and equipment burdens consistently across every bid revision.
+
+> **Honest Scope Note:** This workbook is a dedicated **pre-construction estimating, material takeoff (BOQ), bid leveling, and division-level job costing tool** (plus proposals, change orders, and draw schedules in Pro). It is intentionally lightweight and does **not** replace double-entry tax accounting software (like QuickBooks) or complex critical-path Gantt scheduling suites.
 
 ---
 
-## Technical Details & Workbook Architecture
+## 5-Step Plug-and-Play Workflow (No Excel Formulas Needed)
+
+Every calculation engine, cross-sheet `SUMIFS` roll-up, tax multiplier, and over-budget flag is already built for you. Never write a formula or drag a cell down a column—just enter your numbers into the designated input cells:
+
+1. **Set Your Project Rules Once (`00_Parameters`):** Enter three global numbers: **Default Waste Rate** (e.g., `5%`), **Contingency Buffer** (e.g., `10%`), and **Local Sales Tax** (e.g., `8%`).
+2. **Define Project Size (`01_Project_Setup`):** Enter your project name and **Gross Floor Area (`sq ft`)** so every trade and KPI card calculates **`$/sq ft`** automatically.
+3. **Enter Blueprint Measurements & Unit Rates (`02_BOQ_Takeoff`):** Pick a trade from the **16 CSI Division dropdown**, enter your net `Base Qty`, and input **Material, Labor, and Equipment unit rates**. Waste, tax, and line totals populate automatically. *(In Pro, pull measurements straight from `12_Takeoff_Converters` and auto-fill unit rates from `13_Master_Pricebook`.)*
+4. **Compare Bids & Track Live Spend (`03` -> `05`):**
+   - Review trade totals in `03_Division_Summary`.
+   - Paste up to 3 vendor quotes (`Sub A / B / C`) into `04_Subcontractor_Comparison` to spot lowball traps or padded pricing.
+   - Log real supplier receipts and draws in `05_Budget_Cost_Control` to monitor `✅ OK` vs. `⚠️ OVER BUDGET` status in real time.
+5. **Review Your Executive Dashboard (`06_Dashboard`) — & Go Client-Facing in Pro (`07`–`11`):** Review your **Base Estimate, Contingency Reserve, Grand Total, Overall `$/Sq Ft`, and Top 3 Cost-Driving Divisions**. In the Pro Edition, proceed directly to `07_Pricing_Markup` and `08_Client_Proposal` to print a branded PDF bid in one click.
+
+👉 [**Test the core engine live in your browser**](https://hyvoid.github.io/residential-boq-template/) or [**download Free Core (`$0`) / Pro Contractor Edition on Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating).
+
+---
+
+## Under the Hood: Transparent Workbook Architecture & Audit Trail
+
+Good financial tools shouldn't be black boxes. Whether you are a beginner who wants peace of mind that the math won't break, or an experienced estimator auditing the logic before adopting it, here is exactly how the Core 7-sheet engine works (and how Pro extends it cleanly without VBA).
+
+### Core 7-Sheet Data Flow (`Input -> Calculation -> Aggregation -> Comparison -> Decision`)
+
+| Layer | Sheet | Role | Input / Automation |
+| :--- | :--- | :--- | :--- |
+| **Parameters** | `00_Parameters` | Global waste, contingency, tax rules & master 16 CSI Division list | Manual setup |
+| **Project Setup** | `01_Project_Setup` | Project identity and Gross Floor Area (`sq ft`) | Manual input |
+| **Master Data** | `02_BOQ_Takeoff` | Single Source of Truth for BOQ quantities, unit rates & item cost build-up | Manual input + dynamic spill formulas |
+| **Analysis** | `03_Division_Summary` | Automatic roll-up by 16 CSI Divisions (`%` share & `$/sq ft`) | 100% formula-generated |
+| **Comparison** | `04_Subcontractor_Comparison` | Internal baseline vs. `Sub A / B / C` quote leveling | Manual quotes + auto-variance |
+| **Control** | `05_Budget_Cost_Control` | Estimated vs. Approved Budget vs. Actual Spend & alerts | Manual actuals + auto-flags |
+| **Decision** | `06_Dashboard` | Executive KPIs, cost structure & Top 3 Cost Drivers | 100% formula-generated + charts |
+
+```text
+00_Parameters (Waste %, Contingency %, Sales Tax %, 16 CSI Divisions)
+      |
+      v
+01_Project_Setup (Gross Floor Area) ----------------+
+      |                                             |
+      v                                             |
+02_BOQ_Takeoff (Single Source of Truth)             |
+      |-- Adjusted Qty & Taxed Material Cost        |
+      |-- Labour Cost                               |
+      |-- Equip/Sub Cost                            |
+      +-- Total Item Cost                           |
+      |                                             |
+      v                                             v
+03_Division_Summary                         05_Budget_Cost_Control
+      |                                     (Approved vs. Actual Alerts)
+      +----------------> 04_Subcontractor_Comparison
+      |                  (Sub A / B / C Bid Leveling)
+      v
+06_Dashboard (Grand Total, $/Sq Ft, Top 3 Cost Drivers)
+      |
+      +--- [Pro Edition Extensions: 07_Pricing_Markup -> 08_Client_Proposal,
+            09_Change_Order_Log (syncs back to 05), 10_Draw_Schedule_CashFlow,
+            11_Scenario_VE_Simulator, 12_Takeoff_Converters & 13_Master_Pricebook]
+```
+
+### Protected Input vs. Formula Boundaries
+
+`02_BOQ_Takeoff` strictly separates manual entry columns from dynamic-array formula columns (anchored in Row 5) so routine data entry cannot break downstream calculations:
+- **Manual Input Columns:** `A:H` (Division, item details, Base Qty, unit, optional waste override), `J` (Material Rate), `L` (Labour Rate), `N` (Equip/Sub Rate).
+- **Automated Formula Columns (Do Not Overwrite):** `I` (Adjusted Qty), `K` (Material Cost), `M` (Labour Cost), `O:P` (Equip/Sub Cost & Total Item Cost).
 
 <details>
-<summary><strong>For technical reviewers, Excel practitioners, and collaborators (7-Sheet Architecture, 3 Estimating Traps, Worked Example, Dynamic-Array Formula Reference & Validation Rules)</strong></summary>
+<summary><strong>Click to expand: Complete Excel 365 Dynamic-Array Formula Reference (Core Engine)</strong></summary>
 
-### Workbook Architecture
+#### Global Parameters (`00_Parameters` & `01_Project_Setup`)
+- `00_Parameters!C4` = Default Waste Rate | `C5` = Contingency Rate | `C6` = Sales Tax Rate | `C7` = Currency Symbol | `E4:E19` = Master Division List
+- `01_Project_Setup!C6` = Gross Floor Area (master denominator for `$/sq ft`)
 
-The workbook contains seven core sheets arranged as a controlled `Input → Calculation → Aggregation → Comparison → Decision` flow.
-
-| Layer          | Sheet                         | Role                                                         | Input / Calculation             |
-| -------------- | ----------------------------- | ------------------------------------------------------------ | ------------------------------- |
-| Parameters     | `00_Parameters`               | Global assumptions and the master Division list              | Manual configuration            |
-| Project Setup  | `01_Project_Setup`            | Project identity and gross area                              | Manual input                    |
-| Master Data    | `02_BOQ_Takeoff`              | Central BOQ, quantities, rates, and item-level cost build-up | Manual input + dynamic formulas |
-| Analysis       | `03_Division_Summary`         | Division-level cost aggregation                              | Formula-generated               |
-| Comparison     | `04_Subcontractor_Comparison` | Internal estimate vs Sub A/B/C quotes                        | Manual quotes + formulas        |
-| Control        | `05_Budget_Cost_Control`      | Estimated vs approved budget vs actual                       | Manual budget/actual + formulas |
-| Decision Layer | `06_Dashboard`                | Project KPIs, cost structure, and risk indicators            | Formula-generated + charts      |
-
-The intended dependency chain is:
-
-```text
-00_Parameters
-      │
-      ├── default waste rate
-      ├── contingency rate
-      ├── sales tax rate
-      └── master Division list
-              │
-              ▼
-01_Project_Setup ───────────────┐
-      │                         │
-      ▼                         │
-02_BOQ_Takeoff                  │
-      │                         │
-      ├── Material Cost         │
-      ├── Labour Cost           │
-      ├── Equip/Sub Cost        │
-      └── Total Item Cost       │
-              │                 │
-              ▼                 ▼
-03_Division_Summary       05_Budget_Cost_Control
-              │
-              ├───────────────► 04_Subcontractor_Comparison
-              │
-              ▼
-        06_Dashboard
-```
-
-`02_BOQ_Takeoff` is the **Single Source of Truth** for detailed estimate data. Downstream sheets do not independently recreate item-level cost logic.
-
-### Input and Calculation Boundaries
-
-The BOQ sheet intentionally separates user-entered fields from formula-generated fields to prevent accidental formula overwrites.
-
-| Area | Columns | Control |
-| --- | --- | --- |
-| Manual input | A:H | Division, item information, quantities, units, and waste |
-| Formula | I | Adjusted Qty |
-| Manual input | J | Material Rate |
-| Formula | K | Material Cost |
-| Manual input | L | Labour Rate |
-| Formula | M | Labour Cost |
-| Manual input | N | Equip/Sub Rate |
-| Formula | O:P | Equip/Sub Cost and Total Item Cost |
-
-### Three Traps That Catch Even Experienced Estimators
-
-#### Trap 1 — Treating Base Quantity as the Purchase Quantity
-
-1. **Decision:** A material order is placed directly using the net architectural drawing takeoff quantity.
-2. **Faulty assumption:** The net measured area is treated as the final procurement quantity.
-3. **Impact on numbers:** A `1,000 sq ft` takeoff with a `5%` waste allowance requires purchasing `1,050 sq ft`, not `1,000 sq ft`.
-4. **Why it fails:** Off-cuts, breakage, and site fitting requirements exceed net measured dimensions.
-5. **Corrected approach:** Apply the item-specific waste rate where entered; otherwise inherit the centralized default waste parameter.
-6. **Corrected outcome:** The estimate automatically carries `1,050 sq ft` as the adjusted quantity for pricing and ordering.
-
-```excel
-=IF(F5:F1000="","",
-   F5:F1000*(1+IF(ISNUMBER(H5:H1000),
-                  H5:H1000,
-                  '00_Parameters'!$C$4)))
-```
-
-- `F` = Base Qty
-- `H` = Item Waste %
-- `00_Parameters!C4` = Default Waste Rate
-
----
-
-#### Trap 2 — Comparing a Subcontractor Quote to an Incomplete Internal Estimate
-
-1. **Decision:** A subcontractor quote is rejected as overpriced because it exceeds the internal estimate.
-2. **Faulty number:** The internal estimate omitted consistent sales tax treatment or waste adjustments.
-3. **Impact on numbers:** A vendor quote of `$48,500` against an incomplete `$42,000` baseline appears `$6,500` too high.
-4. **Why it fails:** Bid leveling only works when the internal baseline reflects full, tax-adjusted, waste-adjusted costs.
-5. **Corrected approach:** Use the fully built-up Division estimate from `03_Division_Summary` as the baseline, then automatically extract the lowest bid across Sub A, Sub B, and Sub C.
-6. **Corrected outcome:** The estimator can distinguish a genuine market premium from an incomplete internal takeoff before negotiating with the vendor.
-
-```excel
-=BYROW(C4:E19,LAMBDA(row,
-    LET(
-        minVal,MIN(row),
-        vendor,XLOOKUP(minVal,row,$C$3:$E$3,"N/A"),
-        HSTACK(minVal,vendor)
-    )
-))
-```
-
-The resulting minimum quote feeds the variance calculation against the internal estimate.
-
----
-
-#### Trap 3 — Looking at Actual Cost Without a Budget Baseline
-
-1. **Decision:** Actual project spending is reviewed in isolation from approved trade budgets.
-2. **Faulty metric:** `$37,800` of actual spending has no operational meaning without the approved budget benchmark.
-3. **Impact on numbers:** When compared against an approved budget of `$35,000`, that `$37,800` immediately reveals a `$2,800` cost overrun.
-4. **Why it fails:** Raw accounting totals do not tell a project manager whether a specific trade is performing within scope.
-5. **Corrected approach:** Align Actual Cost directly against Approved Budget by CSI Division.
-6. **Corrected outcome:** The workbook flags the Division as `⚠️ OVER BUDGET`, creating an immediate cost-control signal.
-
-```excel
-=HSTACK(
-    D4:D19-C4:C19,
-    IF(D4:D19>C4:C19,
-       "⚠️ OVER BUDGET",
-       "✅ OK")
-)
-```
-
-- `C` = Approved Budget
-- `D` = Actual Cost
-
-### Worked Example Scenario
-
-Consider a residential build with **2,000 sq ft** of gross floor area.
-
-The project is initialized in `00_Parameters` with a **5% default waste rate**, **10% contingency**, and **8% sales tax**. The estimator enters a line item into `02_BOQ_Takeoff`:
-
-| Input | Value |
-| --- | --- |
-| Base Qty | 1,000 sq ft |
-| Item Waste | Blank |
-| Material Rate | $4.00 |
-| Labour Rate | $2.50 |
-| Equip/Sub Rate | $0.50 |
-
-Because the item-specific waste field is blank, the model inherits the 5% default. The adjusted quantity becomes:
-
-```text
-1,000 × (1 + 5%) = 1,050 sq ft
-```
-
-Material cost includes the 8% sales tax:
-
-```text
-1,050 × $4.00 × 1.08 = $4,536
-```
-
-Labour cost is:
-
-```text
-1,050 × $2.50 = $2,625
-```
-
-Equipment/subcontract cost is:
-
-```text
-1,050 × $0.50 = $525
-```
-
-The resulting total item cost is:
-
-```text
-$4,536 + $2,625 + $525 = $7,686
-```
-
-The line flows into `03_Division_Summary`, contributing to the appropriate Division's material, labour, equipment/subcontract, and total cost.
-
-Assume the resulting project-level base construction estimate totals `$300,000`. The contingency reserve is:
-
-```text
-$300,000 × 10% = $30,000
-```
-
-The dashboard therefore presents a grand total estimate including contingency of:
-
-```text
-$300,000 + $30,000 = $330,000
-```
-
-At 2,000 sq ft, the resulting project-level cost indicator is:
-
-```text
-$330,000 ÷ 2,000 = $165 / sq ft
-```
-
-Beyond the `$330,000` headline figure, the model simultaneously exposes **which specific CSI Divisions drive that total, the exact split between materials, labour, and equipment/subcontracts, how subcontractor bids compare to your internal baseline, and whether live field spending has breached the approved budget**.
-
-### Formula Reference
-
-Global parameters are maintained centrally:
-
-```text
-C4 = Default Waste Rate
-C5 = Contingency Rate
-C6 = Sales Tax Rate
-C7 = Currency Symbol
-E4:E19 = Master Division List
-```
-
-`01_Project_Setup!C6` stores Gross Area and provides the denominator for cost-per-sq-ft calculations.
-
-#### Sheet 02 — BOQ Takeoff
+#### BOQ Line-Item Engine (`02_BOQ_Takeoff`, anchored in Row 5)
 
 **Adjusted Qty — `I5`**
-
 ```excel
 =IF(F5:F1000="","",
    F5:F1000*(1+IF(ISNUMBER(H5:H1000),
@@ -391,63 +215,50 @@ E4:E19 = Master Division List
                   '00_Parameters'!$C$4)))
 ```
 
-**Material Cost — `K5`**
-
+**Material Cost (Taxed) — `K5`**
 ```excel
 =IF(F5:F1000="","",
    I5:I1000*J5:J1000*(1+'00_Parameters'!$C$6))
 ```
 
 **Labour Cost — `M5`**
-
 ```excel
 =IF(F5:F1000="","",
    I5:I1000*L5:L1000)
 ```
 
 **Equip/Sub Cost — `O5`**
-
 ```excel
 =IF(F5:F1000="","",
    I5:I1000*N5:N1000)
 ```
 
 **Total Item Cost — `P5`**
-
 ```excel
 =IF(F5:F1000="","",
    K5:K1000+M5:M1000+O5:O1000)
 ```
 
-The formulas use dynamic-array spill logic anchored in row 5 so calculation rules cannot be corrupted by manual row-by-row dragging.
+#### Division Aggregation (`03_Division_Summary`)
 
-#### Sheet 03 — Division Summary
-
-**Division list — `A4`**
-
+**Division List — `A4`**
 ```excel
 ='00_Parameters'!E4:E19
 ```
 
-**Material, Labour, Equip/Sub, and Total Cost — `B4`**
-
+**Material, Labour, Equip/Sub & Total Cost — `B4`**
 ```excel
 =BYROW(A4#,LAMBDA(d,
     HSTACK(
-        SUMIFS('02_BOQ_Takeoff'!K5:K1000,
-               '02_BOQ_Takeoff'!A5:A1000,d),
-        SUMIFS('02_BOQ_Takeoff'!M5:M1000,
-               '02_BOQ_Takeoff'!A5:A1000,d),
-        SUMIFS('02_BOQ_Takeoff'!O5:O1000,
-               '02_BOQ_Takeoff'!A5:A1000,d),
-        SUMIFS('02_BOQ_Takeoff'!P5:P1000,
-               '02_BOQ_Takeoff'!A5:A1000,d)
+        SUMIFS('02_BOQ_Takeoff'!K5:K1000,'02_BOQ_Takeoff'!A5:A1000,d),
+        SUMIFS('02_BOQ_Takeoff'!M5:M1000,'02_BOQ_Takeoff'!A5:A1000,d),
+        SUMIFS('02_BOQ_Takeoff'!O5:O1000,'02_BOQ_Takeoff'!A5:A1000,d),
+        SUMIFS('02_BOQ_Takeoff'!P5:P1000,'02_BOQ_Takeoff'!A5:A1000,d)
     )
 ))
 ```
 
-**Cost Share and Cost / sq ft — `F4`**
-
+**Cost Share & Cost / sq ft — `F4`**
 ```excel
 =HSTACK(
     INDEX(B4#,,4)/SUM(INDEX(B4#,,4)),
@@ -455,16 +266,11 @@ The formulas use dynamic-array spill logic anchored in row 5 so calculation rule
 )
 ```
 
-#### Sheet 04 — Subcontractor Comparison
+#### Bid Leveling & Cost Control (`04_Subcontractor_Comparison` & `05_Budget_Cost_Control`)
 
-**Internal Estimate — `B4`**
+**Internal Estimate (`04!B4`):** `='03_Division_Summary'!E4#`
 
-```excel
-='03_Division_Summary'!E4#
-```
-
-**Lowest Quote and Vendor — `F4`**
-
+**Lowest Quote & Winning Vendor (`04!F4`)**
 ```excel
 =BYROW(C4:E19,LAMBDA(row,
     LET(
@@ -475,151 +281,109 @@ The formulas use dynamic-array spill logic anchored in row 5 so calculation rule
 ))
 ```
 
-**Variance vs Base and Variance % — `H4`**
-
+**Variance vs. Baseline & Variance % (`04!H4`)**
 ```excel
-=HSTACK(
-    F4#-B4#,
-    (F4#-B4#)/B4#
-)
+=HSTACK(F4#-B4#, (F4#-B4#)/B4#)
 ```
 
-#### Sheet 05 — Budget Cost Control
-
-**Budget Variance and Status Flag — `E4`**
-
+**Budget Variance & Over-Budget Alert (`05!E4`)**
 ```excel
 =HSTACK(
     D4:D19-C4:C19,
-    IF(D4:D19>C4:C19,
-       "⚠️ OVER BUDGET",
-       "✅ OK")
+    IF(D4:D19>C4:C19,"⚠️ OVER BUDGET","✅ OK")
 )
 ```
 
-#### Sheet 06 — Dashboard
-
-**Total Estimate**
-
+#### Executive Dashboard (`06_Dashboard`)
+- **Total Base Estimate:** `=SUM('03_Division_Summary'!E4#)`
+- **Contingency Reserve:** `=B4*'00_Parameters'!$C$5`
+- **Grand Total Estimate:** `=B4+B5`
+- **Project Cost / sq ft:** `=B6/'01_Project_Setup'!$C$6`
+- **Top 3 Cost-Driving Divisions:**
 ```excel
-=SUM('03_Division_Summary'!E4#)
+=CHOOSEROWS(SORT('03_Division_Summary'!A4:E19,5,-1),1,2,3)
 ```
-
-**Contingency**
-
-```excel
-=B4*'00_Parameters'!$C$5
-```
-
-**Grand Total**
-
-```excel
-=B4+B5
-```
-
-**Cost / sq ft**
-
-```excel
-=B6/'01_Project_Setup'!$C$6
-```
-
-**Top 3 Cost Divisions**
-
-```excel
-=CHOOSEROWS(
-    SORT('03_Division_Summary'!A4:E19,5,-1),
-    1,2,3
-)
-```
-
-### Validation Rules
-
-| Field | Rule | Error Behavior |
-| --- | --- | --- |
-| `00_Parameters!C4` | Default Waste Rate should be a percentage | Invalid percentage produces unreliable adjusted quantities |
-| `00_Parameters!C5` | Contingency Rate should be a percentage | Invalid value affects Grand Total |
-| `00_Parameters!C6` | Sales Tax Rate should be a percentage | Material cost calculation becomes incorrect |
-| `00_Parameters!E4:E19` | Division list is the controlled master list | Inconsistent Division names break aggregation |
-| `01_Project_Setup!C6` | Gross Area must be numeric and positive | Cost-per-sq-ft calculations cannot be valid otherwise |
-| `02_BOQ_Takeoff!A:A` | Division should be selected from the master list | Unmatched values may not appear in Division summaries |
-| `02_BOQ_Takeoff!F:F` | Base Qty must be numeric | Formula outputs remain blank when no valid quantity is present |
-| `02_BOQ_Takeoff!G:G` | Unit should be stored separately from quantity | Prevents quantities such as `1500 sq ft` from being treated as text |
-| `02_BOQ_Takeoff!H:H` | Item Waste % may be blank or numeric percentage | Blank values inherit the global default |
-| `02_BOQ_Takeoff!J:J` | Material Rate should be numeric | Material cost cannot calculate correctly from text |
-| `02_BOQ_Takeoff!L:L` | Labour Rate should be numeric | Labour cost cannot calculate correctly from text |
-| `02_BOQ_Takeoff!N:N` | Equip/Sub Rate should be numeric | Equipment/subcontract cost cannot calculate correctly from text |
-| `04_Subcontractor_Comparison!C:E` | Quote values should be numeric | Lowest-quote logic may fail or return invalid comparisons |
-| `05_Budget_Cost_Control!C:C` | Approved Budget should be numeric | Budget variance cannot be evaluated correctly |
-| `05_Budget_Cost_Control!D:D` | Actual Cost should be numeric | Budget status cannot be evaluated correctly |
-| Formula spill ranges | Destination cells must remain clear | Excel returns `#SPILL!` when blocked |
-| Workbook calculation | Excel should use Automatic calculation | Updated parameters may not immediately propagate |
-| Excel version | Microsoft 365 or Excel 2021+ | Older versions may return `#NAME?` for unsupported functions |
-
-### Cross-Sheet Validation
-
-The model's main parameter references are traceable across sheets:
-
-```text
-00_Parameters!C4  → 02_BOQ_Takeoff!I5
-Default Waste Rate → Adjusted Qty
-
-00_Parameters!C5  → 06_Dashboard!B5
-Contingency Rate   → Contingency
-
-00_Parameters!C6  → 02_BOQ_Takeoff!K5
-Sales Tax Rate     → Material Cost
-
-00_Parameters!E4:E19 → 03_Division_Summary!A4
-Master Divisions     → Division aggregation
-
-01_Project_Setup!C6 → 03_Division_Summary!G4
-Gross Area           → Division cost / sq ft
-
-01_Project_Setup!C6 → 06_Dashboard!B7
-Gross Area           → Project cost / sq ft
-```
-
-### Operating and Maintenance Notes
-
-- **Recommended Excel environment:** Microsoft 365 or Excel 2021+ with Dynamic Array support (`BYROW`, `LAMBDA`, `HSTACK`, `CHOOSEROWS`, `XLOOKUP`) and `Automatic` calculation enabled.
-- **Recommended BOQ volume:** Up to **10,000 rows** for smooth calculation performance (typical residential projects require **200–1,000 rows**).
-- **Data maintenance:** Enter raw data only in designated manual-input columns (`A:H`, `J`, `L`, `N`); do not overwrite spill formula cells (`I`, `K`, `M`, `O:P`).
-- **Troubleshooting `#SPILL!`:** Clear any stray text, spaces, or numbers blocking the dynamic array output rows below row 5.
 
 </details>
 
+<details>
+<summary><strong>Click to expand: Data Validation Rules & Cross-Sheet Traceability</strong></summary>
+
+| Field | Validation Rule | Why It Matters |
+| :--- | :--- | :--- |
+| `00_Parameters!C4:C6` | Percentage values (`Waste`, `Contingency`, `Sales Tax`) | Drives adjusted quantities, material tax, and grand total reserve |
+| `00_Parameters!E4:E19` | Controlled master Division list | Ensures exact matching for `SUMIFS` division roll-ups |
+| `01_Project_Setup!C6` | Positive numeric Gross Floor Area | Required denominator for valid `$/sq ft` metrics |
+| `02_BOQ_Takeoff!A:A` | Select from master Division dropdown | Prevents orphan line items missing from `03_Division_Summary` |
+| `02_BOQ_Takeoff!F:F` & `G:G` | Numeric `Base Qty` kept separate from text `Unit` | Prevents entries like `"1500 sq ft"` from breaking math |
+| `02_BOQ_Takeoff!H:H` | Blank or numeric percentage | Blank cells cleanly inherit the global default waste rate |
+| `02_BOQ_Takeoff!J, L, N` | Numeric unit rates (`Material`, `Labour`, `Equip/Sub`) | Required for accurate cost build-up |
+| `04!C:E` & `05!C:D` | Numeric quotes, approved budgets, and actual spend | Ensures accurate lowest-bid detection and variance alerts |
+| Dynamic Spill Ranges | Keep cells below Row 5 clear in formula columns | Prevents `#SPILL!` errors |
+
+#### Cross-Sheet Parameter Traceability
+```text
+00_Parameters!C4      -> 02_BOQ_Takeoff!I5        (Default Waste Rate -> Adjusted Qty)
+00_Parameters!C5      -> 06_Dashboard!B5          (Contingency Rate   -> Contingency Reserve)
+00_Parameters!C6      -> 02_BOQ_Takeoff!K5        (Sales Tax Rate     -> Taxed Material Cost)
+00_Parameters!E4:E19  -> 03_Division_Summary!A4   (Master Divisions   -> Division Aggregation)
+01_Project_Setup!C6   -> 03_Division_Summary!G4   (Gross Area         -> Trade $/sq ft)
+01_Project_Setup!C6   -> 06_Dashboard!B7          (Gross Area         -> Project $/sq ft)
+```
+
+</details>
+
+### Operating & Compatibility Notes
+- **Recommended Environment:** Microsoft 365 or Excel 2021+ (Windows or Mac) with Dynamic Arrays and `Automatic` calculation enabled. *(Note: Excel 365 Checkboxes in Pro Module 4 require Microsoft 365, with clean `TRUE/FALSE` fallback compatibility in Excel 2021+.)*
+- **No VBA / No Macros:** 100% native Excel formulas—no security warnings, no macro-blocking headaches.
+- **Capacity:** Smooth performance up to **10,000 BOQ rows** (typical residential projects use `200–1,000` rows).
+- **Quick Troubleshooting (`#SPILL!`):** Simply clear any stray text or spaces blocking the automated output columns below Row 5.
+
 ---
 
-## Other Decision-Support Tools in This Series
+## About Theseus Workshop & Expand Your Construction Decision Workflow
 
-Explore more lightweight browser calculators and offline Excel toolkits from **[Theseus Workshop](https://theseusworkshop.com/)**:
+At **Theseus Workshop**, we build lightweight, high-value Excel decision tools for small businesses, builders, and independent operators who need sharp commercial clarity—without paying thousands of dollars a year for bloated enterprise software features they will never use.
 
-- 🎁 **[Construction Monthly CVR & Accruals Excel Template (Free · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Start here free:* Reconcile certified value, unbilled site accruals, variation risk, and EAC profit forecasts at month-end.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Integrate budgets, approved change orders, SOV progress billing, retainage, and rolling cash flow into one single-project control system.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Standardize construction tender estimating and transform completed estimates into reusable cost libraries.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compare construction estimates against actual costs throughout project delivery using AIA-standard formats.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculate foundation concrete volumes, formwork areas, earthwork quantities, bar bending schedules (BBS), and BOQ bid values from measured structural dimensions.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estimate drill-and-blast tunnel excavation, drilling, blasting, support, equipment, and labour requirements into a complete BOQ.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compare industrial energy sources on a true useful-energy lifecycle TCO basis.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Apply DIN 743 shaft calculation standards to engineering design decisions.
+Start with our **Free Core Edition (`$0`)** to prove the workflow on your next build, upgrade to the **Pro Contractor Edition** when you need client-ready proposals and draw schedules, and explore the rest of our **plug-and-play construction workflow library** as your projects grow:
+
+### 🏗️ Construction Commercial Workflow Suite (Next Steps for Growing Projects)
+
+- **Pre-Construction & Detailed Takeoffs**
+  - [**construction-estimating**](https://github.com/HyVoid/construction-estimating) — *What will this tender scope cost under current assumptions?* Standardize construction tender estimating and convert finished bids into a reusable historical cost library.
+  - [**Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit**](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit) — *How much concrete, formwork, earthwork, and rebar does the foundation actually require?* Trace every commercial foundation bid directly back to measured structural dimensions and automated Bar Bending Schedules (BBS).
+  - [**tunnel-cost-estimator-boq-excel**](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel) — *What will a drill-and-blast tunnel project cost under a given excavation cycle?* Model drilling, blasting, support, equipment, and labor into a complete civil BOQ.
+- **Active Job Site Delivery, Billing & Cash Flow Control**
+  - [**aia-construction-cost-tracker-excel**](https://github.com/HyVoid/aia-construction-cost-tracker-excel) — *How do estimates and tracked costs align through project delivery?* Track construction budgets against actual spend using AIA-standard billing and reporting formats.
+  - [**construction-project-management-excel**](https://github.com/HyVoid/construction-project-management-excel) — *What is my true project cash position after change orders and progress draws?* Unify budgets, approved change orders, progress billing, and cash flow into one construction control framework.
+
+<details>
+<summary><strong>Other Engineering & Industrial Tools in the Theseus Workshop Collection</strong></summary>
+
+- [**DIN-743-Shaft-Calculations**](https://github.com/HyVoid/DIN-743-Shaft-Calculations) — Apply DIN 743 shaft calculation standards directly to mechanical engineering design checks.
+- [**industrial-energy-tco-calculator**](https://github.com/HyVoid/industrial-energy-tco-calculator) — Compare industrial energy options on a true useful-energy Total Cost of Ownership (TCO) basis across fuel, efficiency, and infrastructure investment.
+
+</details>
+
+### 🔗 Get Started Today
+- 📥 [**Get the Free Core Edition (`$0`) or Upgrade to Pro Contractor Edition on Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
+- 🏪 [**Browse the Complete Theseus Workshop Excel Toolkit Storefront**](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
 
 ---
 
-## Questions, Feedback & Product Updates
+## Questions, Feedback & Ongoing Updates
 
-This repository is part of the **Theseus Workshop** collection of lightweight, reusable business decision-support tools. Feedback is welcome, including questions about how to use the workbook, workflow gaps, reproducible calculation problems, and ideas for improving the tool.
+This workbook is actively maintained as part of the **Theseus Workshop** collection. If you run into a workflow gap, have a question about applying it to your project, or want to suggest an improvement for a future update:
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the [**Report a bug**](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) issue form in this repository. Please include the workbook / tool version, the relevant workflow area, expected vs. actual result, and reproducible steps.
+- **Usage questions & estimating help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Feature ideas & workflow requests:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Release notes & workbook updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Bug reports:** Use the **Report a bug** issue template in this repository (please include workbook version, edition, sheet name, expected vs. actual result, and reproducible steps).
 
 ### Privacy & Data Handling Notice
 
-Do not submit client addresses, construction drawings, live tender documents, supplier quotes, or subcontractor pricing. Use synthetic or adequately de-identified examples when reporting an issue. Do not publish raw workbooks, customer / supplier / employee / tenant / property / investor / production / payroll / transaction records, confidential commercial data, credentials, or screenshots containing sensitive information in public GitHub issues or discussions.
-
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Review the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+When opening public GitHub issues or discussions, **do not upload real client addresses, architectural blueprints, live tender documents, supplier invoices, or confidential subcontractor pricing**. Please use synthetic or de-identified numbers only. For the browser-based calculator, do not infer data retention behavior from the UI alone—use synthetic figures whenever you are unsure.
 
 ## License
 
-This project is released under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for the full license text.
+The open-source Core Edition documentation and browser calculator in this repository are released under the **Apache License 2.0**. See the [`LICENSE`](LICENSE) file for the full license text.
