@@ -2,22 +2,22 @@ import React from 'react';
 import {
   BarChart3,
   Calculator,
+  CalendarClock,
   ChevronLeft,
   ChevronRight,
   Database,
-  DollarSign,
   Download,
   FileSpreadsheet,
+  FileText,
   FolderKanban,
   LayoutDashboard,
+  Lock,
   PieChart,
   RotateCcw,
   Scale,
   Settings,
-  ShieldCheck,
   TrendingUp,
   Upload,
-  Zap,
 } from 'lucide-react';
 import { TabId } from '../types';
 
@@ -34,23 +34,25 @@ interface SidebarProps {
   onExportBackup: () => void;
   onImportBackup: (file: File) => void;
   onResetData: () => void;
+  onOpenExcelExport: () => void;
+}
+
+interface NavItem {
+  id: TabId;
+  sheetNum: string;
+  label: string;
+  icon: React.ElementType;
+  isLockedPro?: boolean;
 }
 
 interface NavSection {
   title: string;
-  items: {
-    id: TabId;
-    sheetNum: string;
-    label: string;
-    icon: React.ElementType;
-    badge?: string;
-  }[];
+  items: NavItem[];
 }
 
 export const Sidebar: React.FC<SidebarProps> = ({
   activeTab,
   onSelectTab,
-  projectName,
   isCollapsed,
   onToggleCollapse,
   isMobileOpen,
@@ -60,6 +62,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   onExportBackup,
   onImportBackup,
   onResetData,
+  onOpenExcelExport,
 }) => {
   const fileInputRef = React.useRef<HTMLInputElement>(null);
 
@@ -78,7 +81,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
           sheetNum: '07',
           label: 'Interactive Chart Studio',
           icon: BarChart3,
-          badge: 'Live',
         },
       ],
     },
@@ -133,6 +135,25 @@ export const Sidebar: React.FC<SidebarProps> = ({
         },
       ],
     },
+    {
+      title: 'Pro Contractor Preview',
+      items: [
+        {
+          id: '08_Pro_Client_Quote',
+          sheetNum: 'PRO',
+          label: 'Client Quote PDF (Pro)',
+          icon: FileText,
+          isLockedPro: true,
+        },
+        {
+          id: '09_Pro_Change_Orders',
+          sheetNum: 'PRO',
+          label: 'Change Orders & Cash Flow',
+          icon: CalendarClock,
+          isLockedPro: true,
+        },
+      ],
+    },
   ];
 
   const handleNavClick = (tabId: TabId) => {
@@ -143,10 +164,10 @@ export const Sidebar: React.FC<SidebarProps> = ({
   };
 
   const formatLastSavedTime = (isoString: string) => {
-    if (!isoString) return 'Never';
+    if (!isoString) return 'Local';
     try {
       const d = new Date(isoString);
-      return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
     } catch {
       return 'Recent';
     }
@@ -184,19 +205,14 @@ export const Sidebar: React.FC<SidebarProps> = ({
             </div>
             {!isCollapsed && (
               <div className="flex flex-col min-w-0 pr-0.5">
-                <div className="flex items-center gap-1.5">
-                  <span
-                    className="font-mono font-bold text-[11px] text-[#051C2C] tracking-wider uppercase truncate leading-none"
-                    title="Theseus Workshop"
-                  >
-                    Theseus Workshop
-                  </span>
-                  <span className="text-[9px] font-mono px-1 py-0.2 rounded bg-slate-100 text-slate-600 font-semibold flex-shrink-0">
-                    EXCEL
-                  </span>
-                </div>
                 <span
-                  className="text-[10px] text-slate-600 leading-snug line-clamp-2 mt-0.5 font-medium"
+                  className="font-mono font-bold text-[11px] text-[#051C2C] tracking-wider uppercase truncate leading-none"
+                  title="Theseus Workshop"
+                >
+                  Theseus Workshop
+                </span>
+                <span
+                  className="text-[10px] text-slate-600 leading-snug line-clamp-2 mt-1 font-medium"
                   title="Estimate Residential BOQ Costs and Control Project Budgets in Excel"
                 >
                   Estimate Residential BOQ Costs and Control Project Budgets in Excel
@@ -240,35 +256,33 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     title={isCollapsed ? item.label : undefined}
                     className={`w-full flex items-center gap-3 px-2.5 py-2 rounded-lg text-left text-xs font-semibold transition-all cursor-pointer group relative ${
                       isActive
-                        ? 'bg-slate-100 text-[#051C2C] font-bold shadow-xs'
-                        : 'text-slate-600 hover:bg-slate-50 hover:text-[#051C2C]'
+                        ? 'bg-slate-100 text-[#051C2C] font-bold'
+                        : item.isLockedPro
+                          ? 'text-slate-600 hover:bg-blue-50/60 hover:text-[#1E3A5F]'
+                          : 'text-slate-600 hover:bg-slate-50 hover:text-[#051C2C]'
                     }`}
                   >
-                    {/* Active Left Indicator Bar */}
-                    {isActive && (
-                      <div
-                        className="absolute left-0 top-1.5 bottom-1.5 w-1 rounded-r"
-                        style={{ backgroundColor: 'var(--accent)' }}
-                      />
-                    )}
-
                     <IconComponent
                       className={`w-4 h-4 flex-shrink-0 transition-colors ${
                         isActive
                           ? 'text-[#2251FF]'
-                          : 'text-slate-400 group-hover:text-slate-700'
+                          : item.isLockedPro
+                            ? 'text-[#1E3A5F]/70 group-hover:text-[#2251FF]'
+                            : 'text-slate-400 group-hover:text-slate-700'
                       }`}
                     />
 
                     {!isCollapsed && (
-                      <div className="flex-1 flex items-center justify-between truncate">
+                      <div className="flex-1 flex items-center justify-between gap-1.5 min-w-0">
                         <span className="truncate">{item.label}</span>
-                        {item.badge ? (
-                          <span className="pill pill-active text-[9px] px-1.5 py-0.2">
-                            {item.badge}
-                          </span>
+                        {item.isLockedPro ? (
+                          <Lock
+                            className={`w-3.5 h-3.5 shrink-0 ${
+                              isActive ? 'text-[#2251FF]' : 'text-slate-400 group-hover:text-[#2251FF]'
+                            }`}
+                          />
                         ) : (
-                          <span className="text-[10px] font-mono opacity-50 ml-1">
+                          <span className="text-[10px] font-mono opacity-50 ml-1 shrink-0">
                             {item.sheetNum}
                           </span>
                         )}
@@ -283,13 +297,26 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
         {/* Storage Status & Action Bar */}
         <div className="p-3 border-t border-[#E2E2E2] bg-slate-50/70 flex-shrink-0 space-y-2">
+          {/* Excel Save / Download Action */}
+          <button
+            id="sidebar-btn-save-excel"
+            onClick={() => {
+              onOpenExcelExport();
+              if (isMobileOpen) onCloseMobile();
+            }}
+            title="Save / Export to Excel (.xlsx)"
+            className="w-full btn justify-center text-[11px] py-2 px-2.5 text-white bg-[#051C2C] hover:bg-[#1E3A5F] whitespace-nowrap"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5 flex-shrink-0" />
+            {!isCollapsed && <span>Save to Excel (.xlsx)</span>}
+          </button>
+
           {!isCollapsed && (
-            <div className="flex items-center justify-between text-[11px] text-[#888888] px-1 pb-1">
-              <span className="flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span>Auto-Saved</span>
+            <div className="flex items-center justify-between text-[11px] text-[#888888] px-1 pt-0.5">
+              <span>Browser storage</span>
+              <span className="font-mono text-[10px] text-slate-500 tabular-nums">
+                {formatLastSavedTime(lastSaved)}
               </span>
-              <span className="font-mono text-[10px] text-slate-500">{formatLastSavedTime(lastSaved)}</span>
             </div>
           )}
 
@@ -298,7 +325,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <button
               onClick={onOpenBulkCsv}
               title="Bulk CSV Import"
-              className="btn btn-secondary justify-center text-[11px] py-1.5 px-2"
+              className="btn btn-secondary justify-center text-[11px] py-1.5 px-2 whitespace-nowrap"
             >
               <Upload className="w-3.5 h-3.5 text-slate-600 flex-shrink-0" />
               {!isCollapsed && <span>Bulk CSV</span>}
@@ -307,16 +334,16 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <button
               onClick={onExportBackup}
               title="Export JSON Backup"
-              className="btn btn-secondary justify-center text-[11px] py-1.5 px-2"
+              className="btn btn-secondary justify-center text-[11px] py-1.5 px-2 whitespace-nowrap"
             >
               <Download className="w-3.5 h-3.5 text-slate-600 flex-shrink-0" />
-              {!isCollapsed && <span>Export</span>}
+              {!isCollapsed && <span>JSON</span>}
             </button>
 
             <button
               onClick={() => fileInputRef.current?.click()}
               title="Import JSON Backup"
-              className="btn btn-secondary justify-center text-[11px] py-1.5 px-2"
+              className="btn btn-secondary justify-center text-[11px] py-1.5 px-2 whitespace-nowrap"
             >
               <Database className="w-3.5 h-3.5 text-slate-600 flex-shrink-0" />
               {!isCollapsed && <span>Restore</span>}
@@ -325,7 +352,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <button
               onClick={onResetData}
               title="Reset to Baseline"
-              className="btn justify-center text-[11px] py-1.5 px-2 text-white"
+              className="btn justify-center text-[11px] py-1.5 px-2 text-white whitespace-nowrap"
               style={{ backgroundColor: 'var(--error)' }}
             >
               <RotateCcw className="w-3.5 h-3.5 flex-shrink-0" />

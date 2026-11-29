@@ -1,15 +1,16 @@
 import React from 'react';
 import {
+  ArrowRight,
   BarChart3,
+  Download,
+  FileSpreadsheet,
   Menu,
   PanelLeftClose,
   PanelLeftOpen,
-  Sparkles,
-  Upload,
-  Download,
 } from 'lucide-react';
 import { TabId, ProjectParameters, ProjectSetup } from '../types';
 import { formatCurrency } from '../utils/formatters';
+import { buildGumroadUrl } from '../utils/links';
 
 interface TopBarProps {
   activeTab: TabId;
@@ -23,6 +24,7 @@ interface TopBarProps {
   totalEstimateCost: number;
   onOpenBulkCsv: () => void;
   onExportBackup: () => void;
+  onOpenExcelExport: () => void;
 }
 
 const TAB_TITLES: Record<TabId, { sheet: string; title: string; subtitle: string }> = {
@@ -66,6 +68,16 @@ const TAB_TITLES: Record<TabId, { sheet: string; title: string; subtitle: string
     title: 'Global Cost Multipliers & Parameters',
     subtitle: 'Waste rates, sales taxes, risk contingencies & divisions',
   },
+  '08_Pro_Client_Quote': {
+    sheet: 'PRO MODULE',
+    title: 'Client Quote PDF & True Margin Engine',
+    subtitle: 'Printable client proposal without exposing raw internal BOQ unit costs',
+  },
+  '09_Pro_Change_Orders': {
+    sheet: 'PRO MODULE',
+    title: 'Change Orders & Milestone Draw Schedule',
+    subtitle: 'Track approved scope changes, revised margin & progress draw cash flow',
+  },
 };
 
 export const TopBar: React.FC<TopBarProps> = ({
@@ -74,12 +86,10 @@ export const TopBar: React.FC<TopBarProps> = ({
   isSidebarCollapsed,
   onToggleSidebar,
   onOpenMobileMenu,
-  projectName,
   projectSetup,
   parameters,
   totalEstimateCost,
-  onOpenBulkCsv,
-  onExportBackup,
+  onOpenExcelExport,
 }) => {
   const currentTabInfo = TAB_TITLES[activeTab] || {
     sheet: 'ACTIVE',
@@ -95,6 +105,46 @@ export const TopBar: React.FC<TopBarProps> = ({
         boxShadow: '0 1px 3px rgba(0, 0, 0, 0.03)',
       }}
     >
+      {/* Layer 1: Slim Sticky Top Utility Bar (Desktop & Tablet) */}
+      <div className="hidden md:flex h-10 px-6 md:px-8 items-center justify-between gap-4 bg-[#F8F9FA] border-b border-slate-200/80 text-xs">
+        <div className="flex items-center gap-2 text-slate-600 truncate">
+          <span className="font-medium text-[#051C2C]">Interactive Browser Preview</span>
+          <span className="text-slate-300" aria-hidden="true">
+            ·
+          </span>
+          <span>No Signup</span>
+          <span className="text-slate-300" aria-hidden="true">
+            ·
+          </span>
+          <span className="truncate">Data stays in your browser</span>
+        </div>
+
+        <div className="flex items-center gap-4 shrink-0">
+          <a
+            id="cta-top-compare-pro"
+            href={buildGumroadUrl('demo_top_pro')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-xs font-medium text-[#1E3A5F] hover:text-[#2251FF] transition-colors whitespace-nowrap shrink-0"
+          >
+            <span>Compare Pro Edition</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </a>
+
+          <a
+            id="cta-top-download-free"
+            href={buildGumroadUrl('demo_top_free')}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-md text-xs font-semibold text-white bg-[#051C2C] hover:bg-[#1E3A5F] transition-colors whitespace-nowrap shrink-0"
+          >
+            <Download className="w-3.5 h-3.5" />
+            <span>Download Free Excel ($0)</span>
+          </a>
+        </div>
+      </div>
+
+      {/* Main Workspace Header Row */}
       <div className="h-14 px-4 sm:px-6 md:px-8 flex items-center justify-between gap-3">
         {/* Left: Sidebar Toggle + Brand Tag + Current Sheet Title */}
         <div className="flex items-center gap-3 min-w-0">
@@ -121,7 +171,11 @@ export const TopBar: React.FC<TopBarProps> = ({
           </button>
 
           {/* Brand & Application indicator (displayed when sidebar collapsed or on mobile screens) */}
-          <div className={`${isSidebarCollapsed ? 'flex' : 'flex lg:hidden'} items-center gap-2 pr-3 mr-0.5 border-r border-slate-200 flex-shrink-0`}>
+          <div
+            className={`${
+              isSidebarCollapsed ? 'flex' : 'flex lg:hidden'
+            } items-center gap-2 pr-3 mr-0.5 border-r border-slate-200 flex-shrink-0`}
+          >
             <div
               className="w-7 h-7 rounded-md bg-[#051C2C] text-white flex items-center justify-center font-mono text-[10px] font-bold shadow-xs flex-shrink-0"
               title="Theseus Workshop"
@@ -129,83 +183,90 @@ export const TopBar: React.FC<TopBarProps> = ({
               TW
             </div>
             <div className="flex flex-col">
-              <span className="font-mono font-bold text-[10px] uppercase tracking-wider text-slate-800 leading-tight">
+              <span className="font-mono font-bold text-[10px] uppercase tracking-wider text-slate-800 leading-tight whitespace-nowrap">
                 Theseus Workshop
               </span>
               <span
-                className="text-[10px] text-slate-500 leading-tight truncate max-w-[170px] sm:max-w-[240px]"
+                className="text-[10px] text-slate-500 leading-tight truncate max-w-[140px] sm:max-w-[220px]"
                 title="Estimate Residential BOQ Costs and Control Project Budgets in Excel"
               >
-                Estimate Residential BOQ Costs in Excel
+                Residential BOQ Estimator
               </span>
             </div>
           </div>
 
           <div className="flex items-center gap-2.5 truncate">
-            <span className="hidden sm:inline-block font-mono text-[10px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700 uppercase tracking-wider">
+            <span className="hidden sm:inline-block font-mono text-[10px] font-semibold text-slate-500 uppercase tracking-wider whitespace-nowrap shrink-0">
               {currentTabInfo.sheet}
             </span>
+            <span className="hidden sm:inline text-slate-300" aria-hidden="true">
+              /
+            </span>
             <div className="flex flex-col truncate">
-              <h1 className="font-serif font-bold text-sm sm:text-base text-[#051C2C] tracking-tight leading-tight truncate">
+              <span className="font-serif font-bold text-sm sm:text-base text-[#051C2C] tracking-tight leading-tight truncate">
                 {currentTabInfo.title}
-              </h1>
-              <p className="hidden md:block text-[11px] text-[#888888] truncate">
+              </span>
+              <p className="hidden xl:block text-[11px] text-[#888888] truncate">
                 {currentTabInfo.subtitle}
               </p>
             </div>
           </div>
         </div>
 
-        {/* Right: Key Metric Summary Pill + Quick Chart Studio Switcher */}
+        {/* Right: Key Metric Summary + Action Triggers */}
         <div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
-          {/* Real-time Project Stat Badge */}
-          <div className="hidden sm:flex items-center gap-3 px-3 py-1 bg-slate-50 rounded-lg border border-slate-200/80 text-xs">
-            <div className="flex items-center gap-1.5">
-              <span className="text-[10px] text-[#888888] uppercase font-semibold">GFA:</span>
-              <span className="font-semibold text-[#051C2C]">
+          {/* Real-time Project Stat Summary */}
+          <div className="hidden lg:flex items-center gap-3 text-xs text-slate-600 pr-2 border-r border-slate-200">
+            <div className="flex items-center gap-1.5 whitespace-nowrap">
+              <span className="text-[11px] text-[#888888]">GFA</span>
+              <span className="font-semibold text-[#051C2C] tabular-nums">
                 {projectSetup.grossArea.toLocaleString()} sq ft
               </span>
             </div>
-            <div className="h-3 w-px bg-slate-300" />
-            <div className="flex items-center gap-1.5">
-              <span className="text-[10px] text-[#888888] uppercase font-semibold">Total:</span>
-              <span className="font-serif font-bold text-[#051C2C]">
+            <span className="text-slate-300" aria-hidden="true">
+              ·
+            </span>
+            <div className="flex items-center gap-1.5 whitespace-nowrap">
+              <span className="text-[11px] text-[#888888]">Estimate</span>
+              <span className="font-serif font-bold text-[#051C2C] tabular-nums">
                 {formatCurrency(totalEstimateCost, parameters.currencySymbol)}
               </span>
             </div>
           </div>
+
+          {/* Primary Save / Export to Excel Hook (triggers Layer 2 Modal) */}
+          <button
+            id="topbar-btn-save-excel"
+            onClick={onOpenExcelExport}
+            className="btn btn-primary text-xs whitespace-nowrap shrink-0"
+            title="Save or export your estimate to Microsoft Excel (.xlsx)"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5 shrink-0" />
+            <span className="hidden sm:inline">Save / Export to Excel (.xlsx)</span>
+            <span className="sm:hidden">Save Excel</span>
+          </button>
 
           {/* Quick Tab Shortcut to Chart Visualizer */}
           {activeTab !== '07_Visualizer' ? (
             <button
               id="topbar-btn-chart-studio"
               onClick={() => onSelectTab('07_Visualizer')}
-              className="btn btn-primary text-xs"
+              className="hidden sm:inline-flex btn btn-secondary text-xs whitespace-nowrap shrink-0"
               title="Open Dynamic Real-Time Chart Studio"
             >
               <BarChart3 className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Chart Studio</span>
+              <span className="hidden md:inline">Charts</span>
             </button>
           ) : (
             <button
               id="topbar-btn-dashboard"
               onClick={() => onSelectTab('06_Dashboard')}
-              className="btn btn-secondary text-xs"
+              className="hidden sm:inline-flex btn btn-secondary text-xs whitespace-nowrap shrink-0"
               title="Back to Executive Dashboard"
             >
-              <span>Back to Dashboard</span>
+              <span>Dashboard</span>
             </button>
           )}
-
-          {/* Quick Bulk CSV */}
-          <button
-            onClick={onOpenBulkCsv}
-            title="Import Bulk CSV Data"
-            className="hidden md:inline-flex btn btn-secondary text-xs"
-          >
-            <Upload className="w-3.5 h-3.5 text-slate-600" />
-            <span className="hidden xl:inline">Bulk CSV</span>
-          </button>
         </div>
       </div>
     </header>

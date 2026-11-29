@@ -4,6 +4,7 @@ import {
   Building,
   CheckCircle2,
   DollarSign,
+  FileSpreadsheet,
   Layers,
   PieChart as PieIcon,
   ShieldCheck,
@@ -29,6 +30,7 @@ interface DashboardTabProps {
   budgetRows: BudgetControlRow[];
   subQuotes: SubcontractorQuoteRow[];
   onNavigateTab: (tabId: any) => void;
+  onOpenExcelExport: () => void;
 }
 
 export const DashboardTab: React.FC<DashboardTabProps> = ({
@@ -39,6 +41,7 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({
   budgetRows,
   subQuotes,
   onNavigateTab,
+  onOpenExcelExport,
 }) => {
   const grossArea = projectSetup.grossArea > 0 ? projectSetup.grossArea : 1;
   const maxTopDivCost = metrics.topDivisions.length > 0 ? metrics.topDivisions[0].totalCost : 1;
@@ -68,12 +71,23 @@ export const DashboardTab: React.FC<DashboardTabProps> = ({
           </p>
         </div>
 
-        <div className="flex items-center gap-2 text-xs text-slate-600 bg-white px-3 py-1.5 rounded-lg border border-slate-200 shadow-sm">
-          <Building className="w-4 h-4 text-blue-600" />
-          <span>
-            Target Baseline:{' '}
-            <strong className="text-slate-800">{projectSetup.estimateVersion}</strong>
-          </span>
+        <div className="flex flex-wrap items-center gap-2 shrink-0">
+          <div className="flex items-center gap-2 text-xs text-slate-600 bg-white px-3 py-1.5 rounded-lg border border-slate-200">
+            <Building className="w-4 h-4 text-[#1E3A5F]" />
+            <span>
+              Baseline:{' '}
+              <strong className="text-slate-800">{projectSetup.estimateVersion}</strong>
+            </span>
+          </div>
+
+          <button
+            id="btn-dashboard-save-excel"
+            onClick={onOpenExcelExport}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-white bg-[#051C2C] hover:bg-[#1E3A5F] transition-colors cursor-pointer whitespace-nowrap"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5" />
+            <span>Save / Export to Excel (.xlsx)</span>
+          </button>
         </div>
       </div>
 

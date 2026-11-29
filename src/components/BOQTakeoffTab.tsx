@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import {
   Copy,
   Download,
+  FileSpreadsheet,
   Filter,
   Layers,
   Plus,
@@ -18,6 +19,7 @@ interface BOQTakeoffTabProps {
   parameters: ProjectParameters;
   onChangeBOQItems: (items: BOQItem[]) => void;
   onOpenBulkCsv: () => void;
+  onOpenExcelExport: () => void;
 }
 
 export const BOQTakeoffTab: React.FC<BOQTakeoffTabProps> = ({
@@ -25,6 +27,7 @@ export const BOQTakeoffTab: React.FC<BOQTakeoffTabProps> = ({
   parameters,
   onChangeBOQItems,
   onOpenBulkCsv,
+  onOpenExcelExport,
 }) => {
   const [selectedDivisionFilter, setSelectedDivisionFilter] = useState<string>('ALL');
   const [searchKeyword, setSearchKeyword] = useState<string>('');
@@ -173,9 +176,18 @@ export const BOQTakeoffTab: React.FC<BOQTakeoffTabProps> = ({
           </button>
 
           <button
+            id="btn-boq-save-excel"
+            onClick={onOpenExcelExport}
+            className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded bg-[#051C2C] text-white hover:bg-[#1E3A5F] cursor-pointer shadow-sm transition-colors whitespace-nowrap"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5" />
+            <span>Save / Export to Excel (.xlsx)</span>
+          </button>
+
+          <button
             id="btn-export-takeoff-csv"
             onClick={() => exportBOQCSV(boqItems, parameters.currencySymbol)}
-            className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 cursor-pointer shadow-sm transition-colors"
+            className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 cursor-pointer shadow-sm transition-colors whitespace-nowrap"
           >
             <Download className="w-3.5 h-3.5" />
             <span>Export CSV</span>

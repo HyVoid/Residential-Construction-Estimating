@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { ArrowRight, Smartphone, X } from 'lucide-react';
 import { Sidebar } from './components/Sidebar';
 import { TopBar } from './components/TopBar';
 import { DashboardTab } from './components/DashboardTab';
@@ -9,7 +10,9 @@ import { SubcontractorComparisonTab } from './components/SubcontractorComparison
 import { BudgetCostControlTab } from './components/BudgetCostControlTab';
 import { ProjectSetupTab } from './components/ProjectSetupTab';
 import { ParametersTab } from './components/ParametersTab';
+import { ProTeaserTab } from './components/ProTeaserTab';
 import { BulkCsvModal } from './components/BulkCsvModal';
+import { ExcelExportModal } from './components/ExcelExportModal';
 import { FooterNotice } from './components/FooterNotice';
 import { INITIAL_DATA } from './initialData';
 import {
@@ -27,10 +30,12 @@ import {
   computeSubcontractorComparison,
 } from './utils/calculations';
 import {
+  exportBOQCSV,
   exportBackupJSON,
   loadAppState,
   saveAppState,
 } from './utils/storage';
+import { buildGumroadUrl } from './utils/links';
 
 export default function App() {
   const [appState, setAppState] = useState<AppDataState>(() => loadAppState());
@@ -38,7 +43,10 @@ export default function App() {
   const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
   const [isMobileNavOpen, setIsMobileNavOpen] = useState(false);
   const [isBulkCsvOpen, setIsBulkCsvOpen] = useState(false);
+  const [isExcelExportOpen, setIsExcelExportOpen] = useState(false);
   const [resetConfirmOpen, setResetConfirmOpen] = useState(false);
+  const [isMobileBannerDismissed, setIsMobileBannerDismissed] = useState(false);
+  const [statusNotice, setStatusNotice] = useState<string | null>(null);
 
   // Auto-save debounced whenever appState changes
   useEffect(() => {
@@ -50,7 +58,14 @@ export default function App() {
     }, 400);
 
     return () => clearTimeout(timer);
-  }, [appState.parameters, appState.projectSetup, appState.boqItems, appState.subcontractorQuotes, appState.budgetControls, appState.subcontractorInfo]);
+  }, [
+    appState.parameters,
+    appState.projectSetup,
+    appState.boqItems,
+    appState.subcontractorQuotes,
+    appState.budgetControls,
+    appState.subcontractorInfo,
+  ]);
 
   // Derived Calculations (Instant Single Source of Truth propagation)
   const computedBOQ = useMemo(() => {
@@ -76,7 +91,12 @@ export default function App() {
       appState.subcontractorQuotes,
       appState.subcontractorInfo,
     );
-  }, [appState.parameters.masterDivisions, divisionSummaries, appState.subcontractorQuotes, appState.subcontractorInfo]);
+  }, [
+    appState.parameters.masterDivisions,
+    divisionSummaries,
+    appState.subcontractorQuotes,
+    appState.subcontractorInfo,
+  ]);
 
   const budgetRows = useMemo(() => {
     return computeBudgetControl(
@@ -126,6 +146,10 @@ export default function App() {
     exportBackupJSON(appState);
   };
 
+  const handleExportBOQCSV = () => {
+    exportBOQCSV(appState.boqItems, appState.parameters.currencySymbol);
+  };
+
   const handleImportBackup = (file: File) => {
     const reader = new FileReader();
     reader.onload = (e) => {
@@ -137,11 +161,12 @@ export default function App() {
             lastSaved: new Date().toISOString(),
           });
           saveAppState(parsed);
+          setStatusNotice(null);
         } else {
-          alert('Invalid backup file structure.');
+          setStatusNotice('Invalid backup file structure. Please upload a valid JSON backup.');
         }
-      } catch (err) {
-        alert('Failed to parse backup JSON file.');
+      } catch {
+        setStatusNotice('Failed to parse backup JSON file. Please check the file format.');
       }
     };
     reader.readAsText(file);
@@ -180,6 +205,7 @@ export default function App() {
         onExportBackup={handleExportBackup}
         onImportBackup={handleImportBackup}
         onResetData={() => setResetConfirmOpen(true)}
+        onOpenExcelExport={() => setIsExcelExportOpen(true)}
       />
 
       {/* 2. Main Layout Area with dynamic left margin for Sidebar */}
@@ -188,7 +214,7 @@ export default function App() {
           isSidebarCollapsed ? 'lg:ml-18' : 'lg:ml-64'
         }`}
       >
-        {/* Simplified Clean Top Bar */}
+        {/* Top Utility Conversion Bar (Desktop) + Workspace Header */}
         <TopBar
           activeTab={activeTab}
           onSelectTab={setActiveTab}
@@ -201,7 +227,63 @@ export default function App() {
           totalEstimateCost={totalEstimateCost}
           onOpenBulkCsv={() => setIsBulkCsvOpen(true)}
           onExportBackup={handleExportBackup}
+          onOpenExcelExport={() => setIsExcelExportOpen(true)}
         />
+
+        {/* Mobile Conversion Banner (< 768px only, non-sticky to respect mobile viewport budget) */}
+        {!isMobileBannerDismissed && (
+          <div
+            id="mobile-conversion-banner"
+            className="md:hidden bg-[#051C2C] text-white px-4 py-3 border-b border-slate-700"
+          >
+            <div className="flex items-start justify-between gap-3">
+              <div className="flex items-start gap-2.5 text-xs leading-relaxed">
+                <Smartphone className="w-4 h-4 text-sky-300 shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-slate-100">
+                    On mobile? You can test numbers here, or grab the{' '}
+                    <strong className="text-white">$0 Excel file</strong> now to have it sent
+                    straight to your email for your computer.
+                  </p>
+                  <a
+                    id="cta-mobile-banner-free"
+                    href={buildGumroadUrl('demo_mobile_banner')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 mt-2 font-semibold text-sky-300 hover:text-white underline underline-offset-4 transition-colors"
+                  >
+                    <span>Send Free Excel ($0) to Email</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+              </div>
+
+              <button
+                onClick={() => setIsMobileBannerDismissed(true)}
+                className="p-1 rounded text-slate-400 hover:text-white cursor-pointer shrink-0"
+                aria-label="Dismiss mobile banner"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        )}
+
+        {/* Inline Error / Status Feedback Notice (replaces window.alert) */}
+        {statusNotice && (
+          <div className="max-w-[1400px] w-full mx-auto px-4 sm:px-6 md:px-8 pt-4">
+            <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-lg bg-red-50 border border-red-200 text-xs text-red-800">
+              <span>{statusNotice}</span>
+              <button
+                onClick={() => setStatusNotice(null)}
+                className="p-1 text-red-600 hover:text-red-900 cursor-pointer"
+                aria-label="Dismiss notice"
+              >
+                <X className="w-3.5 h-3.5" />
+              </button>
+            </div>
+          </div>
+        )}
 
         {/* Content Body */}
         <main className="flex-1 w-full max-w-[1400px] mx-auto px-4 sm:px-6 md:px-8 py-6">
@@ -214,6 +296,7 @@ export default function App() {
               budgetRows={budgetRows}
               subQuotes={subQuotes}
               onNavigateTab={setActiveTab}
+              onOpenExcelExport={() => setIsExcelExportOpen(true)}
             />
           )}
 
@@ -234,6 +317,7 @@ export default function App() {
               parameters={appState.parameters}
               onChangeBOQItems={handleUpdateBOQItems}
               onOpenBulkCsv={() => setIsBulkCsvOpen(true)}
+              onOpenExcelExport={() => setIsExcelExportOpen(true)}
             />
           )}
 
@@ -281,11 +365,44 @@ export default function App() {
               onChangeParameters={handleUpdateParameters}
             />
           )}
+
+          {activeTab === '08_Pro_Client_Quote' && (
+            <ProTeaserTab
+              variant="client_quote"
+              metrics={dashboardMetrics}
+              divisionSummaries={divisionSummaries}
+              parameters={appState.parameters}
+              projectSetup={appState.projectSetup}
+            />
+          )}
+
+          {activeTab === '09_Pro_Change_Orders' && (
+            <ProTeaserTab
+              variant="change_orders"
+              metrics={dashboardMetrics}
+              divisionSummaries={divisionSummaries}
+              parameters={appState.parameters}
+              projectSetup={appState.projectSetup}
+            />
+          )}
         </main>
 
-        {/* Privacy Notice Footer */}
+        {/* Layer 4: Footer Conversion & Privacy Notice */}
         <FooterNotice />
       </div>
+
+      {/* Layer 2: Action-Triggered Save / Export to Excel (.xlsx) Modal */}
+      <ExcelExportModal
+        isOpen={isExcelExportOpen}
+        onClose={() => setIsExcelExportOpen(false)}
+        projectName={appState.projectSetup.projectName}
+        grossArea={appState.projectSetup.grossArea}
+        grandTotalCost={dashboardMetrics.grandTotalCost}
+        boqItemCount={appState.boqItems.length}
+        currencySymbol={appState.parameters.currencySymbol}
+        onExportJsonBackup={handleExportBackup}
+        onExportBoqCsv={handleExportBOQCSV}
+      />
 
       {/* Bulk CSV Import Modal */}
       <BulkCsvModal
@@ -303,9 +420,7 @@ export default function App() {
           style={{ backgroundColor: 'rgba(5, 28, 44, 0.5)', backdropFilter: 'blur(8px)' }}
         >
           <div className="bg-white rounded-xl shadow-2xl max-w-md w-full p-6 space-y-4 border border-slate-200">
-            <h3
-              className="text-lg font-bold font-serif tracking-tight text-[#051C2C]"
-            >
+            <h3 className="text-lg font-bold font-serif tracking-tight text-[#051C2C]">
               Reset Project to Default Template?
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed">
@@ -333,4 +448,3 @@ export default function App() {
     </div>
   );
 }
-

@@ -116,4 +116,6 @@ export type TabId =
   | '04_Subcontractor'
   | '05_Budget_Cost'
   | '01_Project_Setup'
-  | '00_Parameters';
+  | '00_Parameters'
+  | '08_Pro_Client_Quote'
+  | '09_Pro_Change_Orders';
