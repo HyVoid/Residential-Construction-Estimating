@@ -1,248 +1,213 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Plantilla de Excel para estimación de costos de construcción residencial y presupuesto de cantidades (BOQ) (calculadora web gratuita) — Estimador de costos de 16 divisiones CSI, cómputo y despiece de materiales y costeo por partida de trabajo
+# Free Residential Construction Estimating Excel Template: Home Building Cost Calculator, Material Takeoff (BOQ) & Job Costing Spreadsheet
 
-<img width="1047" height="790" alt="Residential Construction Estimating & BOQ Excel Dashboard Preview" src="https://github.com/user-attachments/assets/bbbf18ff-9749-4d98-a021-5d347d8280c1" />
+<img width="1047" height="790" alt="Vista previa de la plantilla de Excel para estimar costos de construcción residencial" src="https://github.com/user-attachments/assets/bbbf18ff-9749-4d98-a021-5d347d8280c1" />
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Excel Workbook: One-Time Purchase](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-0F766E.svg)
-![Interactive Demo: Free Web Calculator](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Standard: 16 CSI Divisions](https://img.shields.io/badge/Structure-16%20CSI%20Divisions-orange.svg)
-![Guarantee: 30-Day Money-Back](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Editions](https://img.shields.io/badge/Editions-Free%20Core%20(%240)%20%2B%20Pro%20Contractor-brightgreen.svg)](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
+[![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%2B%20Excel%20365%20%2F%202021%2B-informational.svg)](#)
+[![Standard](https://img.shields.io/badge/Structure-16%20CSI%20Divisions-orange.svg)](#)
+[![Skill Level](https://img.shields.io/badge/Skill%20Level-Beginner%20Friendly%20%2F%20Zero%20Formulas-success.svg)](#)
 
-**Deja de perder más del 13% de tu presupuesto de obra por desperdicio de materiales olvidado, impuestos sobre ventas ocultos y cotizaciones de subcontratistas a ciegas.** Este **libro de Excel de estimación de costos de construcción residencial, cómputo y despiece de materiales (BOQ) y costeo por partida de trabajo** está diseñado para **contratistas generales pequeños, remodeladores, compradores-renovadores-revendedores de casas, propietarios que autoconstruyen y estimadores junior** que quieren presupuestos **16 CSI MasterFormat** listos para el banco y estimaciones precisas de **costo por pie cuadrado ($/sq ft)** en minutos—sin escribir ni arrastrar una sola fórmula de Excel.
+Una **plantilla de Excel gratuita para estimar costos de construcción residencial** y una **calculadora interactiva basada en el navegador para costos de construcción de viviendas**, diseñadas para **contratistas generales pequeños, autoconstructores primerizos, reformistas de viviendas y inversores que rehabilitan y revenden propiedades** que quieren cifras listas para el banco sin pagar `$500+/month` por software ERP de construcción inflado.
 
-> ### Tres maneras de empezar hoy mismo
->
-> - 📥 **Descarga el libro de Excel completo y desbloqueado (compra única · garantía de devolución de dinero de 30 días sin preguntas):** [**Obtén el archivo maestro de Excel de estimación de costos de construcción residencial y presupuesto de cantidades (.xlsx) en Theseus Workshop**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating) — libro de trabajo `.xlsx` de 7 pestañas preconstruido con desperdicio automático, impuesto sobre ventas, comparación de ofertas y alertas de presupuesto vs. real. Reutilizable en obras ilimitadas, 100% sin conexión, cero suscripciones SaaS.
-> - 🌐 **Prueba primero la calculadora de costos en vivo (100% gratis en el navegador · sin registro):** [**Lanza la calculadora web gratuita de costos de construcción de viviendas y vista previa interactiva del BOQ**](https://hyvoid.github.io/residential-boq-template/) para ejecutar cómputos en vivo, ajustar factores de desperdicio e inspeccionar el panel de control antes de descargar.
-> - 🎁 **¿Quieres probar gratis un archivo de Excel de Theseus Workshop sin conexión primero?** Comienza con nuestra [**plantilla gratuita mensual de Excel de CVR y devengo para construcción ($0+ Paga lo que quieras)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_boq_readme_crosslink) para inspeccionar sin conexión nuestra calidad de Excel sin macros y lista para usar antes de actualizar a este libro de estimación.
+Estructurada en torno a las **16 divisiones de CSI MasterFormat** estándar de la industria, esta **lista de cantidades (BOQ) y costeo de obra** lista para usar convierte automáticamente las mediciones de sus planos, los precios unitarios, los factores de desperdicio de corte y el impuesto sobre ventas local en un **presupuesto preciso por pie cuadrado (`$/sq ft`)**, una **comparación de ofertas de subcontratistas** y un **registro de presupuesto frente a costo real**—sin escribir ninguna fórmula y sin necesidad de macros VBA.
 
----
+> **Dos versiones claras en una sola página (Core gratuito para siempre + mejora Pro opcional):**
+> - **Edición Free Core (`$0`):** Un libro de Excel de 7 hojas, totalmente desbloqueado y actualizado continuamente, que gestiona todo su presupuesto interno de construcción—cómputos de cantidades, desperdicio, impuesto sobre ventas, consolidación de las 16 divisiones, equiparación de ofertas de subcontratistas y seguimiento en vivo de presupuesto frente a real. Sin límites de prueba ni marcas de agua.
+> - **Edición Pro Contractor (mejora de pago único):** Construida sobre exactamente el mismo motor de 7 hojas, añade **5 módulos comerciales de protección de márgenes** (motor de precios de gastos generales y margen, propuesta PDF al cliente con 1 clic, registro de órdenes de cambio y formulario de firma, cronograma de desembolsos del prestamista y alertas de flujo de caja, simulador de ingeniería de valor Bueno/Mejor/Mejor aún y convertidores de cómputo para 8 oficios + catálogo de precios reutilizable).
 
-## Dónde encaja esto en tu kit de herramientas de construcción (se combina con nuestra plantilla CVR gratuita)
+### Acceso rápido: probar en línea, ver vista previa o descargar
 
-¿Ya usas nuestra **plantilla gratuita mensual de CVR y devengo para construcción** para auditar la utilidad de fin de mes? **Este libro de BOQ y estimación residencial es su base imprescindible aguas arriba**—te da una línea base de costos hermética *antes* de que empiece la construcción, para que tus ofertas, cotizaciones de subcontratistas y presupuestos por oficio arranquen precisos desde el Día 1.
-
-| Etapa del proyecto | Kit de herramientas Theseus Workshop recomendado | Qué resuelve para ti |
-|---|---|---|
-| **1. Antes de construir y costeo diario de oficios** | **Este libro: BOQ residencial, estimación y costeo por partida de trabajo** *(compra única fundamental)* | Cómputo y despiece de materiales (QTO), cálculo de desperdicio e impuesto sobre ventas, presupuestos `$/sq ft` de 16 divisiones CSI, **comparación de ofertas de subcontratistas (`Sub A/B/C`)** y seguimiento en vivo de divisiones `⚠️ OVER BUDGET`. |
-| **2. Verificación de utilidad real a fin de mes** | [**Plantilla gratuita mensual de CVR y devengo para construcción**](https://github.com/HyVoid/construction-cvr-accruals-excel-template) *(Gratis · $0+ PWYW)* | Concilia la utilidad contable vs. devengos de obra no facturados, riesgo de variantes en disputa y Estimate at Completion (EAC) a fin de mes. |
-| **3. Facturación comercial completa y flujo de caja** | [**Gestión de proyecto único y control de flujo de caja**](https://github.com/HyVoid/construction-project-management-excel) *(sistema de ciclo de vida completo)* | Gestiona órdenes de cambio aprobadas, facturación de avance SOV/AIA, retenciones, cuentas por pagar/cobrar y disponibilidad de flujo de caja móvil. |
+- 🌐 [**Iniciar la calculadora gratuita de costos de construcción de viviendas en línea (herramienta instantánea en el navegador — sin registro)**](https://hyvoid.github.io/residential-boq-template/)
+  *Pruebe cómputos de cantidades en vivo, ajuste las reglas de desperdicio e impuestos y vea el panel ejecutivo de KPI de construcción directamente en su navegador.*
+- 📥 [**Obtener la edición Free Core (`$0`) o mejorar a Pro en Theseus Workshop (`.xlsx`)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
+  *Elija **Free Core Edition (`$0`)** para estimar costos internos de inmediato, o **Pro Contractor Edition** para propuestas listas para el cliente, órdenes de cambio y cronogramas de desembolsos.*
+- 👀 [**Ver la vista previa del diseño de la hoja en Google Sheets**](https://docs.google.com/spreadsheets/d/1tdW6S108rLNGHM1scdiwruNoZ08HrQ2U/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+  *(Nota de compatibilidad: Google Sheets puede mostrar ocasionalmente advertencias de vista previa `#NAME?` debido a diferencias en las fórmulas de matrices dinámicas de Microsoft Excel 365. Abra el archivo `.xlsx` descargado en Microsoft Excel 365 o Excel 2021+ para obtener el comportamiento automatizado completo.)*
 
 ---
 
-## Qué rastrea automáticamente este libro de estimación y BOQ
+## Estimación de construcción 101: Los 4 puntos ciegos de la industria que destruyen presupuestos de principiantes (y cómo esta hoja los resuelve)
 
-En lugar de dispersar los números de la obra entre PDFs de ferreterías, mensajes de texto y hojas de cálculo rotas, esta **plantilla de estimación de costos de construcción y costeo por partida de trabajo** convierte datos brutos de planos en decisiones comerciales claras:
+La mayoría de autoconstructores, reformistas primerizos y contratistas pequeños no pierden dinero porque sean malos sumando. Lo pierden porque la construcción residencial sigue **cuatro leyes financieras estructurales** que nadie le enseña hasta que las paga de su propio bolsillo.
 
-| Dolor común al presupuestar construcción | Qué rastrea este libro BOQ listo para usar | Victoria de control de costos y protección de utilidad automatizada |
+No necesita un título en medición de cantidades para dominar estas reglas—esta plantilla las integra las cuatro directamente en su arquitectura para que obtenga control profesional de costos desde el primer día:
+
+### 1. El punto ciego «Plano versus registro de caja» (La fuga oculta de material del 13,4 %)
+- **El error del principiante:** Medir `1,000 sq ft` de pavimento en un plano de planta, multiplicar por `$4.00/sq ft` y presupuestar `$4,000`.
+- **La ley de la industria:** En la construcción física, los materiales se asierran, se recortan y se rompen (`5%–15%` de desperdicio de corte), y el proveedor cobra el impuesto sobre ventas local (`6%–10%`) sobre *toda la cantidad de material comprado*—no sobre el área neta del plano. Mientras tanto, la mano de obra de la cuadrilla suele tributar de forma distinta (o estar exenta) según la jurisdicción.
+- **El impacto real:** Con un factor de desperdicio estándar de `5%` y un impuesto sobre ventas de `8%`, su factura real del proveedor es de `$4,536` (`1,000 * 1.05 * $4.00 * 1.08`), no `$4,000`. **Esto es una fuga invisible del 13,4 % antes de que se levantara un solo martillo.** En `$100,000` de materiales, olvidar el cálculo combinado de desperdicio e impuestos borra silenciosamente `$13,400` de ganancia o ahorros personales.
+- **Cómo esta hoja lo protege:** Ingrese solo su cantidad bruta del plano (`Base Qty`) y los precios de estantería. `02_BOQ_Takeoff` aplica automáticamente factores de desperdicio globales o por partida, grava **solo los materiales** y mantiene las tarifas de mano de obra y equipo limpiamente separadas.
+
+### 2. La trampa del «Presupuesto global a ciegas» (Pagar de más en temporada alta frente a carnada de orden de cambio barata)
+- **El error del principiante:** Recoger tres cotizaciones globales de subcontratistas (`$38,000`, `$48,500`, `$52,000`) y elegir a ciegas la más barata—o elegir la intermedia y esperar lo mejor.
+- **La ley de la industria:** Sin su propia línea base interna ascendente, no puede saber si el postor más barato es una ganga o una trampa (omite válvulas de instalación, artefactos o tarifas de retirada para cobrarle `$12,000` en órdenes de cambio obligatorias a mitad de la obra)—ni si las tres cotizaciones están infladas un `20%` durante la temporada de construcción ocupada.
+- **Cómo esta hoja lo protege:** Como su cómputo construye una línea base independiente y totalmente gravada por oficio (digamos `$42,000`), pegar `Sub A`, `Sub B` y `Sub C` en `04_Subcontractor_Comparison` revela la verdad de inmediato: `$38,000` está `-9.5%` por debajo de la línea base (*bandera roja: ¡audite el alcance faltante!*), mientras que `$48,500` lleva una prima de `+$6,500 (+15.5%)`. Negocia con cifras sólidas en lugar de suposiciones.
+
+### 3. La ley de «Concentración 80/20 de oficios» (Negociar las partidas equivocadas)
+- **El error del principiante:** Tratar todas las partidas por igual—pasar días buscando un descuento de `$300` en grifos de baño o pintura mientras se pasa por alto las tarifas unitarias estructurales.
+- **La ley de la industria:** En casi toda obra residencial, **solo 3 de las 16 divisiones CSI (normalmente estructura de madera, hormigón/cimentación y MEP—mecánica, eléctrica, plomería) consumen entre el 50 % y el 65 % del costo total «duro».** Un pequeño error de estimación del `5%` en la estructura de madera destruye más liquidez que reducir a la mitad su presupuesto de iluminación.
+- **Cómo esta hoja lo protege:** `06_Dashboard` clasifica automáticamente sus **3 divisiones principales generadoras de costos** por participación en dólares y por **`$/sq ft`**. En menos de 60 segundos, ve exactamente qué tres oficios determinan si su proyecto sigue siendo rentable—así concentra su energía de negociación donde está el dinero real.
+
+### 4. El punto ciego «Autopsia de recibos en una caja de zapatos» (Descubrir excedentes demasiado tarde)
+- **El error del principiante:** Hacer una estimación en una hoja y luego tirar los recibos de proveedores y las facturas de contratistas en una carpeta o en el extracto bancario para contabilizarlos después de terminar el trabajo.
+- **La ley de la industria:** El gasto de construcción es secuencial. Si la excavación y la cimentación se pasan del presupuesto en `$8,000` en el mes 1 y no se da cuenta hasta el mes 6, ese dinero se ha ido para siempre. Si lo detecta en el mes 1, todavía tiene cinco meses para ajustar los acabados posteriores (gabinetes, azulejos, paisajismo) y terminar dentro del presupuesto.
+- **Cómo esta hoja lo protege:** `05_Budget_Cost_Control` mantiene la **Línea base estimada, el Presupuesto aprobado y las Facturas reales** lado a lado por oficio en el mismo libro. En cuanto cualquier oficio supera su asignación aprobada en `$1`, una alerta automática `⚠️ OVER BUDGET` lo marca de inmediato.
+
+---
+
+### Vea la lógica de la industria en acción: ejemplo resuelto en 1 minuto
+
+Suponga que está estimando una obra residencial de **`2,000 sq ft`** con un desperdicio predeterminado del `5%`, una contingencia del `10%` y un impuesto sobre ventas del `8%` configurados una sola vez en `00_Parameters`.
+
+Ingresa una sola partida de pavimento en `02_BOQ_Takeoff`:
+- **Cantidad base:** `1,000 sq ft` | **Desperdicio de partida:** *(dejado en blanco -> hereda 5%)* | **Tarifa de material:** `$4.00` | **Tarifa de mano de obra:** `$2.50` | **Tarifa de equipo/subcontratista:** `$0.50`
+
+El libro ejecuta automáticamente la acumulación comercial completa:
+
+```text
+1. Adjusted Purchase Qty : 1,000 * (1 + 5%)             = 1,050 sq ft
+2. Taxed Material Cost   : 1,050 * $4.00 * (1 + 8%)     = $4,536
+3. Labour Cost (no tax)  : 1,050 * $2.50                = $2,625
+4. Equip / Sub Cost      : 1,050 * $0.50                = $525
+---------------------------------------------------------------------
+   Total Line-Item Cost  : $4,536 + $2,625 + $525       = $7,686
+```
+
+En las 16 divisiones, suponga que sus costos duros base totalizan **`$300,000`**:
+- **Reserva para contingencias (`10%`):** `$30,000`
+- **Estimación total de la obra:** `$330,000`
+- **Referencia del proyecto (`$/sq ft`):** `$330,000 / 2,000 sq ft = $165 / sq ft`
+
+En lugar de mirar fijamente una suma global misteriosa, ve de inmediato **qué oficios generan los `$165/sq ft`**, el desglose exacto **material frente a mano de obra frente a equipo**, cómo **se comparan las ofertas de subcontratistas con su línea base** y si **el gasto en campo sigue siendo seguro**.
+
+---
+
+## Elija su edición: Core gratuito (`$0`) frente a Edición Pro Contractor
+
+Nunca limitamos nuestras herramientas gratuitas. **La edición Free Core resuelve por completo el control interno de costos.** Cuando esté listo para convertir ese presupuesto interno en propuestas ganadoras, órdenes de cambio firmadas y cronogramas de desembolsos aceptados por el prestamista, la **edición Pro Contractor** amplía exactamente el mismo libro con 5 módulos comerciales de alto rendimiento:
+
+| Etapa del flujo comercial | Free Core Edition (`$0` para siempre — 7 hojas) | Pro Contractor Edition (mejora de pago único — 14 hojas) |
 | :--- | :--- | :--- |
-| **"¿Cuánto material extra debo comprar por desperdicio e impuesto sobre ventas?"** *(Comprar de menos y tragarse el impuesto oculto)* | **Cómputo de cantidades (QTO), factores de desperdicio de materiales y acumulación de impuesto sobre ventas** | Aplica automáticamente el **desperdicio de materiales (`5%–15%+`)** global o por partida y acumula el **impuesto local sobre ventas solo en materiales**, convirtiendo dimensiones brutas del plano en **cantidades de compra exactas** para el proveedor. |
-| **"¿Cómo precio mano de obra, materiales y equipo por pie cuadrado?"** *(Ofertar por debajo y perder margen)* | **Construcción de precios unitarios por partida (`$/sq ft`, `$/lf`, `$/cu yd`, `$/ea`)** | Separa **costos de materiales gravados, cargas de mano de obra de cuadrilla y tarifas de equipo/subcontratistas** para cada fila del BOQ sin cálculos manuales de calculadora. |
-| **"¿A dónde se va realmente todo mi presupuesto de construcción?"** *(Ceguera a nivel de oficio)* | **Consolidación de 16 divisiones CSI MasterFormat y costo por pie cuadrado** | Agrupa automáticamente cientos de filas de cómputo en **16 oficios de construcción residencial estándar** (cimentación, estructura, plomería, electricidad, HVAC, acabados), mostrando la **participación `%` de cada oficio y su `$/sq ft`** exactos. |
-| **"¿Esta cotización de subcontratista es demasiado alta—o peligrosamente baja?"** *(Pagar de más a proveedores o sufrir órdenes de cambio)* | **Comparación de ofertas de subcontratistas lado a lado (`Sub A vs. Sub B vs. Sub C`)** | Compara hasta tres cotizaciones competidoras contra tu **línea base interna del BOQ**, señalando al instante **el postor más bajo, la variación en dólares y el `%` de margen/oferta por debajo**. |
-| **"¿Cómo detecto sobrecostos antes de quedarme sin dinero?"** *(Descubrirlo cuando la obra ya terminó)* | **Rastreador en tiempo real de presupuesto vs. gasto real y desviaciones** | Compara facturas en vivo contra presupuestos de división aprobados y dispara una alerta instantánea `⚠️ OVER BUDGET` en cuanto cualquier oficio excede su asignación. |
-| **"¿Cómo entrego al banco o al cliente un presupuesto limpio y creíble?"** *(Cotizaciones desordenadas que bloquean préstamos o pierden ofertas)* | **Panel de control ejecutivo de KPI, reserva de contingencia y Top 3 de impulsores de costos** | Produce un resumen limpio de una sola pantalla con **Costos Directos Base, Colchón de Contingencia (`%`), Estimación Total General, `$/Sq Ft` General y Top 3 de Oficios Impulsores de Costos**. |
+| **Estimación interna de costos y BOQ** (`00`–`03`)<br>*16 divisiones CSI, desperdicio e impuesto sobre ventas automáticos, desglose `$/sq ft`* | ✅ **Incluido (completo y desbloqueado)** | ✅ **Incluido** |
+| **Equiparación de ofertas de subcontratistas** (`04`)<br>*Compare `Sub A / B / C` con su línea base interna* | ✅ **Incluido (completo y desbloqueado)** | ✅ **Incluido** |
+| **Control presupuesto vs. costo real y panel KPI** (`05`–`06`)<br>*Alertas `⚠️ OVER BUDGET` en vivo y 3 principales generadores de costos* | ✅ **Incluido (completo y desbloqueado)** | ✅ **Incluido** |
+| **Módulo 1: Motor de ganancia y propuesta PDF al cliente** (`07`–`08`)<br>*Asignación de gastos generales, convertidor de margen sobre precio y cotización al cliente con 1 clic que oculta costos internos* | — | ✅ **Exclusivo Pro** |
+| **Módulo 2: Registro de órdenes de cambio y formulario de firma** (`09`)<br>*Registre mejoras durante la obra, imprima hojas CO firmables de una página y sincronice presupuestos revisados automáticamente* | — | ✅ **Exclusivo Pro** |
+| **Módulo 3: Cronograma de desembolsos por hitos y flujo de caja** (`10`)<br>*Asocie 16 oficios a los desembolsos del préstamo bancario y active alertas `⚠️ CASH FLOW NEGATIVE` antes de agotar los fondos* | — | ✅ **Exclusivo Pro** |
+| **Módulo 4: Simulador Bueno / Mejor / Mejor aún y VE** (`11`)<br>*Opciones de tres niveles lado a lado, espacio de pruebas de recorte presupuestario con casillas y prueba de estrés por inflación de materiales* | — | ✅ **Exclusivo Pro** |
+| **Módulo 5: Convertidores de cómputo para 8 oficios y catálogo de precios inteligente** (`12`–`13`)<br>*Convierta las dimensiones de las habitaciones en pedidos de hormigón/pladurd/estudios/pintura + biblioteca de precios unitarios `XLOOKUP` reutilizable* | — | ✅ **Exclusivo Pro** |
+
+> 👉 [**Descargue la edición Free Core (`$0`) o adquiera la edición Pro Contractor en Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating) — *Ambas versiones están en la misma página de producto. Empiece gratis para probar el flujo, o desbloquee las 14 hojas hoy por menos del costo de un almuerzo.*
 
 ---
 
-## Vista previa de la hoja de cálculo
+## Por qué las hojas en blanco fallan frente a lo que automatiza esta plantilla
 
-¿Quieres inspeccionar las pestañas, el diseño y la estructura de cálculo antes de comprar? Explora la vista previa de solo lectura en Google Sheets:
+Muchos principiantes empiezan con una hoja de Excel vacía o una tabla simple de tres columnas—y pierden miles cuando un rango `=SUM()` estático omite las filas recién insertadas o el impuesto sobre ventas se aplica de manera desigual:
 
-**[Ver la vista previa en vivo de la hoja de cálculo en Google Sheets](https://docs.google.com/spreadsheets/d/1tdW6S108rLNGHM1scdiwruNoZ08HrQ2U/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-> **Nota de compatibilidad:** la vista previa de Google Sheets puede mostrar advertencias ocasionales de `#NAME?` debido a diferencias de matrices dinámicas entre Google Sheets y Microsoft Excel. Son artefactos exclusivos de la vista previa y no aparecen en el libro `.xlsx` descargado al abrirlo en Microsoft Excel.
-
----
-
-## Escenarios reales: cuándo esta hoja de estimación lista para usar se paga sola el Día 1
-
-- **Contratistas generales pequeños (GCs) que ofertan casas personalizadas (1,500–3,500+ pies cuadrados):** construye un **presupuesto de cantidades (BOQ) residencial completo de 16 divisiones**—desde excavación y concreto hasta estructura, MEP y acabados—para enviar ofertas precisas y rentables a clientes en menos de una hora en temporada alta.
-- **Propietarios que autoconstruyen por primera vez y solicitan un préstamo de construcción:** preséntales a los prestamistas un **presupuesto de construcción de vivienda de 16 divisiones** listo para el banco, con referencias de `$/sq ft` y un colchón claro de contingencia de costos directos.
-- **Remodeladores de viviendas que cotizan renovaciones de cocina, baño y sótano:** cotiza remodelaciones integrales y ampliaciones con precisión donde el alto desperdicio de demolición/corte (`10%–15%`) y las asignaciones de acabados exigen un control estricto de la contingencia.
-- **Compradores-renovadores-revendedores e inversores inmobiliarios que evalúan rehabilitaciones (BRRRR / Fix-and-Flip):** ejecuta una estimación rápida del **costo del alcance de trabajo (SOW) de rehabilitación** antes de presentar una oferta, protegiendo tu Oferta Máxima Permitida (MAO) de sobrecostos sorpresa de impuestos y mano de obra.
-- **Auditar cotizaciones de subcontratistas antes de firmar:** deja de adivinar por qué tres plomeros o tres estructuristas cotizaron cifras radicalmente distintas—compara las tres ofertas contra tu línea base interna en 2 minutos.
-- **Costeo simple de partidas durante la construcción:** sigue usando el mismo archivo una vez iniciada la obra para comparar recibos reales de proveedores contra presupuestos de oficios aprobados, detectando sobrecostos de cimentación o estructura a tiempo para ajustar asignaciones de acabados posteriores.
-
----
-
-## Para quién está diseñado este libro de estimación y costeo por partida de trabajo
-
-No necesitas software de construcción empresarial de `$500/month` ni un título en estimación para proteger tu presupuesto de obra. Este libro está diseñado específicamente para:
-
-- **Contratistas generales pequeños y constructores residenciales** que quieren una **plantilla de Excel rápida y repetible de estimación de costos de construcción residencial** para estandarizar ofertas a clientes sin pagar suscripciones SaaS mensuales.
-- **Propietarios que autoconstruyen y hacedores de casa propios** que necesitan una **calculadora de costos de construcción de viviendas amigable para principiantes** para verificar pedidos de materiales, revisar ofertas de oficios y gestionar su propio presupuesto de obra.
-- **Contratistas de remodelación y jefes de oficio (estructura, drywall, techos, concreto, MEP)** que buscan una **hoja ligera de Excel de estimación y cómputo y despiece de materiales sin conexión** para calcular pedidos de suministros exactos y costos de mano de obra de cuadrilla rápido.
-- **Inversores inmobiliarios y compradores-renovadores-revendedores** que necesitan un **estimador de costos de rehabilitación y rastreador de desembolsos repetible** para evitar que el descontrol del presupuesto arrase los márgenes de reventa.
-- **Estimadores de construcción junior y asistentes de tasadores de cantidades** que quieren una **plantilla de cómputo BOQ de 16 divisiones CSI preformateada** con reglas de impuesto uniformes, multiplicadores de desperdicio y consolidaciones automáticas.
-
-*(Nota de alcance: este es un libro fundamental de estimación previa a la construcción, cómputo y despiece de materiales, comparación de ofertas y seguimiento de presupuesto a nivel de división. Para facturación de avance comercial completa, retenciones y proyección de flujo de caja móvil, consulta nuestro [Libro de gestión de proyecto único y flujo de caja](https://github.com/HyVoid/construction-project-management-excel).)*
-
----
-
-## Flujo de trabajo de inicio rápido: de números de plano a presupuesto ejecutivo en 5 pasos simples
-
-Cada regla de cálculo, consolidación de divisiones CSI, multiplicador de impuesto y alerta de sobrecosto ya viene integrada en el libro. **Nunca escribes una fórmula ni arrastras una celda**—solo pega tus números en las columnas de entrada designadas y lee el panel de control.
-
-**¿Quieres probar estos 5 pasos gratis ahora mismo?** [Abre la calculadora web interactiva gratuita](https://hyvoid.github.io/residential-boq-template/) en una pestaña nueva.
-
-1. **Configura las reglas globales de costos una vez (`00_Parameters` — 10 segundos):**
-   Introduce tu **Tasa de desperdicio de material predeterminada** (p. ej., `5%`), **Colchón de contingencia** (p. ej., `10%`) y **Tasa de impuesto local sobre ventas** (p. ej., `8%`). Cada partida inferior hereda estas reglas automáticamente.
-2. **Introduce tu área de piso (`01_Project_Setup`):**
-   Introduce el nombre de tu proyecto y el **Área Bruta de Piso (pies cuadrados)** (p. ej., `2,400 sq ft`) para alimentar referencias en vivo de **Costo por Pie Cuadrado (`$/sq ft`)** en cada oficio y tarjeta KPI.
-3. **Copia y pega mediciones de cómputo y precios unitarios (`02_BOQ_Takeoff`):**
-   Elige un oficio en el **desplegable de 16 divisiones CSI**, introduce tu cantidad neta del plano (`Base Qty`) y escribe los **precios unitarios de Material, Mano de Obra y Equipo/Subcontrato**. La hoja calcula automáticamente las cantidades ajustadas por desperdicio, añade el impuesto sobre ventas solo a los materiales y totaliza cada línea.
-4. **Compara ofertas de subcontratistas y registra el gasto real (`03_Division_Summary` → `05_Budget_Cost_Control`):**
-   - Revisa `03_Division_Summary` para ver los **totales de oficios de 16 divisiones** automáticos y el desglose de `$/sq ft`.
-   - Pega hasta tres cotizaciones de contratistas (`Sub A`, `Sub B`, `Sub C`) en `04_Subcontractor_Comparison` para detectar al postor más bajo y la variación exacta `$` / `%` contra tu estimación interna.
-   - A medida que llegan facturas, registra el gasto real en `05_Budget_Cost_Control`—cualquier oficio sobre presupuesto dispara al instante `⚠️ OVER BUDGET`.
-5. **Presenta tu presupuesto de 1 pantalla (`06_Dashboard`):**
-   Abre `06_Dashboard` para ver **Estimación Base, Reserva de Contingencia, Costo Total General de la Obra, `$/Sq Ft` General y Top 3 de Divisiones Impulsoras de Costos**—listo para compartir con clientes, socios u oficiales de crédito.
-
----
-
-## Calculadora web gratuita vs. libro de Excel local completo
-
-| Característica | Calculadora web gratuita en línea | **Libro de Excel local completo (compra única)** |
-|---|---|---|
-| **Mejor para** | Prueba rápida de 2 minutos en el navegador de cálculos de cómputo y panel de control | Ofertas reales a clientes, presupuestos para bancos, evaluación de rehabilitaciones y costeo de obras activas |
-| **Partidas ilimitadas y 16 divisiones CSI** | Capacidad de demo limitada | **Archivo maestro `.xlsx` completo de 7 pestañas** con soporte para hasta 10,000 filas de BOQ |
-| **Comparación de ofertas de subcontratistas (`Sub A/B/C`)** | Modo vista previa | Comparación completa automatizada de proveedores y evaluación de variaciones guardada por obra |
-| **Reutilizable en proyectos ilimitados** | Se reinicia en el navegador | **Guárdalo localmente y reutilízalo para siempre** en cada obra, remodelación y reventa |
-| **Privacidad 100% sin conexión** | Sesión de navegador | **Cero almacenamiento en la nube**—precios unitarios, precios de proveedores y márgenes quedan estrictamente en tu dispositivo |
-| **Costo y garantía** | Vista previa gratuita | **Compra única asequible** · **garantía de devolución de dinero de 30 días sin preguntas** |
-
-> **¿Listo para crear estimaciones precisas y listas para el banco en minutos—y reutilizar un único archivo maestro limpio en cada proyecto futuro?**
-> 👉 [**Descarga el libro de Excel desbloqueado de estimación de costos de construcción residencial y presupuesto de cantidades (compra única · garantía de 30 días)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
-
----
-
-## La lógica de negocio: 4 puntos ciegos de costos ocultos que este libro corrige automáticamente
-
-La mayoría de los principiantes, propietarios que autoconstruyen y contratistas pequeños no pierde dinero por contabilidad compleja—lo pierde por **cuatro trampas de estimación predecibles** incrustadas en cada obra residencial:
-
-### 1. El punto ciego "Plano vs. Caja registradora" (la pérdida oculta de materiales del 13.4%)
-- **La realidad:** si un plano mide `1,000 sq ft` de madera dura a `$4.00/sq ft`, un principiante presupuesta `$4,000`. En una obra real, el desperdicio de corte añade `5%–10%` de material extra, y el proveedor cobra `6%–10%` de impuesto local sobre ventas al pagar.
-- **El golpe financiero:** con `5%` de desperdicio y `8%` de impuesto sobre ventas, la factura al pagar es **`$4,536`** (`1,000 × 1.05 × $4.00 × 1.08`), no `$4,000`—una **pérdida instantánea de margen del 13.4%**. Sobre `$100,000` en materiales, eso arrasa con **`$13,400`** antes del Día 1.
-- **Cómo lo corrige este libro:** introduce solo la cantidad neta del plano (`1,000`) y el precio unitario de estante (`$4.00`). La hoja infla automáticamente la cantidad por desperdicio y aplica el impuesto sobre ventas solo a los materiales (manteniendo la mano de obra de cuadrilla exenta de impuestos).
-
-### 2. La trampa de la "cotización de subcontratista a ciegas" (pagar de más vs. cebo de órdenes de cambio por debajo del costo)
-- **La realidad:** los subcontratistas normalmente te entregan una cotización de suma alzada (`$38,000`, `$48,500`, `$52,000`) sin ningún desglose. Sin tu propia línea base ascendente, negocias a ciegas.
-- **El golpe financiero:** elegir a ciegas la oferta baja de `$38,000` suele llevar a `$12,000` en órdenes de cambio a mitad de obra por válvulas "excluidas" o retiro de escombros. Por el contrario, aceptar `$48,500` en temporada alta significa pagar de más por miles.
-- **Cómo lo corrige este libro:** `04_Subcontractor_Comparison` compara las tres ofertas directamente contra tu línea base del BOQ totalmente gravada y ajustada por desperdicio (digamos, `$42,000`), exponiendo de inmediato si una oferta es sospechosamente baja (`-9.5%`) o inflada (`+15.5%`).
-
-### 3. El punto ciego de la "concentración de costos 80/20"
-- **La realidad:** los principiantes pierden días buscando descuentos de `$200` en griferías mientras ignoran los precios unitarios estructurales. En construcción residencial, **solo 3 de las 16 divisiones (normalmente Estructura, Concreto/Cimentación y MEP) se tragan el 50%–65% de todo el presupuesto.**
-- **Cómo lo corrige este libro:** `06_Dashboard` clasifica automáticamente tus **Top 3 Divisiones Impulsoras de Costos** por costo total y `$/sq ft`—así dedicas el 100% de tu energía de negociación a donde está el dinero real.
-
-### 4. El punto ciego de la "autopsia de recibos en caja de zapatos"
-- **La realidad:** presupuestar en una hoja y guardar recibos en una carpeta hasta el mes 6 significa que solo descubres un sobrecosto de `$8,000` en la cimentación cuando el dinero ya se fue.
-- **Cómo lo corrige este libro:** `05_Budget_Cost_Control` vive dentro del mismo libro de trabajo. Registra facturas reales por división y dispara una bandera instantánea `⚠️ OVER BUDGET` en el Mes 1—dejándote meses para recortar `$8,000` en gabinetes, azulejos o paisajismo posteriores.
-
----
-
-## Hojas de cálculo manuales DIY vs. este libro BOQ automatizado de 16 divisiones
-
-| Tarea de estimación de construcción y control de costos | Hoja de Excel en blanco / manual DIY (alto riesgo de error) | **Este libro BOQ automatizado de 16 divisiones (listo para usar)** |
+| Desafío de presupuestación de construcción | Riesgo típico del DIY / hoja en blanco | Esta plantilla de Excel automatizada de 16 divisiones |
 | :--- | :--- | :--- |
-| **Cómputo y despiece de materiales y cálculo de desperdicio** | Multiplicadores codificados dentro de celdas (`=1000*1.05`) imposibles de auditar o actualizar | Introduce el `Base Qty` neto una vez; las celdas de desperdicio en blanco heredan el valor global predeterminado de `00_Parameters`, con anulaciones opcionales por partida |
-| **Separación de impuesto sobre ventas vs. mano de obra** | Es fácil olvidar por completo el impuesto sobre ventas (perder `6%–10%`) o gravar por error la mano de obra | Acumula `Adjusted Qty × Material Rate × Sales Tax` automáticamente manteniendo la Mano de Obra y los costos de Equipo/Subcontrato limpiamente separados |
-| **Consolidaciones de 16 divisiones CSI** | Insertar filas nuevas rompe rangos estáticos `=SUM()`, eliminando silenciosamente miles de las ofertas | Una base de datos dinámica `SUMIFS` consolida filas ilimitadas en **16 divisiones CSI estándar** y calcula `$/sq ft` automáticamente |
-| **Comparación de ofertas de subcontratistas** | Las cotizaciones en PDF de proveedores quedan dispersas en el correo sin ninguna verificación de línea base | `04_Subcontractor_Comparison` compara `Sub A / B / C` contra tu BOQ interno, señalando automáticamente al postor más bajo y la variación `$` / `%` |
-| **Control de presupuesto vs. costo real** | Los recibos reales se rastrean por separado de las asignaciones de la estimación original | `05_Budget_Cost_Control` empareja Estimación, Presupuesto Aprobado y Gasto Real lado a lado con banderas instantáneas `⚠️ OVER BUDGET` / `✅ OK` |
-| **Propuestas para bancos, inversores y clientes** | Tablas desordenadas de 500 filas confunden a los clientes y retrasan la aprobación de préstamos de construcción | `06_Dashboard` genera un resumen ejecutivo limpio de 1 pantalla con Costo Base, Contingencia, Total General, `$/Sq Ft` y Top 3 impulsores |
+| **Cómputo de cantidades (QTO) y cálculo de desperdicio** | Codificar `=1000*1.05` dentro de las celdas hace imposible auditar o actualizar globalmente los pedidos al almacén de maderas. | Ingrese solo las cantidades netas del plano (`Base Qty`). Las celdas de desperdicio en blanco heredan automáticamente su valor global de `00_Parameters`, permitiendo sobrescribir limpiamente oficios específicos (`10%–15%`). |
+| **Separación impuesto sobre ventas frente a costo de mano de obra** | Olvidar el impuesto sobre ventas local (pérdida `6%–10%`) o gravar por error la mano de obra y el alquiler de equipo. | Separa automáticamente el **costo de materiales gravados**, el **costo de mano de obra** y el **costo de equipo/subcontratista** en cada fila del BOQ. |
+| **Consolidación de las 16 divisiones CSI MasterFormat** | Insertar filas nuevas rompe rangos estáticos `=SUM(D2:D50)` y hace caer silenciosamente partidas del total de su oferta. | La arquitectura dinámica de derrame `SUMIFS` consolida automáticamente partidas ilimitadas en **16 oficios residenciales estándar** y calcula **`$/sq ft` por oficio**—nunca más arrastrar ni reparar una fórmula. |
+| **Equiparación de ofertas de subcontratistas** | Los PDF de proveedores quedan en hilos de correo sin comparación homogenizada con su línea base. | `04_Subcontractor_Comparison` compara `Sub A`, `Sub B` y `Sub C` con su estimación interna por división y marca automáticamente **el postor más bajo, el precio ganador y la variación `$` / `%`**. |
+| **Seguimiento del costo real frente al presupuesto** | Los recibos están en un cuaderno separado o una app bancaria, desconectados de los presupuestos originales por oficio. | `05_Budget_Cost_Control` alinea la **línea base estimada, el presupuesto aprobado y el gasto real** por oficio, disparando señales instantáneas `⚠️ OVER BUDGET` o `✅ OK`. |
+| **Presentaciones al prestamista, inversor y cliente** | Entregar una tabla desordenada de 400 filas a un oficial de crédito bancario o a un propietario ralentiza aprobaciones y mata la confianza. | `06_Dashboard` reúne todo en una única vista ejecutiva clara—y **Pro** añade una hoja de propuesta PDF limpia, lista para el cliente, que oculta por completo sus costos internos. |
 
 ---
 
-## Sobre Theseus Workshop — kits de herramientas de decisión en Excel ligeros y sin conexión
+## Para quién está diseñado (y escenarios reales)
 
-**Theseus Workshop** crea kits de herramientas de decisión en Excel locales, asequibles y sin hinchazón para constructores, contratistas, estimadores y operadores de pequeños negocios que quieren **claridad analítica en 1 minuto sin suscripciones a software empresarial de `$500/month`**.
+No necesita software de construcción empresarial (como Procore o Buildertrend) ni antecedentes contables para manejar cifras ajustadas y parecer un profesional experimentado ante bancos, clientes y subcontratistas:
 
-- 📥 [**Consigue este libro de estimación de costos de construcción residencial y presupuesto de cantidades (compra única · garantía de 30 días)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
-- 🎁 [**Empieza gratis: plantilla mensual de CVR y devengo para construcción ($0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_boq_readme_crosslink)
-- 🧰 [**Explora todos los kits de Excel para construcción y negocios en Theseus Workshop**](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
+- **Autoconstructores primerizos y propietarios que construyen por su cuenta:** Prepare un **presupuesto de construcción de vivienda de 16 divisiones** listo para el prestamista, con referencias `$/sq ft` realistas y reservas para contingencias, antes de comprar el terreno o sentarse con el oficial de crédito a la construcción.
+- **Contratistas generales pequeños (GC) y constructores de viviendas a medida:** Estandarice ofertas para viviendas de `1,500–3,500+ sq ft`, proteja los gastos generales y los márgenes brutos durante la temporada pico de licitación y envíe propuestas creíbles en menos de una hora.
+- **Reformistas de viviendas y negocios de mantenimiento:** Estime proyectos de cocinas, baños, sótanos y ampliaciones donde el mayor desperdicio de demolición (`10%–15%`), las mejoras del cliente (órdenes de cambio) y las asignaciones de acabados exigen control estricto—sin suscripciones SaaS mensuales.
+- **Inversores en rehabilitación y reventa (BRRRR / Fix-and-Flip):** Suscriba con precisión el alcance de los trabajos de rehabilitación (SOW) antes de hacer una oferta, asegurándose de que su oferta máxima permitida (MAO) tenga en cuenta los costos reales de materiales gravados, las tarifas de mano de obra y los hitos de desembolso.
+- **Subcontratistas especializados y estimadores junior (estructura de madera, hormigón, cubiertas, pladurd, MEP):** Calcule con precisión las cantidades a pedir al proveedor, los costos de mano de obra de la cuadrilla y las cargas de equipo de forma coherente en cada revisión de oferta.
+
+> **Nota honesta sobre el alcance:** Este libro es una herramienta dedicada a la **estimación previa a la construcción, el cómputo de cantidades (BOQ), la equiparación de ofertas y el costeo de obra por división** (más propuestas, órdenes de cambio y cronogramas de desembolsos en Pro). Es deliberadamente ligero y **no** sustituye al software de contabilidad por partida doble (como QuickBooks) ni a las complejas suites de programación Gantt de ruta crítica.
 
 ---
 
-## Detalles técnicos y arquitectura del libro
+## Flujo de trabajo llave en mano en 5 pasos (sin fórmulas de Excel)
+
+Cada motor de cálculo, cada consolidación `SUMIFS` entre hojas, cada multiplicador de impuestos y cada bandera de exceso presupuestario ya están construidos para usted. Nunca escriba una fórmula ni arrastre una celda por una columna—simplemente ingrese sus cifras en las celdas designadas:
+
+1. **Configure las reglas de su proyecto una sola vez (`00_Parameters`):** Ingrese tres números globales: **tasa de desperdicio predeterminada** (p. ej. `5%`), **colchón para contingencias** (p. ej. `10%`) y **impuesto sobre ventas local** (p. ej. `8%`).
+2. **Defina el tamaño del proyecto (`01_Project_Setup`):** Ingrese el nombre de su proyecto y el **área bruta de piso (`sq ft`)** para que cada oficio y cada tarjeta KPI calcule **`$/sq ft`** automáticamente.
+3. **Ingrese las mediciones del plano y las tarifas unitarias (`02_BOQ_Takeoff`):** Elija un oficio del **desplegable de 16 divisiones CSI**, ingrese su `Base Qty` neta y capture las **tarifas unitarias de material, mano de obra y equipo**. El desperdicio, el impuesto y los totales por partida se completan automáticamente. *(En Pro, tome las mediciones directamente de `12_Takeoff_Converters` y llene las tarifas unitarias automáticamente desde `13_Master_Pricebook`.)*
+4. **Compare ofertas y siga el gasto en vivo (`03` -> `05`):**
+   - Revise los totales por oficio en `03_Division_Summary`.
+   - Pegue hasta 3 ofertas de proveedores (`Sub A / B / C`) en `04_Subcontractor_Comparison` para detectar ofertas carnada o precios inflados.
+   - Registre recibos reales de proveedores y desembolsos en `05_Budget_Cost_Control` para monitorear en tiempo real el estado `✅ OK` frente a `⚠️ OVER BUDGET`.
+5. **Revise su panel ejecutivo (`06_Dashboard`) — y pase a atender clientes en Pro (`07`–`11`):** Revise su **estimación base, reserva para contingencias, total general, `$/Sq Ft` general y las 3 divisiones principales generadoras de costos**. En la edición Pro, continúe directamente a `07_Pricing_Markup` y `08_Client_Proposal` para imprimir con un clic una oferta PDF con su marca.
+
+👉 [**Pruebe el motor central en vivo en su navegador**](https://hyvoid.github.io/residential-boq-template/) o [**descargue Free Core (`$0`) / Edición Pro Contractor en Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating).
+
+---
+
+## Bajo el capó: arquitectura transparente del libro y pista de auditoría
+
+Las buenas herramientas financieras no deberían ser cajas negras. Ya sea que sea un principiante que quiere la tranquilidad de que los cálculos no se romperán, o un estimador experimentado que audita la lógica antes de adoptarla, aquí está exactamente cómo funciona el motor Core de 7 hojas (y cómo Pro lo amplía limpiamente sin VBA).
+
+### Flujo de datos Core de 7 hojas (`Input -> Calculation -> Aggregation -> Comparison -> Decision`)
+
+| Capa | Hoja | Rol | Entrada / Automatización |
+| :--- | :--- | :--- | :--- |
+| **Parámetros** | `00_Parameters` | Desperdicio global, contingencia, reglas de impuestos y lista maestra de las 16 divisiones CSI | Configuración manual |
+| **Configuración del proyecto** | `01_Project_Setup` | Identidad del proyecto y área bruta de piso (`sq ft`) | Entrada manual |
+| **Datos maestros** | `02_BOQ_Takeoff` | Fuente única de verdad para cantidades BOQ, tarifas unitarias y acumulación del costo por partida | Entrada manual + fórmulas dinámicas de derrame |
+| **Análisis** | `03_Division_Summary` | Consolidación automática por las 16 divisiones CSI (`%` de participación y `$/sq ft`) | 100 % generado por fórmulas |
+| **Comparación** | `04_Subcontractor_Comparison` | Línea base interna frente a equiparación de `Sub A / B / C` | Ofertas manuales + variación automática |
+| **Control** | `05_Budget_Cost_Control` | Estimado frente a Presupuesto aprobado frente a Gasto real y alertas | Reales manuales + banderas automáticas |
+| **Decisión** | `06_Dashboard` | KPI ejecutivos, estructura de costos y 3 principales generadores de costos | 100 % generado por fórmulas + gráficos |
+
+```text
+00_Parameters (Waste %, Contingency %, Sales Tax %, 16 CSI Divisions)
+      |
+      v
+01_Project_Setup (Gross Floor Area) ----------------+
+      |                                             |
+      v                                             |
+02_BOQ_Takeoff (Single Source of Truth)             |
+      |-- Adjusted Qty & Taxed Material Cost        |
+      |-- Labour Cost                               |
+      |-- Equip/Sub Cost                            |
+      +-- Total Item Cost                           |
+      |                                             |
+      v                                             v
+03_Division_Summary                         05_Budget_Cost_Control
+      |                                     (Approved vs. Actual Alerts)
+      +----------------> 04_Subcontractor_Comparison
+      |                  (Sub A / B / C Bid Leveling)
+      v
+06_Dashboard (Grand Total, $/Sq Ft, Top 3 Cost Drivers)
+      |
+      +--- [Pro Edition Extensions: 07_Pricing_Markup -> 08_Client_Proposal,
+            09_Change_Order_Log (syncs back to 05), 10_Draw_Schedule_CashFlow,
+            11_Scenario_VE_Simulator, 12_Takeoff_Converters & 13_Master_Pricebook]
+```
+
+### Límites entre entrada protegida y fórmulas
+
+`02_BOQ_Takeoff` separa estrictamente las columnas de entrada manual de las columnas de fórmulas de matrices dinámicas (ancladas en la fila 5) para que la entrada rutinaria de datos no pueda romper los cálculos posteriores:
+- **Columnas de entrada manual:** `A:H` (división, detalles de partida, cantidad base, unidad, sobrescritura opcional de desperdicio), `J` (tarifa de material), `L` (tarifa de mano de obra), `N` (tarifa de equipo/subcontratista).
+- **Columnas de fórmulas automatizadas (No sobrescribir):** `I` (cantidad ajustada), `K` (costo de material), `M` (costo de mano de obra), `O:P` (costo de equipo/subcontratista y costo total de partida).
 
 <details>
-<summary><strong>Para revisores técnicos, practicantes de Excel y colaboradores (arquitectura de 7 hojas, 3 trampas de estimación, ejemplo resuelto, referencia de fórmulas de matriz dinámica y reglas de validación)</strong></summary>
+<summary><strong>Haga clic para expandir: Referencia completa de fórmulas de matrices dinámicas de Excel 365 (motor Core)</strong></summary>
 
-### Arquitectura del libro
+#### Parámetros globales (`00_Parameters` & `01_Project_Setup`)
+- `00_Parameters!C4` = Tasa de desperdicio predeterminada | `C5` = Tasa de contingencia | `C6` = Tasa de impuesto sobre ventas | `C7` = Símbolo de moneda | `E4:E19` = Lista maestra de divisiones
+- `01_Project_Setup!C6` = Área bruta de piso (denominador principal para `$/sq ft`)
 
-El libro contiene siete hojas centrales organizadas como un flujo controlado `Input → Calculation → Aggregation → Comparison → Decision`.
+#### Motor de partidas BOQ (`02_BOQ_Takeoff`, anclado en la fila 5)
 
-| Capa          | Hoja                         | Función                                                         | Entrada / Cálculo             |
-| -------------- | ----------------------------- | ------------------------------------------------------------ | ------------------------------- |
-| Parámetros     | `00_Parameters`               | Supuestos globales y la lista maestra de Divisiones              | Configuración manual            |
-| Configuración del proyecto  | `01_Project_Setup`            | Identidad del proyecto y área bruta                              | Entrada manual                    |
-| Datos maestros    | `02_BOQ_Takeoff`              | BOQ central, cantidades, tarifas y construcción de costos por partida | Entrada manual + fórmulas dinámicas |
-| Análisis       | `03_Division_Summary`         | Agregación de costos a nivel de división                              | Generado por fórmulas               |
-| Comparación     | `04_Subcontractor_Comparison` | Estimación interna vs cotizaciones Sub A/B/C                        | Cotizaciones manuales + fórmulas        |
-| Control        | `05_Budget_Cost_Control`      | Estimado vs presupuesto aprobado vs real                       | Presupuesto/real manual + fórmulas |
-| Capa de decisión | `06_Dashboard`                | KPIs del proyecto, estructura de costos e indicadores de riesgo            | Generado por fórmulas + gráficos      |
-
-La cadena de dependencias prevista es:
-
-```text
-00_Parameters
-      │
-      ├── default waste rate
-      ├── contingency rate
-      ├── sales tax rate
-      └── master Division list
-              │
-              ▼
-01_Project_Setup ───────────────┐
-      │                         │
-      ▼                         │
-02_BOQ_Takeoff                  │
-      │                         │
-      ├── Material Cost         │
-      ├── Labour Cost           │
-      ├── Equip/Sub Cost        │
-      └── Total Item Cost       │
-              │                 │
-              ▼                 ▼
-03_Division_Summary       05_Budget_Cost_Control
-              │
-              ├───────────────► 04_Subcontractor_Comparison
-              │
-              ▼
-        06_Dashboard
-```
-
-`02_BOQ_Takeoff` es la **única fuente de verdad** para los datos detallados de la estimación. Las hojas posteriores no recrean de forma independiente la lógica de costos por partida.
-
-### Límites de entrada y cálculo
-
-La hoja BOQ separa deliberadamente los campos introducidos por el usuario de los campos generados por fórmulas para evitar sobrescrituras accidentales de fórmulas.
-
-| Área | Columnas | Control |
-| --- | --- | --- |
-| Entrada manual | A:H | División, información de la partida, cantidades, unidades y desperdicio |
-| Fórmula | I | Cantidad Ajustada |
-| Entrada manual | J | Tarifa de Material |
-| Fórmula | K | Costo de Material |
-| Entrada manual | L | Tarifa de Mano de Obra |
-| Fórmula | M | Costo de Mano de Obra |
-| Entrada manual | N | Tarifa de Equipo/Subcontrato |
-| Fórmula | O:P | Costo de Equipo/Subcontrato y Costo Total de la Partida |
-
-### Tres trampas que atrapan incluso a estimadores experimentados
-
-#### Trampa 1 — Tratar la Cantidad Base como la Cantidad de Compra
-
-1. **Decisión:** se coloca un pedido de materiales directamente usando la cantidad neta de cómputo de los planos arquitectónicos.
-2. **Suposición errónea:** el área neta medida se trata como la cantidad final de adquisición.
-3. **Impacto en los números:** un cómputo de `1,000 sq ft` con una asignación de desperdicio del `5%` requiere comprar `1,050 sq ft`, no `1,000 sq ft`.
-4. **Por qué falla:** los recortes, las roturas y los requisitos de ajuste en obra exceden las dimensiones netas medidas.
-5. **Enfoque corregido:** aplica la tasa de desperdicio específica de la partida donde se haya introducido; de lo contrario, hereda el parámetro de desperdicio predeterminado centralizado.
-6. **Resultado corregido:** la estimación lleva automáticamente `1,050 sq ft` como cantidad ajustada para precios y pedidos.
-
+**Cantidad ajustada — `I5`**
 ```excel
 =IF(F5:F1000="","",
    F5:F1000*(1+IF(ISNUMBER(H5:H1000),
@@ -250,204 +215,50 @@ La hoja BOQ separa deliberadamente los campos introducidos por el usuario de los
                   '00_Parameters'!$C$4)))
 ```
 
-- `F` = Base Qty
-- `H` = Item Waste %
-- `00_Parameters!C4` = Default Waste Rate
-
----
-
-#### Trampa 2 — Comparar una cotización de subcontratista con una estimación interna incompleta
-
-1. **Decisión:** se rechaza una cotización de subcontratista como sobreprecada porque excede la estimación interna.
-2. **Cifra errónea:** la estimación interna omitió un tratamiento consistente del impuesto sobre ventas o los ajustes por desperdicio.
-3. **Impacto en los números:** una cotización de proveedor de `$48,500` contra una línea base incompleta de `$42,000` parece `$6,500` demasiado alta.
-4. **Por qué falla:** la comparación de ofertas solo funciona cuando la línea base interna refleja costos completos, ajustados por impuesto y por desperdicio.
-5. **Enfoque corregido:** usa la estimación de División completamente construida de `03_Division_Summary` como línea base y luego extrae automáticamente la oferta más baja entre Sub A, Sub B y Sub C.
-6. **Resultado corregido:** el estimador puede distinguir una prima genuina de mercado de un cómputo interno incompleto antes de negociar con el proveedor.
-
-```excel
-=BYROW(C4:E19,LAMBDA(row,
-    LET(
-        minVal,MIN(row),
-        vendor,XLOOKUP(minVal,row,$C$3:$E$3,"N/A"),
-        HSTACK(minVal,vendor)
-    )
-))
-```
-
-La cotización mínima resultante alimenta el cálculo de variación contra la estimación interna.
-
----
-
-#### Trampa 3 — Mirar el costo real sin una línea base de presupuesto
-
-1. **Decisión:** se revisa el gasto real del proyecto de forma aislada de los presupuestos de oficios aprobados.
-2. **Métrica errónea:** `$37,800` de gasto real no tiene significado operativo sin el referente del presupuesto aprobado.
-3. **Impacto en los números:** comparado contra un presupuesto aprobado de `$35,000`, ese `$37,800` revela de inmediato un sobrecosto de `$2,800`.
-4. **Por qué falla:** los totales contables brutos no le dicen a un gerente de proyecto si un oficio específico está cumpliendo dentro del alcance.
-5. **Enfoque corregido:** alinea el Costo Real directamente contra el Presupuesto Aprobado por División CSI.
-6. **Resultado corregido:** el libro marca la División como `⚠️ OVER BUDGET`, creando una señal inmediata de control de costos.
-
-```excel
-=HSTACK(
-    D4:D19-C4:C19,
-    IF(D4:D19>C4:C19,
-       "⚠️ OVER BUDGET",
-       "✅ OK")
-)
-```
-
-- `C` = Approved Budget
-- `D` = Actual Cost
-
-### Escenario de ejemplo resuelto
-
-Considere una obra residencial con **2,000 sq ft** de área bruta de piso.
-
-El proyecto se inicializa en `00_Parameters` con una **tasa de desperdicio predeterminada del 5%**, **10% de contingencia** y **8% de impuesto sobre ventas**. El estimador introduce una partida en `02_BOQ_Takeoff`:
-
-| Entrada | Valor |
-| --- | --- |
-| Base Qty | 1,000 sq ft |
-| Item Waste | Blank |
-| Material Rate | $4.00 |
-| Labour Rate | $2.50 |
-| Equip/Sub Rate | $0.50 |
-
-Como el campo de desperdicio específico de la partida está en blanco, el modelo hereda el 5% predeterminado. La cantidad ajustada se convierte en:
-
-```text
-1,000 × (1 + 5%) = 1,050 sq ft
-```
-
-El costo de materiales incluye el 8% de impuesto sobre ventas:
-
-```text
-1,050 × $4.00 × 1.08 = $4,536
-```
-
-El costo de mano de obra es:
-
-```text
-1,050 × $2.50 = $2,625
-```
-
-El costo de equipo/subcontrato es:
-
-```text
-1,050 × $0.50 = $525
-```
-
-El costo total de la partida resultante es:
-
-```text
-$4,536 + $2,625 + $525 = $7,686
-```
-
-La línea fluye hacia `03_Division_Summary`, contribuyendo a los costos de materiales, mano de obra, equipo/subcontrato y costo total de la División correspondiente.
-
-Suponga que la estimación base de construcción a nivel de proyecto asciende a `$300,000`. La reserva de contingencia es:
-
-```text
-$300,000 × 10% = $30,000
-```
-
-Por lo tanto, el panel de control presenta una estimación total general incluyendo contingencia de:
-
-```text
-$300,000 + $30,000 = $330,000
-```
-
-A 2,000 pies cuadrados, el indicador de costo a nivel de proyecto resultante es:
-
-```text
-$330,000 ÷ 2,000 = $165 / sq ft
-```
-
-Más allá de la cifra principal de `$330,000`, el modelo expone simultáneamente **qué Divisiones CSI específicas impulsan ese total, el desglose exacto entre materiales, mano de obra y equipo/subcontratos, cómo se comparan las cotizaciones de subcontratistas con tu línea base interna, y si el gasto real en campo ha superado el presupuesto aprobado**.
-
-### Referencia de fórmulas
-
-Los parámetros globales se mantienen centralmente:
-
-```text
-C4 = Default Waste Rate
-C5 = Contingency Rate
-C6 = Sales Tax Rate
-C7 = Currency Symbol
-E4:E19 = Master Division List
-```
-
-`01_Project_Setup!C6` almacena el Área Bruta y proporciona el denominador para los cálculos de costo por pie cuadrado.
-
-#### Hoja 02 — BOQ Takeoff
-
-**Cantidad Ajustada — `I5`**
-
-```excel
-=IF(F5:F1000="","",
-   F5:F1000*(1+IF(ISNUMBER(H5:H1000),
-                  H5:H1000,
-                  '00_Parameters'!$C$4)))
-```
-
-**Costo de Material — `K5`**
-
+**Costo de material (gravado) — `K5`**
 ```excel
 =IF(F5:F1000="","",
    I5:I1000*J5:J1000*(1+'00_Parameters'!$C$6))
 ```
 
-**Costo de Mano de Obra — `M5`**
-
+**Costo de mano de obra — `M5`**
 ```excel
 =IF(F5:F1000="","",
    I5:I1000*L5:L1000)
 ```
 
-**Costo de Equipo/Subcontrato — `O5`**
-
+**Costo de equipo/subcontratista — `O5`**
 ```excel
 =IF(F5:F1000="","",
    I5:I1000*N5:N1000)
 ```
 
-**Costo Total de la Partida — `P5`**
-
+**Costo total de la partida — `P5`**
 ```excel
 =IF(F5:F1000="","",
    K5:K1000+M5:M1000+O5:O1000)
 ```
 
-Las fórmulas usan lógica de derrame de matriz dinámica anclada en la fila 5, de modo que las reglas de cálculo no puedan corromperse arrastrando manualmente fila por fila.
+#### Consolidación por división (`03_Division_Summary`)
 
-#### Hoja 03 — Division Summary
-
-**Lista de Divisiones — `A4`**
-
+**Lista de divisiones — `A4`**
 ```excel
 ='00_Parameters'!E4:E19
 ```
 
-**Costos de Material, Mano de Obra, Equipo/Subcontrato y Total — `B4`**
-
+**Material, mano de obra, equipo/subcontratista y costo total — `B4`**
 ```excel
 =BYROW(A4#,LAMBDA(d,
     HSTACK(
-        SUMIFS('02_BOQ_Takeoff'!K5:K1000,
-               '02_BOQ_Takeoff'!A5:A1000,d),
-        SUMIFS('02_BOQ_Takeoff'!M5:M1000,
-               '02_BOQ_Takeoff'!A5:A1000,d),
-        SUMIFS('02_BOQ_Takeoff'!O5:O1000,
-               '02_BOQ_Takeoff'!A5:A1000,d),
-        SUMIFS('02_BOQ_Takeoff'!P5:P1000,
-               '02_BOQ_Takeoff'!A5:A1000,d)
+        SUMIFS('02_BOQ_Takeoff'!K5:K1000,'02_BOQ_Takeoff'!A5:A1000,d),
+        SUMIFS('02_BOQ_Takeoff'!M5:M1000,'02_BOQ_Takeoff'!A5:A1000,d),
+        SUMIFS('02_BOQ_Takeoff'!O5:O1000,'02_BOQ_Takeoff'!A5:A1000,d),
+        SUMIFS('02_BOQ_Takeoff'!P5:P1000,'02_BOQ_Takeoff'!A5:A1000,d)
     )
 ))
 ```
 
-**Participación de Costo y Costo / pie cuadrado — `F4`**
-
+**Participación del costo y costo / pie cuadrado — `F4`**
 ```excel
 =HSTACK(
     INDEX(B4#,,4)/SUM(INDEX(B4#,,4)),
@@ -455,16 +266,11 @@ Las fórmulas usan lógica de derrame de matriz dinámica anclada en la fila 5, 
 )
 ```
 
-#### Hoja 04 — Subcontractor Comparison
+#### Equiparación de ofertas y control de costos (`04_Subcontractor_Comparison` & `05_Budget_Cost_Control`)
 
-**Estimación Interna — `B4`**
+**Estimación interna (`04!B4`):** `='03_Division_Summary'!E4#`
 
-```excel
-='03_Division_Summary'!E4#
-```
-
-**Cotización Más Baja y Proveedor — `F4`**
-
+**Oferta más baja y proveedor ganador (`04!F4`)**
 ```excel
 =BYROW(C4:E19,LAMBDA(row,
     LET(
@@ -475,151 +281,109 @@ Las fórmulas usan lógica de derrame de matriz dinámica anclada en la fila 5, 
 ))
 ```
 
-**Variación vs Base y Variación % — `H4`**
-
+**Variación frente a la línea base y variación % (`04!H4`)**
 ```excel
-=HSTACK(
-    F4#-B4#,
-    (F4#-B4#)/B4#
-)
+=HSTACK(F4#-B4#, (F4#-B4#)/B4#)
 ```
 
-#### Hoja 05 — Budget Cost Control
-
-**Variación de Presupuesto y Bandera de Estado — `E4`**
-
+**Variación presupuestaria y alerta de exceso (`05!E4`)**
 ```excel
 =HSTACK(
     D4:D19-C4:C19,
-    IF(D4:D19>C4:C19,
-       "⚠️ OVER BUDGET",
-       "✅ OK")
+    IF(D4:D19>C4:C19,"⚠️ OVER BUDGET","✅ OK")
 )
 ```
 
-#### Hoja 06 — Dashboard
-
-**Estimación Total**
-
+#### Panel ejecutivo (`06_Dashboard`)
+- **Estimación base total:** `=SUM('03_Division_Summary'!E4#)`
+- **Reserva para contingencias:** `=B4*'00_Parameters'!$C$5`
+- **Estimación general total:** `=B4+B5`
+- **Costo del proyecto / pie cuadrado:** `=B6/'01_Project_Setup'!$C$6`
+- **3 divisiones principales generadoras de costos:**
 ```excel
-=SUM('03_Division_Summary'!E4#)
+=CHOOSEROWS(SORT('03_Division_Summary'!A4:E19,5,-1),1,2,3)
 ```
-
-**Contingencia**
-
-```excel
-=B4*'00_Parameters'!$C$5
-```
-
-**Total General**
-
-```excel
-=B4+B5
-```
-
-**Costo / pie cuadrado**
-
-```excel
-=B6/'01_Project_Setup'!$C$6
-```
-
-**Top 3 Divisiones de Costos**
-
-```excel
-=CHOOSEROWS(
-    SORT('03_Division_Summary'!A4:E19,5,-1),
-    1,2,3
-)
-```
-
-### Reglas de validación
-
-| Campo | Regla | Comportamiento de error |
-| --- | --- | --- |
-| `00_Parameters!C4` | La Tasa de Desperdicio Predeterminada debe ser un porcentaje | Un porcentaje inválido produce cantidades ajustadas poco fiables |
-| `00_Parameters!C5` | La Tasa de Contingencia debe ser un porcentaje | Un valor inválido afecta el Total General |
-| `00_Parameters!C6` | La Tasa de Impuesto sobre Ventas debe ser un porcentaje | El cálculo del costo de materiales se vuelve incorrecto |
-| `00_Parameters!E4:E19` | La lista de Divisiones es la lista maestra controlada | Nombres de División inconsistentes rompen la agregación |
-| `01_Project_Setup!C6` | El Área Bruta debe ser numérica y positiva | De lo contrario, los cálculos de costo por pie cuadrado no pueden ser válidos |
-| `02_BOQ_Takeoff!A:A` | La División debe seleccionarse de la lista maestra | Los valores no coincidentes pueden no aparecer en los resúmenes de Divisiones |
-| `02_BOQ_Takeoff!F:F` | La Cantidad Base debe ser numérica | Las salidas de fórmula permanecen en blanco cuando no hay cantidad válida |
-| `02_BOQ_Takeoff!G:G` | La Unidad debe almacenarse por separado de la cantidad | Evita que cantidades como `1500 sq ft` se traten como texto |
-| `02_BOQ_Takeoff!H:H` | El Desperdicio de la Partida puede estar en blanco o ser un porcentaje numérico | Los valores en blanco heredan el valor global predeterminado |
-| `02_BOQ_Takeoff!J:J` | La Tarifa de Material debe ser numérica | El costo de materiales no puede calcularse correctamente desde texto |
-| `02_BOQ_Takeoff!L:L` | La Tarifa de Mano de Obra debe ser numérica | El costo de mano de obra no puede calcularse correctamente desde texto |
-| `02_BOQ_Takeoff!N:N` | La Tarifa de Equipo/Subcontrato debe ser numérica | El costo de equipo/subcontrato no puede calcularse correctamente desde texto |
-| `04_Subcontractor_Comparison!C:E` | Los valores de cotización deben ser numéricos | La lógica de cotización más baja puede fallar o devolver comparaciones inválidas |
-| `05_Budget_Cost_Control!C:C` | El Presupuesto Aprobado debe ser numérico | La variación de presupuesto no puede evaluarse correctamente |
-| `05_Budget_Cost_Control!D:D` | El Costo Real debe ser numérico | El estado del presupuesto no puede evaluarse correctamente |
-| Rangos de derrame de fórmulas | Las celdas de destino deben permanecer libres | Excel devuelve `#SPILL!` cuando están bloqueadas |
-| Cálculo del libro | Excel debe usar el cálculo Automático | Los parámetros actualizados pueden no propagarse de inmediato |
-| Versión de Excel | Microsoft 365 o Excel 2021+ | Las versiones anteriores pueden devolver `#NAME?` para funciones no soportadas |
-
-### Validación entre hojas
-
-Las referencias de parámetros principales del modelo son rastreables entre hojas:
-
-```text
-00_Parameters!C4  → 02_BOQ_Takeoff!I5
-Default Waste Rate → Adjusted Qty
-
-00_Parameters!C5  → 06_Dashboard!B5
-Contingency Rate   → Contingency
-
-00_Parameters!C6  → 02_BOQ_Takeoff!K5
-Sales Tax Rate     → Material Cost
-
-00_Parameters!E4:E19 → 03_Division_Summary!A4
-Master Divisions     → Division aggregation
-
-01_Project_Setup!C6 → 03_Division_Summary!G4
-Gross Area           → Division cost / sq ft
-
-01_Project_Setup!C6 → 06_Dashboard!B7
-Gross Area           → Project cost / sq ft
-```
-
-### Notas de operación y mantenimiento
-
-- **Entorno de Excel recomendado:** Microsoft 365 o Excel 2021+ con soporte de matriz dinámica (`BYROW`, `LAMBDA`, `HSTACK`, `CHOOSEROWS`, `XLOOKUP`) y cálculo `Automatic` habilitado.
-- **Volumen de BOQ recomendado:** hasta **10,000 filas** para un rendimiento de cálculo fluido (los proyectos residenciales típicos requieren **200–1,000 filas**).
-- **Mantenimiento de datos:** introduce datos brutos solo en las columnas de entrada manual designadas (`A:H`, `J`, `L`, `N`); no sobrescribas las celdas de fórmulas de derrame (`I`, `K`, `M`, `O:P`).
-- **Solución de problemas de `#SPILL!`:** limpia cualquier texto, espacio o número extraviado que bloquee las filas de salida de la matriz dinámica debajo de la fila 5.
 
 </details>
 
+<details>
+<summary><strong>Haga clic para expandir: Reglas de validación de datos y trazabilidad entre hojas</strong></summary>
+
+| Campo | Regla de validación | Por qué importa |
+| :--- | :--- | :--- |
+| `00_Parameters!C4:C6` | Valores porcentuales (`Waste`, `Contingency`, `Sales Tax`) | Impulsa cantidades ajustadas, impuesto a materiales y reserva total |
+| `00_Parameters!E4:E19` | Lista maestra controlada de divisiones | Garantiza coincidencia exacta para consolidaciones `SUMIFS` |
+| `01_Project_Setup!C6` | Área bruta de piso numérica positiva | Denominador requerido para métricas `$/sq ft` válidas |
+| `02_BOQ_Takeoff!A:A` | Seleccionar del desplegable maestro de divisiones | Evita partidas huérfanas ausentes en `03_Division_Summary` |
+| `02_BOQ_Takeoff!F:F` & `G:G` | `Base Qty` numérica separada de `Unit` de texto | Evita entradas como `"1500 sq ft"` que rompen el cálculo |
+| `02_BOQ_Takeoff!H:H` | En blanco o porcentaje numérico | Las celdas en blanco heredan limpiamente la tasa global de desperdicio |
+| `02_BOQ_Takeoff!J, L, N` | Tarifas unitarias numéricas (`Material`, `Labour`, `Equip/Sub`) | Requeridas para una acumulación de costos precisa |
+| `04!C:E` & `05!C:D` | Ofertas, presupuestos aprobados y gasto real numéricos | Garantiza detección precisa del menor postor y alertas de variación |
+| Rangos de derrame dinámico | Mantener despejadas las celdas debajo de la fila 5 en columnas de fórmulas | Evita errores `#SPILL!` |
+
+#### Trazabilidad de parámetros entre hojas
+```text
+00_Parameters!C4      -> 02_BOQ_Takeoff!I5        (Default Waste Rate -> Adjusted Qty)
+00_Parameters!C5      -> 06_Dashboard!B5          (Contingency Rate   -> Contingency Reserve)
+00_Parameters!C6      -> 02_BOQ_Takeoff!K5        (Sales Tax Rate     -> Taxed Material Cost)
+00_Parameters!E4:E19  -> 03_Division_Summary!A4   (Master Divisions   -> Division Aggregation)
+01_Project_Setup!C6   -> 03_Division_Summary!G4   (Gross Area         -> Trade $/sq ft)
+01_Project_Setup!C6   -> 06_Dashboard!B7          (Gross Area         -> Project $/sq ft)
+```
+
+</details>
+
+### Notas operativas y de compatibilidad
+- **Entorno recomendado:** Microsoft 365 o Excel 2021+ (Windows o Mac) con Dynamic Arrays y cálculo `Automatic` habilitados. *(Nota: las casillas de verificación de Excel 365 en el Módulo 4 de Pro requieren Microsoft 365, con compatibilidad de respaldo limpia `TRUE/FALSE` en Excel 2021+.)*
+- **Sin VBA / sin macros:** Fórmulas nativas de Excel al 100 %—sin advertencias de seguridad ni dolores de cabeza por bloqueo de macros.
+- **Capacidad:** Rendimiento fluido hasta **10,000 filas BOQ** (los proyectos residenciales típicos usan `200–1,000` filas).
+- **Solución rápida (`#SPILL!`):** Simplemente borre cualquier texto o espacio suelto que bloquee las columnas de salida automatizadas debajo de la fila 5.
+
 ---
 
-## Otras herramientas de apoyo a la decisión en esta serie
+## Sobre Theseus Workshop y amplíe su flujo de decisión en construcción
 
-Explora más calculadoras ligeras de navegador y kits de Excel sin conexión de **[Theseus Workshop](https://theseusworkshop.com/)**:
+En **Theseus Workshop** creamos herramientas de decisión de Excel ligeras y de alto valor para pequeñas empresas, constructores y operadores independientes que necesitan nitidez comercial—sin pagar miles de dólares al año por funcionalidades de software empresarial infladas que nunca usarán.
 
-- 🎁 **[Plantilla de Excel mensual de CVR y devengos para construcción (Gratis · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Empieza aquí gratis:* concilia el valor certificado, los devengos de obra no facturados, el riesgo de variantes y las proyecciones de utilidad EAC a fin de mes.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Integra presupuestos, órdenes de cambio aprobadas, facturación de avance SOV, retenciones y flujo de caja móvil en un único sistema de control de proyecto.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Estandariza la estimación de licitaciones de construcción y convierte las estimaciones completadas en bibliotecas de costos reutilizables.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compara estimaciones de construcción contra costos reales durante toda la entrega del proyecto usando formatos estándar AIA.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calcula volúmenes de concreto de cimentación, áreas de encofrado, cantidades de movimiento de tierras, tablas de doblado de acero (BBS) y valores de licitación del BOQ a partir de dimensiones estructurales medidas.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estima la excavación de túneles por perforación y voladura, perforación, voladura, sostenimiento, equipo y requerimientos de mano de obra en un BOQ completo.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compara fuentes de energía industriales sobre una base real de TCO de ciclo de vida de energía útil.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Aplica las normas de cálculo de ejes DIN 743 a las decisiones de diseño de ingeniería.
+Comience con nuestra **Free Core Edition (`$0`)** para probar el flujo en su próxima obra, mejore a la **Pro Contractor Edition** cuando necesite propuestas listas para el cliente y cronogramas de desembolsos, y explore el resto de nuestra **biblioteca de flujos de trabajo de construcción llave en mano** a medida que sus proyectos crecen:
+
+### 🏗️ Conjunto de flujos comerciales de construcción (Próximos pasos para proyectos en crecimiento)
+
+- **Preconstrucción y cómputos detallados**
+  - [**construction-estimating**](https://github.com/HyVoid/construction-estimating) — *¿Cuánto costará el alcance de esta licitación bajo las suposiciones actuales?* Estandarice la estimación de licitaciones de construcción y convierta las ofertas terminadas en una biblioteca de costos históricos reutilizable.
+  - [**Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit**](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit) — *¿Cuánto hormigón, encofrado, movimiento de tierras y armado requiere realmente la cimentación?* Rastree cada oferta comercial de cimentación directamente hasta las dimensiones estructurales medidas y las tablas de doblado de barras (BBS) automatizadas.
+  - [**tunnel-cost-estimator-boq-excel**](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel) — *¿Cuánto costaría un túnel perforado y volado con un ciclo de excavación dado?* Modele perforación, voladura, sostenimiento, equipo y mano de obra en un BOQ civil completo.
+- **Ejecución activa en obra, facturación y control de flujo de caja**
+  - [**aia-construction-cost-tracker-excel**](https://github.com/HyVoid/aia-construction-cost-tracker-excel) — *¿Cómo se alinean las estimaciones y los costos registrados durante la ejecución del proyecto?* Registre presupuestos de construcción frente al gasto real usando formatos de facturación e informes estándar AIA.
+  - [**construction-project-management-excel**](https://github.com/HyVoid/construction-project-management-excel) — *¿Cuál es mi posición de tesorería real tras órdenes de cambio y desembolsos de avance?* Unifique presupuestos, órdenes de cambio aprobadas, facturación de avances y flujo de caja en un solo marco de control de construcción.
+
+<details>
+<summary><strong>Otras herramientas de ingeniería e industria en la colección Theseus Workshop</strong></summary>
+
+- [**DIN-743-Shaft-Calculations**](https://github.com/HyVoid/DIN-743-Shaft-Calculations) — Aplique las normas de cálculo de ejes DIN 743 directamente a las verificaciones de diseño mecánico.
+- [**industrial-energy-tco-calculator**](https://github.com/HyVoid/industrial-energy-tco-calculator) — Compare opciones de energía industrial sobre una base real de Costo Total de Propiedad (TCO) de energía útil a través de combustible, eficiencia e inversión en infraestructura.
+
+</details>
+
+### 🔗 Comience hoy mismo
+- 📥 [**Obtenga la edición Free Core (`$0`) o mejore a la edición Pro Contractor en Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
+- 🏪 [**Explore toda la tienda del kit de herramientas Excel de Theseus Workshop**](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
 
 ---
 
-## Preguntas, comentarios y actualizaciones del producto
+## Preguntas, comentarios y actualizaciones continuas
 
-Este repositorio forma parte de la colección **Theseus Workshop** de herramientas ligeras y reutilizables de apoyo a la decisión empresarial. Los comentarios son bienvenidos, incluidas preguntas sobre cómo usar el libro, vacíos en el flujo de trabajo, problemas de cálculo reproducibles e ideas para mejorar la herramienta.
+Este libro se mantiene activamente como parte de la colección **Theseus Workshop**. Si encuentra una laguna en el flujo de trabajo, tiene una pregunta sobre cómo aplicarlo a su proyecto o desea sugerir una mejora para una futura actualización:
 
-- **Preguntas y ayuda de uso:** [Abre una discusión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas y sugerencias de flujo de trabajo:** [Comparte una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Actualizaciones del producto:** [Sigue las actualizaciones del producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Errores técnicos:** usa el formulario de problema [**Report a bug**](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) en este repositorio. Incluye la versión del libro/herramienta, el área relevante del flujo de trabajo, el resultado esperado vs. el real y los pasos reproducibles.
+- **Preguntas de uso y ayuda con estimaciones:** [Abrir una discusión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas de funciones y solicitudes de flujo:** [Compartir una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Notas de versión y actualizaciones del libro:** [Seguir actualizaciones del producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Informes de errores:** Use la plantilla de issue **Report a bug** en este repositorio (incluya por favor la versión del libro, la edición, el nombre de la hoja, el resultado esperado frente al real y los pasos para reproducirlo).
 
 ### Aviso de privacidad y manejo de datos
 
-No envíes direcciones de clientes, planos de construcción, documentos de licitación activos, cotizaciones de proveedores ni precios de subcontratistas. Usa ejemplos sintéticos o adecuadamente desidentificados al reportar un problema. No publiques libros de trabajo crudos, registros de clientes / proveedores / empleados / inquilinos / propiedades / inversores / producción / nómina / transacciones, datos comerciales confidenciales, credenciales ni capturas de pantalla con información sensible en problemas o discusiones públicas de GitHub.
-
-Para herramientas basadas en navegador, no infieras el comportamiento de almacenamiento, transmisión o retención de datos solo desde la interfaz de usuario. Revisa la implementación actual y las notas de manejo de datos aplicables antes de probar con datos reales del negocio. Ante la duda, usa solo datos sintéticos.
+Al abrir issues o discusiones públicas en GitHub, **no suba direcciones reales de clientes, planos arquitectónicos, documentos de licitación vigentes, facturas de proveedores ni precios confidenciales de subcontratistas**. Use únicamente cifras sintéticas o desidentificadas. Para la calculadora basada en el navegador, no infiera el comportamiento de retención de datos solo de la interfaz—use cifras sintéticas cuando tenga dudas.
 
 ## Licencia
 
-Este proyecto se publica bajo la **Apache License 2.0**. Consulta el archivo [LICENSE](LICENSE) para el texto completo de la licencia.
+La documentación de la edición Core de código abierto y la calculadora del navegador en este repositorio se publican bajo la **Apache License 2.0**. Consulte el archivo [`LICENSE`](LICENSE) para el texto completo de la licencia.
