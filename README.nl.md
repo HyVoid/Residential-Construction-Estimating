@@ -378,7 +378,7 @@ Dit werkboek wordt actief onderhouden als onderdeel van de **Theseus Workshop**-
 - **Gebruiksvragen & ramingshulp:** [Open een discussie](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Functie-ideeën & workflow-verzoeken:** [Deel een idee](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Release-notes & werkboekupdates:** [Volg productupdates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Bugmeldingen:** Gebruik de issue-sjabloon **Report a bug** in deze repository (vermeld alstublieft werkboekversie, editie, werkbladnaam, verwacht versus werkelijk resultaat en reproduceerbare stappen).
+- **Bugmeldingen:** Gebruik de issue-sjabloon [**Report a bug**](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) in deze repository (vermeld alstublieft werkboekversie, editie, werkbladnaam, verwacht versus werkelijk resultaat en reproduceerbare stappen).
 
 ### Kennisgeving over privacy en gegevensbehandeling
 
