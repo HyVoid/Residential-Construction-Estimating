@@ -1,4 +1,4 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
+
 
 # Free Residential Construction Estimating Excel Template: Home Building Cost Calculator, Material Takeoff (BOQ) & Job Costing Spreadsheet
 
@@ -12,21 +12,21 @@
 
 A **free residential construction estimating Excel template** and **interactive browser-based home building cost calculator** designed to put professional-grade construction economics into the hands of everyday builders—**first-time owner-builders, small general contractors, home remodelers, and house flippers**—without requiring a quantity surveying background or `$500+/month` enterprise software.
 
-Structured around the industry-standard **16 CSI MasterFormat divisions**, this ready-to-use **material takeoff (BOQ) and job costing spreadsheet** automatically converts raw blueprint measurements, unit prices, material waste factors, and local sales tax into an accurate **cost per square foot (`$/sq ft`) budget**, **subcontractor bid comparison**, and **budget vs. actual cost tracker**—with zero formula writing and zero VBA macros required.
+Built around a single **Master BOQ (Single Source of Truth)** and structured across the industry-standard **16 CSI MasterFormat divisions**, this ready-to-use **material takeoff (BOQ) and job costing spreadsheet** connects one continuous workflow—**`Takeoff → Waste Adjustment → Cost Build-Up → Division Summary → Subcontractor Comparison → Budget Control`**—so you get an accurate **cost per square foot (`$/sq ft`) budget** with zero formula writing and zero VBA macros.
 
-> **Our Philosophy — Complete Decision Support for Free, Optional Convenience When You Want It:**
-> We believe solid commercial estimating logic shouldn't be locked behind enterprise paywalls. Both editions live side by side on the exact same download page so you can choose what fits your workflow:
-> - **Free Core Edition (`$0` Forever — 7 Sheets):** A complete, unlocked, continuously maintained decision-making workbook. It gives you everything you need to calculate true internal construction costs, audit subcontractor quotes, and catch budget overruns early—with zero trial limits or crippled math.
-> - **Pro Contractor Edition (Optional One-Time Upgrade — 14 Sheets):** Built on the exact same 7-sheet core engine, adding 5 optional workflow conveniences (client-ready PDF proposals, signable change orders, lender milestone draw schedules, Good/Better/Best budget sandboxes, and takeoff converters + a reusable pricebook) for users who want to save hours on client deliverables and repeat bids.
+> **Why We Built It This Way — Complete Core Decisions for Free, Optional Convenience When You Want It:**
+> Most free estimating spreadsheets fail because they are either crippled teasers or a pile of disconnected calculators stitched together manually. We intentionally designed the **7-sheet Free Core Edition** as a lean, disciplined estimating and cost-control tool—not a bloated pseudo-ERP—and kept the entire core decision engine unlocked at **`$0`**:
+> - **Free Core Edition (`$0` Forever — 7 Sheets):** Everything you need to build a traceable 16-division takeoff, calculate true internal hard costs, audit subcontractor bids, and catch trade overruns early—with zero trial limits or hidden math.
+> - **Pro Contractor Edition (Optional One-Time Upgrade — 14 Sheets):** Built on the exact same 7-sheet core engine on the same page, adding 5 optional workflow conveniences (client-ready PDF proposals, signable change orders, lender milestone draw schedules, Good/Better/Best budget sandboxes, and takeoff converters + a reusable pricebook) if you want to save hours on client deliverables and repeat bids.
 
-### Quick Access: Try Online, Preview, or Download
+### Quick Access: Test Online or Get the Free Workbook
 
 - 🌐 [**Launch the Free Web-Based Home Building Cost Calculator (Instant Browser Tool — No Signup)**](https://hyvoid.github.io/residential-boq-template/)
   *Test live material takeoffs, adjust waste and tax rules, and explore the executive construction KPI dashboard directly in your browser.*
-- 📥 [**Download the Free Core Edition (`$0`) — or Choose the Optional Pro Edition on Theseus Workshop (`.xlsx`)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
-  *Both versions are available on the same page. Pick **Free Core Edition (`$0`)** for full internal estimating and cost control, or select **Pro Contractor Edition** for added client-facing and time-saving automation.*
-- 👀 [**Preview the Core Spreadsheet Layout in Google Sheets**](https://docs.google.com/spreadsheets/d/1tdW6S108rLNGHM1scdiwruNoZ08HrQ2U/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
-  *(Compatibility note: Google Sheets may show occasional `#NAME?` preview warnings due to Microsoft Excel 365 dynamic-array formula differences. Open the downloaded `.xlsx` file in Microsoft Excel 365 or Excel 2021+ for full automated behavior.)*
+- 📥 [**Get the Free Core Edition (`$0`) — or Choose the Optional Pro Edition on Theseus Workshop (`.xlsx`)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
+  *You are always welcome to grab this free tool directly from our storefront at **`$0`** (or freely pick the optional Pro Contractor Edition on the exact same page).*
+- 💬 [**Storefront Not Convenient? Request a Free Google Sheet Download Link (Within 24 Hours)**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+  *If downloading through our storefront isn't convenient for you, simply leave your **email address** (you can write `name [at] domain.com` or delete your comment after receiving the link) and **this repository name** (`residential-boq-template`) in our **GitHub Discussions**, and we will send you a free Google Sheet download link within **24 hours**. (For full automated Excel 365 dynamic-array formula behavior, we still recommend downloading the `.xlsx` file and opening it in desktop Microsoft Excel 365 or Excel 2021+.)*
 
 ---
 
@@ -34,13 +34,13 @@ Structured around the industry-standard **16 CSI MasterFormat divisions**, this 
 
 Most owner-builders, new remodelers, and small contractors do not lose money because they struggle with basic arithmetic. They lose money because residential construction follows **four structural industry laws** that experienced estimators take for granted—but newcomers usually only discover after paying for them out of pocket.
 
-Our goal is to translate that professional industry intuition into a transparent, everyday Excel tool so anyone can make disciplined financial decisions from day one:
+Our goal is to translate that professional industry intuition into a transparent, everyday Excel tool so anyone can sit across from lenders, clients, and subcontractors with clear numbers from day one:
 
 ### 1. The "Blueprint vs. Checkout Register" Blind Spot (The Hidden 13.4% Material Leak)
 - **The Beginner Mistake:** Measuring `1,000 sq ft` of flooring on a floor plan, multiplying by `$4.00/sq ft`, and budgeting `$4,000`.
 - **The Industry Law:** In physical construction, materials get sawed, trimmed, and broken (`5%–15%` cutting waste), and the supply house charges local sales tax (`6%–10%`) on the *entire purchased material quantity*—not the net blueprint area. Meanwhile, crew labor is typically taxed differently (or tax-exempt) depending on jurisdiction.
 - **The Real Impact:** With a standard `5%` waste factor and `8%` sales tax, your actual supply house bill is `$4,536` (`1,000 * 1.05 * $4.00 * 1.08`), not `$4,000`. **That is an invisible 13.4% leak before a single hammer swings.** Across `$100,000` of materials, forgetting compound waste-and-tax math silently erases `$13,400` of profit or personal savings.
-- **How This Sheet Protects You:** Enter only your raw blueprint quantity (`Base Qty`) and shelf unit prices. `02_BOQ_Takeoff` automatically applies global or line-item waste factors, taxes **materials only**, and keeps labor and equipment rates cleanly separated.
+- **How This Sheet Protects You:** Enter only your raw blueprint quantity (`Base Qty`) and shelf unit prices. `02_BOQ_Takeoff` automatically applies global or item-level waste factors, taxes **materials only**, and keeps labor and equipment/subcontract rates cleanly separated—with optional Drawing Ref and Location fields so every number stays traceable.
 
 ### 2. The "Blind Lump-Sum Quote" Trap (Overpaying in Peak Season vs. Lowball Change-Order Bait)
 - **The Beginner Mistake:** Collecting three lump-sum subcontractor quotes (`$38,000`, `$48,500`, `$52,000`) and blindly picking the cheapest one—or picking the middle one and hoping for the best.
@@ -49,7 +49,7 @@ Our goal is to translate that professional industry intuition into a transparent
 
 ### 3. The "80/20 Trade Concentration" Law (Negotiating the Wrong Line Items)
 - **The Beginner Mistake:** Treating all line items equally—spending days hunting for a `$300` discount on bathroom faucets or paint while glazing over structural unit rates.
-- **The Industry Law:** Across almost every residential build, **just 3 of the 16 CSI building divisions (typically Framing, Concrete/Foundation, and MEP—Mechanical, Electrical, Plumbing) consume 50% to 65% of your total hard cost.** A tiny `5%` estimating miss in framing wipes out more cash than cutting your lighting budget in half.
+- **The Industry Law:** Across almost every residential build (`1,500–2,200+ sq ft`), **just 3 of the 16 CSI building divisions (typically Framing, Concrete/Foundation, and MEP—Mechanical, Electrical, Plumbing) consume 50% to 65% of your total hard cost.** A tiny `5%` estimating miss in framing wipes out more cash than cutting your lighting budget in half.
 - **How This Sheet Protects You:** `06_Dashboard` automatically ranks your **Top 3 Cost-Driving Divisions** by dollar share and **`$/sq ft`**. In under 60 seconds, you see exactly which three trades determine whether your project stays on budget—so you focus your negotiation energy where the real money sits.
 
 ### 4. The "Shoebox Receipt Post-Mortem" Blind Spot (Discovering Overruns Too Late)
@@ -88,7 +88,7 @@ Instead of staring at one mysterious lump sum, you immediately see **which trade
 
 ## Same Decision Workflow, Two Choices: Free Core (`$0`) vs. Optional Pro Edition
 
-You can complete a full, bank-ready construction estimate and manage your entire project budget using the **Free Core Edition (`$0`)** alone—nothing essential is hidden or locked. For builders and operators who want extra speed, client-ready PDF formatting, or repeatable bidding automation, the **Pro Contractor Edition** extends the exact same workbook on the same Gumroad page:
+You can complete a full, bank-ready construction estimate and manage your entire project budget using the **Free Core Edition (`$0`)** alone—nothing essential is hidden or locked. For builders and operators who want extra speed, client-ready PDF formatting, or repeatable bidding automation, the **Pro Contractor Edition** extends the exact same workbook on the same storefront page:
 
 | Commercial Need | Choice 1: Free Core Edition (`$0` Forever — 7 Sheets)<br>*Complete core decision-making, unlocked* | Choice 2: Pro Contractor Edition (Optional Upgrade — 14 Sheets)<br>*Same core engine + added automation & client-ready convenience* |
 | :--- | :--- | :--- |
@@ -98,7 +98,7 @@ You can complete a full, bank-ready construction estimate and manage your entire
 | **Planning Lender Funding & Project Cash** | ✅ **Clean 16-division budget summary (`06_Dashboard`)** — gives lenders and partners a transparent breakdown of hard costs, contingency, and Top 3 Cost Drivers. | ➕ **Adds `10_Draw_Schedule_CashFlow`** — maps your 16 divisions into standard bank construction milestones and triggers a live `⚠️ CASH FLOW NEGATIVE` warning if site spending outpaces collected draws. |
 | **Trimming Over-Budget Plans & Negotiating Options** | ✅ **Full quote auditing (`04_Subcontractor_Comparison`)** — level up to 3 vendor bids per trade and adjust quantities or rates directly in your takeoff to hit your target budget. | ➕ **Adds `11_Scenario_VE_Simulator`** — builds side-by-side **Good / Better / Best** finish tiers, lets you toggle upgrades with Excel checkboxes against a target ceiling, and runs material inflation stress tests (`+10% / +20%`). |
 
-> 👉 [**Choose Your Edition on Theseus Workshop (Same Page: Free Core `$0` or Optional Pro)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating) — *Start with the `$0` Free Core Edition for as long as you like; upgrade to Pro only if the extra workflow convenience saves you time on your projects.*
+> 👉 [**Get Free Core (`$0`) or Choose Optional Pro on Theseus Workshop**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating) — *Start with the `$0` Free Core Edition for as long as you like; upgrade to Pro only if the extra workflow convenience saves you time on your projects. Prefer not to use the storefront? Leave your email + `residential-boq-template` in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) for a free Google Sheet link within 24 hours.*
 
 ---
 
@@ -117,17 +117,26 @@ Many beginners start with a blank Excel sheet or a basic 3-column table—only t
 
 ---
 
-## Who This Is Built For (And Real-World Scenarios)
+## Who This Is Built For & Honest Boundaries
 
 You don't need enterprise construction software (like Procore or Buildertrend) or an accounting background to run disciplined numbers and feel confident sitting across from banks, clients, and subcontractors:
 
-- **First-Time Owner-Builders & Self-Build Homeowners:** Build a lender-ready **16-division home construction budget** with realistic `$/sq ft` benchmarks and contingency reserves before buying land or sitting down with a construction loan officer.
-- **Small General Contractors (GCs) & Custom Home Builders:** Standardize bids for `1,500–3,500+ sq ft` homes, protect overhead and gross margins during peak bidding season, and produce clear, repeatable estimates in under an hour.
+- **First-Time Owner-Builders & Self-Build Homeowners:** Build a lender-ready **16-division home construction budget** (`1,500–2,200+ sq ft`) with realistic `$/sq ft` benchmarks and contingency reserves before buying land or sitting down with a construction loan officer.
+- **Small General Contractors (GCs) & Custom Home Builders:** Standardize bids, protect overhead and gross margins during peak bidding season, and produce clear, repeatable estimates in under an hour.
 - **Home Remodelers & Handyman Businesses:** Estimate kitchen, bath, basement, and addition projects where higher demolition waste (`10%–15%`), client upgrades, and finish allowances demand strict control—without monthly SaaS subscriptions.
 - **House Flippers & Real Estate Investors (BRRRR / Fix-and-Flip):** Underwrite rehab scopes of work (SOW) accurately before making an offer, ensuring your Maximum Allowable Offer (MAO) accounts for real taxed material costs, labor rates, and draw milestones.
 - **Specialty Subcontractors & Junior Estimators (Framing, Concrete, Roofing, Drywall, MEP):** Calculate exact supply house order quantities, crew labor costs, and equipment burdens consistently across every bid revision.
 
-> **Honest Scope Note:** This workbook is a dedicated **pre-construction estimating, material takeoff (BOQ), bid leveling, and division-level job costing tool** (plus optional proposals, change orders, and draw schedules in Pro). It is intentionally lightweight and does **not** replace double-entry tax accounting software (like QuickBooks) or complex critical-path Gantt scheduling suites.
+### Honest Scope & Management Boundaries (What Excel Solves vs. What It Cannot)
+
+We believe a good tool is honest about its limits. This workbook is intentionally designed as a **lightweight estimating and cost-control tool**—not a heavy construction ERP:
+
+- **What this Excel workbook solves automatically:** Standardized 16-CSI BOQ structure, traceable takeoff records, item-level waste & material-only tax math, Material/Labor/Equipment cost splits, division aggregation, internal baseline vs. subcontractor bid comparison, and live budget-vs.-actual tracking.
+- **3 things no spreadsheet can fix for you (these require your management process):**
+  1. *Takeoff sign-off accountability* — Excel records your quantities, but a human still must verify blueprint measurements before ordering lumber or concrete.
+  2. *Drawing revision governance* — Keeping everyone on the latest architectural plan set requires clear document discipline, not just extra columns.
+  3. *Apples-to-apples subcontractor scoping* — Excel flags quote variance instantly, but you still need clear written scopes so Sub A and Sub B are actually bidding the same work.
+- **Intentionally out of scope (to stay fast and bloat-free):** Multi-user real-time cloud collaboration, double-entry tax accounting (QuickBooks), payroll processing, and complex critical-path Gantt scheduling.
 
 ---
 
@@ -158,7 +167,7 @@ Good financial tools shouldn't be black boxes. Whether you are a beginner who wa
 | :--- | :--- | :--- | :--- |
 | **Parameters** | `00_Parameters` | Global waste, contingency, tax rules & master 16 CSI Division list | Manual setup |
 | **Project Setup** | `01_Project_Setup` | Project identity and Gross Floor Area (`sq ft`) | Manual input |
-| **Master Data** | `02_BOQ_Takeoff` | Single Source of Truth for BOQ quantities, unit rates & item cost build-up | Manual input + dynamic spill formulas |
+| **Master Data** | `02_BOQ_Takeoff` | **Single Source of Truth** for BOQ quantities, unit rates & item cost build-up | Manual input + dynamic spill formulas |
 | **Analysis** | `03_Division_Summary` | Automatic roll-up by 16 CSI Divisions (`%` share & `$/sq ft`) | 100% formula-generated |
 | **Comparison** | `04_Subcontractor_Comparison` | Internal baseline vs. `Sub A / B / C` quote leveling | Manual quotes + auto-variance |
 | **Control** | `05_Budget_Cost_Control` | Estimated vs. Approved Budget vs. Actual Spend & alerts | Manual actuals + auto-flags |
@@ -367,7 +376,8 @@ Start with our **Free Core Edition (`$0`)** for complete internal cost control, 
 </details>
 
 ### 🔗 Get Started Today
-- 📥 [**Download Free Core (`$0`) or Choose Optional Pro on Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
+- 📥 [**Get Free Core (`$0`) or Choose Optional Pro on Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
+- 💬 [**Prefer Direct Delivery? Leave Your Email + Repo Name in GitHub Discussions for a Free Google Sheet Link (Within 24h)**](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - 🏪 [**Browse the Complete Theseus Workshop Excel Toolkit Storefront**](https://www.theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20about%20footer&utm_content=residential-boq-estimating)
 
 ---
@@ -376,14 +386,14 @@ Start with our **Free Core Edition (`$0`)** for complete internal cost control, 
 
 This workbook is actively maintained as part of the **Theseus Workshop** collection. If you run into a workflow gap, have a question about applying it to your project, or want to suggest an improvement for a future update:
 
-- **Usage questions & estimating help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Usage questions & free download requests:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Feature ideas & workflow requests:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Release notes & workbook updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 - **Bug reports:** Use the **Report a bug** issue template in this repository (please include workbook version, edition, sheet name, expected vs. actual result, and reproducible steps).
 
 ### Privacy & Data Handling Notice
 
-When opening public GitHub issues or discussions, **do not upload real client addresses, architectural blueprints, live tender documents, supplier invoices, or confidential subcontractor pricing**. Please use synthetic or de-identified numbers only. For the browser-based calculator, do not infer data retention behavior from the UI alone—use synthetic figures whenever you are unsure.
+When opening public GitHub issues or discussions, **do not upload real client addresses, architectural blueprints, live tender documents, supplier invoices, or confidential subcontractor pricing**—please use synthetic or de-identified numbers only. *(If you choose to leave an email address in GitHub Discussions to request a 24-hour free Google Sheet link, feel free to obfuscate it as `name [at] domain.com` or edit/delete your comment once you receive the link.)* For the browser-based calculator, do not infer data retention behavior from the UI alone—use synthetic figures whenever you are unsure.
 
 ## License
 
