@@ -390,7 +390,7 @@ This workbook is actively maintained as part of the **Theseus Workshop** collect
 - **Usage questions & free download requests:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Feature ideas & workflow requests:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Release notes & workbook updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Bug reports:** Use the **Report a bug** issue template in this repository (please include workbook version, edition, sheet name, expected vs. actual result, and reproducible steps).
+- **Bug reports:** Use the [**Report a bug** issue template](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) in this repository (please include workbook version, edition, sheet name, expected vs. actual result, and reproducible steps).
 
 ### Privacy & Data Handling Notice
 
