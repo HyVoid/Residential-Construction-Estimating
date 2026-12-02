@@ -378,7 +378,7 @@
 - **أسئلة الاستخدام ومساعدة التقدير:** [افتح نقاشاً](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **أفكار الميزات وطلبات سير العمل:** [شارك فكرة](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **ملاحظات الإصدار وتحديثات المصنف:** [تابع تحديثات المنتج](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **البلاغ عن الأخطاء:** استخدم قالب Issue **Report a bug** في هذا المستودع (يرجى تضمين إصدار المصنف، والإصدار، واسم ورقة العمل، والنتيجة المتوقعة مقابل الفعلية، وخطوات إعادة الإنتاج).
+- **البلاغ عن الأخطاء:** استخدم قالب Issue [**Report a bug**](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) في هذا المستودع (يرجى تضمين إصدار المصنف، والإصدار، واسم ورقة العمل، والنتيجة المتوقعة مقابل الفعلية، وخطوات إعادة الإنتاج).
 
 ### إشعار الخصوصية ومعالجة البيانات
 
