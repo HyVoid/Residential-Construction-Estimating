@@ -378,7 +378,7 @@ Este libro se mantiene activamente como parte de la colección **Theseus Worksho
 - **Preguntas de uso y ayuda con estimaciones:** [Abrir una discusión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas de funciones y solicitudes de flujo:** [Compartir una idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Notas de versión y actualizaciones del libro:** [Seguir actualizaciones del producto](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Informes de errores:** Use la plantilla de issue **Report a bug** en este repositorio (incluya por favor la versión del libro, la edición, el nombre de la hoja, el resultado esperado frente al real y los pasos para reproducirlo).
+- **Informes de errores:** Use la plantilla de issue [**Report a bug**](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) en este repositorio (incluya por favor la versión del libro, la edición, el nombre de la hoja, el resultado esperado frente al real y los pasos para reproducirlo).
 
 ### Aviso de privacidad y manejo de datos
 
