@@ -2,7 +2,7 @@
 
 # Free Residential Construction Estimating Excel Template: Home Building Cost Calculator, Material Takeoff (BOQ) & Job Costing Spreadsheet
 
-<img width="1047" height="790" alt="Residential Construction Estimating Excel Template Preview" src="https://github.com/user-attachments/assets/bbbf18ff-9749-4d98-a021-5d347d8280c1" />
+<img width="2880" height="1428" alt="image" src="https://github.com/user-attachments/assets/3b3dc2a3-b7df-4a29-9644-4d9a86b9a5fa" />
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Editions](https://img.shields.io/badge/Editions-Free%20Core%20(%240)%20%2B%20Optional%20Pro-brightgreen.svg)](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
@@ -17,7 +17,8 @@ Built around a single **Master BOQ (Single Source of Truth)** and structured acr
 > **Why We Built It This Way — Complete Core Decisions for Free, Optional Convenience When You Want It:**
 > Most free estimating spreadsheets fail because they are either crippled teasers or a pile of disconnected calculators stitched together manually. We intentionally designed the **7-sheet Free Core Edition** as a lean, disciplined estimating and cost-control tool—not a bloated pseudo-ERP—and kept the entire core decision engine unlocked at **`$0`**:
 > - **Free Core Edition (`$0` Forever — 7 Sheets):** Everything you need to build a traceable 16-division takeoff, calculate true internal hard costs, audit subcontractor bids, and catch trade overruns early—with zero trial limits or hidden math.
-> - **Pro Contractor Edition (Optional One-Time Upgrade — 14 Sheets):** Built on the exact same 7-sheet core engine on the same page, adding 5 optional workflow conveniences (client-ready PDF proposals, signable change orders, lender milestone draw schedules, Good/Better/Best budget sandboxes, and takeoff converters + a reusable pricebook) if you want to save hours on client deliverables and repeat bids.
+> - **Pro Contractor Edition (Optional One-Time Upgrade — 14 Sheets):** Built on the exact same 7-sheet core engine on the same page, adding 5 optional workflow conveniences (client-ready PDF proposals, signable change orders, lender milestone draw schedules, Good/Better/Best budget sandboxes, and takeoff converters + a reusable pricebook) if you want to save hours on client deliverables and repeat bids.<img width="2880" height="1428" alt="image" src="https://github.com/user-attachments/assets/9981d2a7-d5f8-4367-9def-cc875c59569e" />
+
 
 ### Quick Access: Test Online or Get the Free Workbook
 
