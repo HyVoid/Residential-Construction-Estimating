@@ -378,7 +378,7 @@ Diese Arbeitsmappe wird als Teil der **Theseus Workshop**-Sammlung aktiv gepfleg
 - **Nutzungsfragen & Kalkulationshilfe:** [Diskussion eröffnen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Funktionsideen & Workflow-Wünsche:** [Idee teilen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Release-Notes & Arbeitsmappen-Updates:** [Produktupdates folgen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Fehlerberichte:** Nutzen Sie die Issue-Vorlage **Report a bug** in diesem Repository (bitte Arbeitsmappenversion, Edition, Blattname, erwartetes vs. tatsächliches Ergebnis und reproduzierbare Schritte angeben).
+- **Fehlerberichte:** Nutzen Sie die Issue-Vorlage [**Report a bug**](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) in diesem Repository (bitte Arbeitsmappenversion, Edition, Blattname, erwartetes vs. tatsächliches Ergebnis und reproduzierbare Schritte angeben).
 
 ### Hinweis zu Datenschutz & Datenbehandlung
 
