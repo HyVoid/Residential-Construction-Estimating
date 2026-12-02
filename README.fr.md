@@ -378,7 +378,7 @@ Ce classeur est activement maintenu dans le cadre de la collection **Theseus Wor
 - **Questions d'utilisation & aide à l'estimation :** [Ouvrir une discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Idées de fonctionnalités & demandes de workflow :** [Partager une idée](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Notes de version & mises à jour du classeur :** [Suivre les mises à jour du produit](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Rapports de bugs :** Utilisez le modèle d'issue **Report a bug** dans ce dépôt (veuillez indiquer la version du classeur, l'édition, le nom de la feuille, le résultat attendu vs. réel et les étapes de reproduction).
+- **Rapports de bugs :** Utilisez le modèle d'issue [**Report a bug**](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) dans ce dépôt (veuillez indiquer la version du classeur, l'édition, le nom de la feuille, le résultat attendu vs. réel et les étapes de reproduction).
 
 ### Avis sur la confidentialité et le traitement des données
 
