@@ -22,7 +22,7 @@ Built around a single **Master BOQ (Single Source of Truth)** and structured acr
 
 ### Quick Access: Test Online or Get the Free Workbook
 
-- 🌐 [**Launch the Free Web-Based Home Building Cost Calculator (Instant Browser Tool — No Signup)**](https://hyvoid.github.io/residential-boq-template/)
+- 🌐 [**Launch the Free Web-Based Home Building Cost Calculator (Instant Browser Tool — No Signup)**](https://hyvoid.github.io/Residential-Construction-Estimating/)
   *Test live material takeoffs, adjust waste and tax rules, and explore the executive construction KPI dashboard directly in your browser.*
 - 📥 [**Get the Free Core Edition (`$0`) — or Choose the Optional Pro Edition on Theseus Workshop (`.xlsx`)**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating)
   *You are always welcome to grab this free tool directly from our storefront at **`$0`** (or freely pick the optional Pro Contractor Edition on the exact same page).*
@@ -154,7 +154,7 @@ Every calculation engine, cross-sheet `SUMIFS` roll-up, tax multiplier, and over
    - Log real supplier receipts and draws in `05_Budget_Cost_Control` to monitor `✅ OK` vs. `⚠️ OVER BUDGET` status in real time.
 5. **Review Your Executive Dashboard (`06_Dashboard`):** Inspect your **Base Estimate, Contingency Reserve, Grand Total, Overall `$/Sq Ft`, and Top 3 Cost-Driving Divisions**. *(Optional in Pro: continue to Sheets `07`–`11` to lock in overhead/margin, print a branded PDF quote, track Change Orders, and build your Milestone Draw Schedule.)*
 
-👉 [**Test the core engine live in your browser**](https://hyvoid.github.io/residential-boq-template/) or [**get the Free Core (`$0`) or Optional Pro Edition on Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating).
+👉 [**Test the core engine live in your browser**](https://hyvoid.github.io/Residential-Construction-Estimating/) or [**get the Free Core (`$0`) or Optional Pro Edition on Gumroad**](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating).
 
 ---
 
