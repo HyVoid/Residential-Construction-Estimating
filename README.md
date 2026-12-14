@@ -52,7 +52,7 @@ Both Excel editions solve the **same business problem** and share the exact same
 **Use the Excel workbench:** [Compare Free Core and Full Version on Theseus Workshop](https://www.theseusworkshop.com/l/rxxzven?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=residential-boq-estimating) — both editions are selected on the same product page. Choose the workbook edition that includes the complete 16-division model, bid comparison, budget control and, in the Full Version, the pricing, proposal, change-order, cash-flow, scenario, converter and pricebook sheets.
 
 **Alternative delivery route — Google Sheets copy of Free Core (not a separate edition or browser trial):**
-If the store checkout is not convenient, leave your **email address** (you may write `name [at] domain.com`, and delete the comment after you receive the link) and this repository name (`residential-boq-template`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions). We will send a free **Google Sheets** download link within **24 hours**. Some dynamic-array formulas may behave differently outside desktop Excel, so use the `.xlsx` in Microsoft 365 for the full automated behavior.
+If the store checkout is not convenient, leave your **email address** (you may write `name [at] domain.com`, and delete the comment after you receive the link) and this repository name (`Residential-Construction-Estimating`) in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions). We will send a free **Google Sheets** download link within **24 hours**. Some dynamic-array formulas may behave differently outside desktop Excel, so use the `.xlsx` in Microsoft 365 for the full automated behavior.
 
 ---
 
@@ -416,7 +416,7 @@ C24 =FILTER('07_Pricing_Markup'!$A$65:$A$80,'07_Pricing_Markup'!$D$65:$D$80>0,""
 
 This workbook is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below.
 
-- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(to request the Free Core Google Sheets link within 24 hours, include your email address and this repository name, `residential-boq-template`)*
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(to request the Free Core Google Sheets link within 24 hours, include your email address and this repository name, `Residential-Construction-Estimating`)*
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
 - **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Residential-Construction-Estimating/issues/new?template=bug-report.yml) — include the edition (Free Core or Full Version), workbook version, sheet name, Excel version, expected vs. actual result and steps to reproduce.
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
