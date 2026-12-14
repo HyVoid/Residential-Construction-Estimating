@@ -418,7 +418,7 @@ This workbook is maintained and improved through practical use and user feedback
 
 - **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) *(to request the Free Core Google Sheets link within 24 hours, include your email address and this repository name, `residential-boq-template`)*
 - **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/residential-boq-template/issues/new?template=bug-report.yml) — include the edition (Free Core or Full Version), workbook version, sheet name, Excel version, expected vs. actual result and steps to reproduce.
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/Residential-Construction-Estimating/issues/new?template=bug-report.yml) — include the edition (Free Core or Full Version), workbook version, sheet name, Excel version, expected vs. actual result and steps to reproduce.
 - **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: this workbook handles project and pricing data. Do not post real client names or addresses, architectural drawings, tender or contract documents, supplier invoices, bank or lender documents, or confidential subcontractor pricing in public Issues or Discussions. Use synthetic figures such as those in `Sample_Data_Pack.xlsx`, or de-identified numbers. If you leave an email address to request the Google Sheets link, you may obfuscate it as `name [at] domain.com` and delete the comment after you receive the link. For the browser trial, do not upload production data, and do not assume how it processes or retains data from its interface alone._
@@ -438,10 +438,10 @@ Theseus Workshop turns established business and operational logic into practical
 
 - **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *What will this tender scope cost under current assumptions?* — Standardize construction tender estimating and turn finished bids into a reusable historical cost library.
 - **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — *How much concrete, formwork, earthwork and rebar does the foundation require?* — Trace foundation bids back to measured dimensions and automated bar bending schedules.
-- **[Schedule-Driven-Construction-Cash-Curve-Workbook](https://github.com/HyVoid/Schedule-Driven-Construction-Cash-Curve-Workbook)** — *In which weeks will planned value peak once the job is scheduled?* — Turn a schedule of values and planned dates into a Gantt schedule and a time-phased S-curve.
+- **[Construction-Cash-Flow-schedule](https://github.com/HyVoid/Construction-Cash-Flow-schedule)** — *In which weeks will planned value peak once the job is scheduled?* — Turn a schedule of values and planned dates into a Gantt schedule and a time-phased S-curve.
 - **[AIA-Construction-Estimating](https://github.com/HyVoid/AIA-Construction-Estimating)** — *How do estimates and tracked costs align through project delivery?* — Track budgets against actual spend using AIA-standard billing and reporting formats.
 - **[construction-project-management](https://github.com/HyVoid/construction-project-management)** — *What is my true cash position after change orders and progress draws?* — Unify budgets, approved change orders, progress billing and cash flow in one control framework.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — *What will a drill-and-blast tunnel cost under a given excavation cycle?* — Model drilling, blasting, support, equipment and labour into a civil BOQ.
+- **[tunnel-cost-estimating](https://github.com/HyVoid/tunnel-cost-estimating)** — *What will a drill-and-blast tunnel cost under a given excavation cycle?* — Model drilling, blasting, support, equipment and labour into a civil BOQ.
 
 ---
 
