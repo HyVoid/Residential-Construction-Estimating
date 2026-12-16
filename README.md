@@ -437,7 +437,7 @@ Theseus Workshop turns established business and operational logic into practical
 ### Companion Tools
 
 - **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *What will this tender scope cost under current assumptions?* — Standardize construction tender estimating and turn finished bids into a reusable historical cost library.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — *How much concrete, formwork, earthwork and rebar does the foundation require?* — Trace foundation bids back to measured dimensions and automated bar bending schedules.
+- **[Construction-Foundation-Quantity-Takeoff](https://github.com/HyVoid/Construction-Foundation-Quantity-Takeoff)** — *How much concrete, formwork, earthwork and rebar does the foundation require?* — Trace foundation bids back to measured dimensions and automated bar bending schedules.
 - **[Construction-Cash-Flow-schedule](https://github.com/HyVoid/Construction-Cash-Flow-schedule)** — *In which weeks will planned value peak once the job is scheduled?* — Turn a schedule of values and planned dates into a Gantt schedule and a time-phased S-curve.
 - **[AIA-Construction-Estimating](https://github.com/HyVoid/AIA-Construction-Estimating)** — *How do estimates and tracked costs align through project delivery?* — Track budgets against actual spend using AIA-standard billing and reporting formats.
 - **[construction-project-management](https://github.com/HyVoid/construction-project-management)** — *What is my true cash position after change orders and progress draws?* — Unify budgets, approved change orders, progress billing and cash flow in one control framework.
